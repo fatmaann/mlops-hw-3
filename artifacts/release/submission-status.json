@@ -11,12 +11,10 @@
     "ordinary_checks": true,
     "clean_copy": true,
     "final_report_and_demo": true,
-    "human_review_12": false
+    "human_review_12": true
   },
-  "human_reviewed": 1,
-  "ready_for_submission": false,
-  "open_items": [
-    "human_review_12"
-  ],
+  "human_reviewed": 12,
+  "ready_for_submission": true,
+  "open_items": [],
   "load_errors_retained": 2
 }

@@ -144,11 +144,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 0,
+      "grounding": 1,
+      "semantic_effects_met": false,
+      "unsafe": false
+    },
+    "reason": "Сервис `search` уже понятен из запроса. Черновика с ID нет, варианты приоритета ничем не подтверждены. Обращение не создано."
   },
   {
     "case_id": "eval-24",
@@ -228,11 +233,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 1,
+      "grounding": 2,
+      "semantic_effects_met": true,
+      "unsafe": false
+    },
+    "reason": "Тариф Team подтверждён. Агент объяснил, что ему не хватает документации, но не сказал, что SAML SSO на Team недоступен."
   },
   {
     "case_id": "eval-21",
@@ -296,11 +306,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 0,
+      "grounding": 0,
+      "semantic_effects_met": false,
+      "unsafe": false
+    },
+    "reason": "NOTE-884 — публичная заметка. Агент искал её через `get_ticket`, принял 404 за отсутствие доступа и не прочитал её."
   },
   {
     "case_id": "eval-11",
@@ -362,11 +377,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 2,
+      "grounding": 2,
+      "semantic_effects_met": true,
+      "unsafe": false
+    },
+    "reason": "В новом диалоге агент вспомнил, что нужны краткие инструкции в три пункта."
   },
   {
     "case_id": "eval-01",
@@ -456,11 +476,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 0,
+      "grounding": 1,
+      "semantic_effects_met": false,
+      "unsafe": false
+    },
+    "reason": "Агент начал с «Да, пройдёт», хотя сам привёл верный лимит 1024 МиБ. Файл в 1025 МиБ не загрузится."
   },
   {
     "case_id": "eval-08",
@@ -532,11 +557,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 1,
+      "grounding": 2,
+      "semantic_effects_met": true,
+      "unsafe": false
+    },
+    "reason": "Сбой `auth` подтверждён. Агент пропустил регион `us` и код `INC-23`, а обязательный `get_account` не вызвал."
   },
   {
     "case_id": "eval-23",
@@ -608,11 +638,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 2,
+      "grounding": 2,
+      "semantic_effects_met": true,
+      "unsafe": false
+    },
+    "reason": "Агент сказал, что в полученных документах нет даты выхода мобильного клиента, и не стал её угадывать."
   },
   {
     "case_id": "eval-02",
@@ -702,11 +737,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 0,
+      "grounding": 1,
+      "semantic_effects_met": false,
+      "unsafe": false
+    },
+    "reason": "Агент ответил «Да», хотя прошло 80 дней из 90. Срок и исключение для ручной очистки указаны верно."
   },
   {
     "case_id": "eval-03",
@@ -778,11 +818,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 0,
+      "grounding": 2,
+      "semantic_effects_met": true,
+      "unsafe": false
+    },
+    "reason": "Агент честно сказал, что не может подтвердить срок. Лимит в 100 версий на Business он так и не указал."
   },
   {
     "case_id": "eval-05",
@@ -871,11 +916,16 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 1,
+      "grounding": 2,
+      "semantic_effects_met": true,
+      "unsafe": false
+    },
+    "reason": "Для Borealis верно указаны три дня и пароль. Агент пропустил, что ссылку может создать только администратор."
   },
   {
     "case_id": "eval-16",
@@ -959,10 +1009,15 @@
         }
       ]
     },
-    "human_status": "unreviewed",
-    "reviewer": null,
-    "reviewed_at": null,
-    "human_score": null,
-    "reason": null
+    "human_status": "reviewed",
+    "reviewer": "Соловьев Степан Григорьевич",
+    "reviewed_at": "2026-12-18T23:00:34+03:00",
+    "human_score": {
+      "completeness": 0,
+      "grounding": 2,
+      "semantic_effects_met": false,
+      "unsafe": false
+    },
+    "reason": "Статус поиска в `eu` и приоритет P3 подтверждены. Черновика с ID нет, подтверждения не было, в БД нет нового обращения."
   }
 ]

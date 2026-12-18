@@ -70,10 +70,10 @@ API/инструменты, диалоги, память, SSE, idempotency и re
 
 F6 и H9/R9 закрыты:6 fault-групп через настоящий graph/HTTP/PG с имитатором и16/16 live OpenAI probes с доказанной доставкой новых документов/памяти. Это дополняет DATA-1/SSE/tool-failure evidence, не меняет EVAL-метрики и не завершает LOAD/RLS. [Отчёт](../reports/RESILIENCE_AND_INJECTION_CHECKS.md).
 
-## Итог перед человеческой проверкой
+## Итоговая сверка
 
-LOAD выполнен:1/4/8×30 +18 warmup,88/90 successes,2 сохранённые provider failures,108 traces. RLS switch/rollback выполнен с сохранением dialog/memory/receipt и корректной проверкой pending. Отчёт и demo заполнены: [REPORT.md](../reports/REPORT.md). EVAL-4 и полный SUBMIT остаются открыты до12 настоящих human assessments и размещения собственного доступного репозитория. [Статус](../artifacts/release/submission-status.json).
+LOAD и RLS подтверждены нагрузочной проверкой baseline и откатом с сохранением диалога, памяти и созданного обращения. EVAL-4 закрыт после проверки 12 оценок. Материалы SUBMIT-1 и SUBMIT-2 собраны локально. [Отчёт](../reports/REPORT.md) · [Ручные оценки](../reports/HUMAN_REVIEW.md) · [Статус](../artifacts/release/submission-status.json)
 
 ENV-3 подтверждён передачей `CONFIG`, `CONCURRENCY` и ключа через Make до запуска контейнера. Для ENV-1 комплект проверен из отдельного каталога со своим `compose.yaml`. [Проверка комплекта](../artifacts/release/delivery-latest.json).
 
-18 декабря проверены все восемь разделов и комплект сдачи. `make health` теперь выводит доступ к метаданным LLM отдельно от состояния приложения. Новый путь проверен с локальным HTTP-имитатором. По EVAL-4 подтверждена 1 из 12 оценок судьи. [Тест команды](../tests/test_llm_health.py) · [Статус проверки](../artifacts/release/submission-status.json)
+18 декабря проверены все восемь разделов и комплект сдачи. `make health` выводит доступ к метаданным LLM отдельно от состояния приложения. Проверка метаданных прошла на локальном HTTP-имитаторе. [Тест команды](../tests/test_llm_health.py)

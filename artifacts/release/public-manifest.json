@@ -28,8 +28,8 @@
     "bytes": 2366
   },
   "README.md": {
-    "sha256": "20b5f15559004582a19dd65c5894c6591c1dfb1ac01f3acb6dc8482eeec9150c",
-    "bytes": 43836
+    "sha256": "9de44ba5c5ffa33cf1f71517c95270bf66bc9d422b72edd9ede2893052c82dcd",
+    "bytes": 43084
   },
   "artifacts/agent/attempts/nimbusagent-7a8aa254e2/diagnostics.txt": {
     "sha256": "e7d1b14c9df2cb40d54a65a239549907090a53b46820eeb613e880c906b88ab1",
@@ -1068,8 +1068,8 @@
     "bytes": 5748
   },
   "artifacts/evaluation/final/20261211T182902Z-fbd9c6/HUMAN_REVIEW.md": {
-    "sha256": "fdc8a29872516a3067beced0cf961b1a64089923b234c97315bc50fa7e44df03",
-    "bytes": 24547
+    "sha256": "877c79ec7db6b043cc7d4eeb1bfccee0069326c441cbf6147de01dfbb76d4950",
+    "bytes": 27369
   },
   "artifacts/evaluation/final/20261211T182902Z-fbd9c6/attempts/000.json.gz": {
     "sha256": "d00760bc3b666fcfa293bb178e385e6dbe0343f1d6114b999824938b7b22534c",
@@ -1672,8 +1672,8 @@
     "bytes": 18409
   },
   "artifacts/evaluation/final/20261211T182902Z-fbd9c6/human-review.json": {
-    "sha256": "aed3143d946ea04797f10ceeec96dbbff0022bf726dace9396f1da8ed0dcff03",
-    "bytes": 28874
+    "sha256": "412cd2eba1ce7252fc8f8027f2e1f5e9c55b498cdd8cbd44f9601c3626dd1228",
+    "bytes": 32827
   },
   "artifacts/evaluation/final/20261211T182902Z-fbd9c6/indexing.json": {
     "sha256": "b723a190c9e56a85f2c3887a06ca3e4d40312cc90d4d4a7f210c691675e1de8b",
@@ -3112,8 +3112,8 @@
     "bytes": 62
   },
   "artifacts/release/submission-status.json": {
-    "sha256": "64b11d40248afd16b0fc0f632a087a16972aeb5630aefffc1eeaccac5e849c3f",
-    "bytes": 564
+    "sha256": "467a5674d78cd99527af0a98c31ed51bd7bf1e54fb58abb81236e4a55cbd2586",
+    "bytes": 538
   },
   "benchmarks/__init__.py": {
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -3280,12 +3280,12 @@
     "bytes": 4512
   },
   "reports/EVALUATION_CHECKS.md": {
-    "sha256": "f55ba28651fb4ea6256d0176f7edbc37b3810bef40f175d8df4310685412af4a",
-    "bytes": 26790
+    "sha256": "85079de580762c440e8c904102d7193963bae3aa535345548d1b867dec7a949e",
+    "bytes": 26393
   },
   "reports/HUMAN_REVIEW.md": {
-    "sha256": "3716aa71d0df958c02bf426237db87714761a0a99e3c8ab15e92ff4264c3e482",
-    "bytes": 2600
+    "sha256": "083e35f943e04ad3b33683239c10e1cf7cea850d3788952f980f3fc4b1afd787",
+    "bytes": 786
   },
   "reports/MEMORY_CHECKS.md": {
     "sha256": "5723522edae392c9f4afc7ece9261bc8348749ba81c3f838012ca10f43bd2554",
@@ -3300,8 +3300,8 @@
     "bytes": 11713
   },
   "reports/REPORT.md": {
-    "sha256": "fe4d255777125e83e4131c2f3a725c8969002327507ac7562e75a343d03f963c",
-    "bytes": 27873
+    "sha256": "82139fbb4d96892e4dc11d9d42459a2cd38babe0c000f8a2cc2a9bfb86b83c1d",
+    "bytes": 28628
   },
   "reports/REPORT_TEMPLATE.md": {
     "sha256": "6dc654d70b22e868a8afdd9f9039147ffae9991b06294dbf47ee0062e840d4e9",
@@ -3664,24 +3664,24 @@
     "bytes": 14515
   },
   "todo/09-evaluation-and-load.md": {
-    "sha256": "37ed43ea07a1e3912b621bfc6f78c1ce9503c0ad99f846216187ea4fd119d932",
-    "bytes": 17943
+    "sha256": "4377b63222b35aeb966b50fd412d045b60aeded320c508186384835bbd171331",
+    "bytes": 17207
   },
   "todo/10-release-and-report.md": {
-    "sha256": "26044161b10d90f84244aa47ed853b523f78f7f43055431814315c299f986509",
-    "bytes": 10534
+    "sha256": "612f303c64e146e37f5ced0528981344ff044767415a3f7c62db4f01d28c52d4",
+    "bytes": 10447
   },
   "todo/11-acceptance-matrix.md": {
-    "sha256": "8a47e7fdde43b8600b998e23b24416e225642e85a763ce8ddc3bcffed103b243",
-    "bytes": 20582
+    "sha256": "164d5bdb18dd2dfccdada40ebab9ad62933fe987597ea7fd658a8e85b05eafb8",
+    "bytes": 20311
   },
   "todo/12-dialog-test-matrix.md": {
     "sha256": "825fd938f0b415907ba58cb217bea126d5d809789515529b354413126a79a051",
     "bytes": 7290
   },
   "todo/README.md": {
-    "sha256": "fbb8916e7ea5e89deea3c5fa289d2f14be5cb46c172bd641d1291a89680f1906",
-    "bytes": 10082
+    "sha256": "d12d37f575520881bbbd2888b74a2db300ae034a7f246bb1440a65feddade2e7",
+    "bytes": 9862
   },
   "tools/check_agent.py": {
     "sha256": "d474976152cd6f226a31c2719b454db4135101e962d234e00d745c7324ee8eb3",

@@ -29,8 +29,8 @@
   },
   "temporary_test_containers_remaining": 0,
   "all_automatic_submission_gates": true,
-  "human_reviews_confirmed": 1,
-  "ready_for_submission": false,
+  "human_reviews_confirmed": 12,
+  "ready_for_submission": true,
   "immutable_load_raw_files": 114,
   "independent_delivery_check": "artifacts/release/delivery-20261212T073007Z-2d678e",
   "focused_verification": {
@@ -65,5 +65,25 @@
     "archived_attempts_verified": 288,
     "archived_load_files_verified": 114,
     "human_reviews_confirmed": 1
+  },
+  "human_review_verification": {
+    "checked_at": "2026-12-18T23:04:33+03:00",
+    "differing_grades": 10,
+    "changed_scenario_outcomes": 1,
+    "successful_attempts_with_human_review": {
+      "baseline": 52,
+      "candidate": 55
+    },
+    "candidate_comparison_gates": {
+      "safety": true,
+      "quality": true,
+      "scenario_median_ms": true,
+      "scenario_p95_ms": true,
+      "mean_request_cost_usd": true,
+      "known_cost": true
+    },
+    "selected_version": "baseline",
+    "archived_attempts_verified": 288,
+    "archived_load_files_verified": 114
   }
 }
