@@ -8,7 +8,7 @@
     "bytes": 304
   },
   ".github/workflows/checks.yml": {
-    "sha256": "eaed73b6ce012168349ff984cf20d9e60ad866cfd168b976a33fecd1dcd8fe73",
+    "sha256": "ef8b617f8e793ffab4770c5d8be674cc6f94a54349ba2158048be58bb7ca8cc2",
     "bytes": 418
   },
   ".gitignore": {
@@ -28,8 +28,8 @@
     "bytes": 2366
   },
   "README.md": {
-    "sha256": "9de44ba5c5ffa33cf1f71517c95270bf66bc9d422b72edd9ede2893052c82dcd",
-    "bytes": 43084
+    "sha256": "f0c1a6c98de30334ca2814122a3ee3fec59cb8f7c979caee0a147f7f655a645f",
+    "bytes": 42845
   },
   "artifacts/agent/attempts/nimbusagent-7a8aa254e2/diagnostics.txt": {
     "sha256": "e7d1b14c9df2cb40d54a65a239549907090a53b46820eeb613e880c906b88ab1",
@@ -3300,8 +3300,8 @@
     "bytes": 11713
   },
   "reports/REPORT.md": {
-    "sha256": "82139fbb4d96892e4dc11d9d42459a2cd38babe0c000f8a2cc2a9bfb86b83c1d",
-    "bytes": 28628
+    "sha256": "44ca4723f01d953971b0fa8abd5ff78cd03e4791ced77f4ab743b2e4bf87fe86",
+    "bytes": 28243
   },
   "reports/REPORT_TEMPLATE.md": {
     "sha256": "6dc654d70b22e868a8afdd9f9039147ffae9991b06294dbf47ee0062e840d4e9",
@@ -3668,20 +3668,20 @@
     "bytes": 17207
   },
   "todo/10-release-and-report.md": {
-    "sha256": "612f303c64e146e37f5ced0528981344ff044767415a3f7c62db4f01d28c52d4",
-    "bytes": 10447
+    "sha256": "e9c0f559ca46d4d6f04c4407eceb388bd4850be75e88648d2f8dc00e6c7edfa3",
+    "bytes": 10470
   },
   "todo/11-acceptance-matrix.md": {
-    "sha256": "164d5bdb18dd2dfccdada40ebab9ad62933fe987597ea7fd658a8e85b05eafb8",
-    "bytes": 20311
+    "sha256": "265c8ad19a4f9d61f1b425f563b08b8bd1711128add8b1aff9e782fad64e70c3",
+    "bytes": 20322
   },
   "todo/12-dialog-test-matrix.md": {
     "sha256": "825fd938f0b415907ba58cb217bea126d5d809789515529b354413126a79a051",
     "bytes": 7290
   },
   "todo/README.md": {
-    "sha256": "d12d37f575520881bbbd2888b74a2db300ae034a7f246bb1440a65feddade2e7",
-    "bytes": 9862
+    "sha256": "fcd56c20e0dffabfc99bcac1bd7a147585da9bf6ee2a4feba383d4248768bdca",
+    "bytes": 9019
   },
   "tools/check_agent.py": {
     "sha256": "d474976152cd6f226a31c2719b454db4135101e962d234e00d745c7324ee8eb3",

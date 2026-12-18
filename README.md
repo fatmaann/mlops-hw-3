@@ -8,7 +8,7 @@
 
 Реализованы доменный HTTP API NimbusDesk, права доступа, подтверждение обращений с защитой от дублей, RAG и память. Агент LangGraph работает с OpenAI Responses API, пятью инструментами, историей PostgreSQL и потоковой отдачей SSE. Завершены сравнение версий, нагрузка, откат и ручная проверка 12 оценок судьи. Для выпуска выбран baseline. [Итоговый отчёт](reports/REPORT.md) · [Чеклист](todo/README.md)
 
-Нужны Docker с Compose v2.24+ и Python 3.12+ для служебных команд на хосте. Приложение использует закреплённый Python 3.12.13 внутри контейнера. На Windows команды выполняются в WSL2 с доступом к Docker.
+Нужны Git 2.30+ для репозитория в формате SHA-256, Docker с Compose v2.24+ и Python 3.12+ для служебных команд на хосте. Приложение использует закреплённый Python 3.12.13 внутри контейнера. На Windows команды выполняются в WSL2 с доступом к Docker.
 
 ```bash
 make up
@@ -69,7 +69,7 @@ Jaeger 2.23 использует Badger в отдельном томе, срок
 
 Версии пакетов и их транзитивных зависимостей закреплены с хешами в [requirements.lock](requirements.lock); инструменты проверки — в [requirements-dev.lock](requirements-dev.lock). Образы закреплены тегом и digest в [Dockerfile](Dockerfile) и [compose.yaml](compose.yaml).
 
-[CI](.github/workflows/checks.yml) запускает эти же офлайн-тесты, проверки кода и проверку окружения без LLM-секретов. Локальные результаты первого этапа — в [отчёте окружения](reports/ENVIRONMENT_CHECKS.md). Запуск самого workflow на GitHub ещё не выполнялся.
+GitHub Actions запускает офлайн-тесты, проверки кода и проверку окружения без ключа LLM. [Запуски CI](https://github.com/fatmaann/mlops-hw-3/actions/workflows/checks.yml) · [Отчёт об окружении](reports/ENVIRONMENT_CHECKS.md)
 
 ## Поиск по документам
 
@@ -303,4 +303,4 @@ make check-delivery
 python3 -m tools.release_status
 ```
 
-Сохранены288 eval attempts,16 final live injection probes и90 load requests плюс18 warmup. Нагрузка:30/30,29/30,29/30;2 provider failures и их unknown usage сохранены. Candidate не достиг прежнего quality threshold, выбран baseline. Окончательный `ready_for_submission=false`, пока человек не проверит12 оценок judge. Внешний ключ и локальные `.env/.env.auth/.runtime/.venv/.git` не входят в чистый комплект. После проверки разместите файлы в собственном доступном репозитории; origin исходного задания не содержит этого решения. Ничего не публиковалось автоматически.
+Сохранены 288 оценочных попыток, 16 проверок инъекций с реальной моделью, 90 нагрузочных запросов и 18 прогревочных. В нагрузке baseline успешны 88 из 90 запросов. Все 12 ручных оценок внесены. Baseline выбран для выпуска, поскольку для него есть полный нагрузочный прогон. [Публичный репозиторий](https://github.com/fatmaann/mlops-hw-3) · [Статус комплекта](artifacts/release/submission-status.json)

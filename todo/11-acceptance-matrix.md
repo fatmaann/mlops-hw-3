@@ -72,7 +72,7 @@ F6 и H9/R9 закрыты:6 fault-групп через настоящий grap
 
 ## Итоговая сверка
 
-LOAD и RLS подтверждены нагрузочной проверкой baseline и откатом с сохранением диалога, памяти и созданного обращения. EVAL-4 закрыт после проверки 12 оценок. Материалы SUBMIT-1 и SUBMIT-2 собраны локально. [Отчёт](../reports/REPORT.md) · [Ручные оценки](../reports/HUMAN_REVIEW.md) · [Статус](../artifacts/release/submission-status.json)
+LOAD и RLS подтверждены нагрузочной проверкой baseline и откатом с сохранением диалога, памяти и созданного обращения. EVAL-4 закрыт после проверки 12 оценок. Материалы SUBMIT-1 и SUBMIT-2 опубликованы. [Отчёт](../reports/REPORT.md) · [Ручные оценки](../reports/HUMAN_REVIEW.md) · [Публичный комплект](https://github.com/fatmaann/mlops-hw-3)
 
 ENV-3 подтверждён передачей `CONFIG`, `CONCURRENCY` и ключа через Make до запуска контейнера. Для ENV-1 комплект проверен из отдельного каталога со своим `compose.yaml`. [Проверка комплекта](../artifacts/release/delivery-latest.json).
 
