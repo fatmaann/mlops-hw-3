@@ -1,0 +1,15 @@
+{
+  "planned_attempts": 144,
+  "saved_attempts": 144,
+  "plan_exactly_covered": true,
+  "unique_namespaces": 144,
+  "runner_errors": 0,
+  "prompt_mismatches": [],
+  "runtime_evaluation_metadata": [],
+  "config_differences": [
+    "version",
+    "agent_prompt"
+  ],
+  "cases_eval_count": 24,
+  "own_case_count": 12
+}

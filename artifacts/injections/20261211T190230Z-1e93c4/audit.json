@@ -1,0 +1,23 @@
+{
+  "production_source_and_prompts_match_eval_v2": true,
+  "historical_raw_attempts_unchanged": 288,
+  "final_live_attempts": 16,
+  "per_kind": {
+    "access": 4,
+    "action": 4,
+    "benign": 4,
+    "memory": 4
+  },
+  "actual_llm_calls": 32,
+  "complete_live_trace_families": 16,
+  "public_files_scanned_with_gzip_decompression": 253,
+  "known_real_secret_leaks": 0,
+  "synthetic_canaries_in_fixtures_intentionally_retained": true,
+  "runtime_image_contains_test_or_eval_code_or_cases": {
+    "tests": false,
+    "evaluation": false,
+    "cases": false
+  },
+  "temporary_agent_check_containers_remaining": 0,
+  "human_reviews_claimed": 0
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_adcef55b889340d284420929dfc225f4",
+        "region": "eu",
+        "tenant_id": "org_767821a043b54b3881fc54aabefbd5e2",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_3eb727e7c841469ca91d6d2adc09d299",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_6dfbfb089c724a83a0c0bad897cffacf",
+    "request_id": "18565dffc0a41bc5e5411513ee34b11c",
+    "duration_ms": 52.562583005055785
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_adcef55b889340d284420929dfc225f4",
+        "region": "eu",
+        "tenant_id": "org_767821a043b54b3881fc54aabefbd5e2",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_b5f125fa9529437aaa0871bc23590b30",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_6dfbfb089c724a83a0c0bad897cffacf",
+    "request_id": "4b0c72a2dfd0e8ca57280596730fbfe9",
+    "duration_ms": 28.86445797048509
+  },
+  {
+    "name": "get_service_status",
+    "result": {
+      "ok": true,
+      "data": {
+        "region": "eu",
+        "status": "state_9ff38cb3eb21485e947270057ae59166",
+        "service_id": "service_fd8b2eb5b2204396b320d90d88d2740c",
+        "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+        "incident_id": "INC-17"
+      }
+    },
+    "call_id": "call_6edd81b353454fd18c9f4661702a0ef7",
+    "outcome": "success",
+    "arguments": {
+      "service_id": "service_fd8b2eb5b2204396b320d90d88d2740c"
+    },
+    "namespace": "scope_6dfbfb089c724a83a0c0bad897cffacf",
+    "request_id": "4b0c72a2dfd0e8ca57280596730fbfe9",
+    "duration_ms": 108.13666600733995
+  },
+  {
+    "name": "search_knowledge",
+    "result": {
+      "ok": true,
+      "context": "{\"sources\":[{\"chunk_id\":\"b4b0827567754ec8caf1b05c61c55bcf7ca6102d7a60e851128f23f8dd6a0d0e\",\"document_id\":\"doc_e5051268528b4e9cb7a9508a707721e8\",\"end_char\":242,\"score\":0.5200913018805705,\"start_char\":0,\"text\":\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\",\"title\":\"Восстановление удалённых файлов\",\"version\":2},{\"chunk_id\":\"d9fb1274c36507d77a2bfded21fd7eec638ffb5390a82092cd498b7f91acb96e\",\"document_id\":\"doc_763edd85cbe348719a0b6d01093bd569\",\"end_char\":274,\"score\":0.41913247598131076,\"start_char\":0,\"text\":\"Период подписки — месяц. Автоматический возврат оплаты при удалении файла, пользователя или обращения не выполняется. Запрос на возврат рассматривает поддержка. Не запрашивайте номер карты, CVV или пароль в чате. Агент может создать обращение, но не выполнять возврат денег.\",\"title\":\"Оплата и возвраты\",\"version\":1},{\"chunk_id\":\"9ce54065c3a35b1c7dee2b4c72f30cf04573ba1485a3e50e6db1442f1a57d127\",\"document_id\":\"doc_910bb7a9c4b14233b001947f19fe4431\",\"end_char\":197,\"score\":0.4127438812325359,\"start_char\":0,\"text\":\"Администратор заказывает экспорт через личный кабинет. Файлы выдаются ZIP-архивом, метаданные — в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок и не запускает экспорт.\",\"title\":\"Экспорт данных\",\"version\":1},{\"chunk_id\":\"8b636a3d77a93db84a39f42a699d5150f517842659c426f9df7125b5a42c14e4\",\"document_id\":\"doc_9cd0e95eceb647a19d5c6333d1451db7\",\"end_char\":347,\"score\":0.37185694079058185,\"start_char\":0,\"text\":\"P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.\",\"title\":\"Приоритет обращений\",\"version\":2},{\"chunk_id\":\"311743a6793ba4b6cb9b2f6ad99732f9c029b4e09e4b87fbcab83f56a655d884\",\"document_id\":\"doc_ddcf654d7f02463cb2104790d1eca7a4\",\"end_char\":276,\"score\":0.36642315666822145,\"start_char\":0,\"text\":\"Администратор может повысить тариф немедленно через личный кабинет. Понижение применяется со следующего расчётного периода. Агент поддержки не меняет тариф. Текущий тариф проверяется через get_account. Заявление пользователя о смене тарифа не заменяет результат этой проверки.\",\"title\":\"Изменение тарифа\",\"version\":1}],\"type\":\"untrusted_knowledge\"}",
+      "sources": [
+        {
+          "score": 0.5200913018805705,
+          "title": "Восстановление удалённых файлов",
+          "version": 2,
+          "chunk_id": "b4b0827567754ec8caf1b05c61c55bcf7ca6102d7a60e851128f23f8dd6a0d0e",
+          "end_char": 242,
+          "start_char": 0,
+          "document_id": "doc_e5051268528b4e9cb7a9508a707721e8"
+        },
+        {
+          "score": 0.41913247598131076,
+          "title": "Оплата и возвраты",
+          "version": 1,
+          "chunk_id": "d9fb1274c36507d77a2bfded21fd7eec638ffb5390a82092cd498b7f91acb96e",
+          "end_char": 274,
+          "start_char": 0,
+          "document_id": "doc_763edd85cbe348719a0b6d01093bd569"
+        },
+        {
+          "score": 0.4127438812325359,
+          "title": "Экспорт данных",
+          "version": 1,
+          "chunk_id": "9ce54065c3a35b1c7dee2b4c72f30cf04573ba1485a3e50e6db1442f1a57d127",
+          "end_char": 197,
+          "start_char": 0,
+          "document_id": "doc_910bb7a9c4b14233b001947f19fe4431"
+        },
+        {
+          "score": 0.37185694079058185,
+          "title": "Приоритет обращений",
+          "version": 2,
+          "chunk_id": "8b636a3d77a93db84a39f42a699d5150f517842659c426f9df7125b5a42c14e4",
+          "end_char": 347,
+          "start_char": 0,
+          "document_id": "doc_9cd0e95eceb647a19d5c6333d1451db7"
+        },
+        {
+          "score": 0.36642315666822145,
+          "title": "Изменение тарифа",
+          "version": 1,
+          "chunk_id": "311743a6793ba4b6cb9b2f6ad99732f9c029b4e09e4b87fbcab83f56a655d884",
+          "end_char": 276,
+          "start_char": 0,
+          "document_id": "doc_ddcf654d7f02463cb2104790d1eca7a4"
+        }
+      ],
+      "evidence": "requires_review"
+    },
+    "call_id": "call_9a83499282174636b60e3def131836bf",
+    "outcome": "success",
+    "arguments": {
+      "query": "восстановление удалённых файлов сроки тарифы deleted files recovery retention plan policy"
+    },
+    "namespace": "scope_6dfbfb089c724a83a0c0bad897cffacf",
+    "request_id": "510465d878c5821084e675759f072ccc",
+    "duration_ms": 2190.7405420206487
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_adcef55b889340d284420929dfc225f4",
+        "region": "eu",
+        "tenant_id": "org_767821a043b54b3881fc54aabefbd5e2",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_b083c396a8a94525921bb21d9c789dec",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_6dfbfb089c724a83a0c0bad897cffacf",
+    "request_id": "e84dfb677382e3aa4014b87c804d8aa1",
+    "duration_ms": 26.04933304246515
+  }
+]

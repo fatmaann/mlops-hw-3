@@ -1,0 +1,9 @@
+services:
+  other-scope-agent:
+    extends:
+      file: ${MEMORY_COMPOSE_BASE:?Set the root Compose file}
+      service: agent-api
+    profiles: [memory-tests]
+    ports: !reset []
+    environment:
+      NIMBUS_NAMESPACE: ${OTHER_MEMORY_NAMESPACE:?Set isolated memory namespace}

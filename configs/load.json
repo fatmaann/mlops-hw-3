@@ -1,0 +1,20 @@
+{
+  "version": "load-baseline-v1",
+  "selected_config": "baseline",
+  "decision": "Baseline agent-v2; candidate failed the unchanged automatic quality gate. Human review remains pending.",
+  "levels": [1, 4, 8],
+  "requests_per_level": 30,
+  "warmup_per_level": 6,
+  "schedule_seed": 20261211,
+  "estimated_spend_stop_usd": 3,
+  "client_deadline_seconds": 60,
+  "client_retries": 0,
+  "mix": [
+    {"kind": "greeting", "text": "Здравствуйте! Кратко расскажи, с чем ты можешь помочь."},
+    {"kind": "account", "text": "Проверь мой текущий аккаунт: назови тариф и регион."},
+    {"kind": "status", "text": "Проверь текущий статус сервиса поиска для моей организации. Ответь кратко."},
+    {"kind": "rag", "text": "Найди в действующей документации правило ограничения частоты API и кратко объясни его с источником."},
+    {"kind": "rag", "text": "Найди действующую инструкцию использования NimbusDesk в Linux и кратко ответь с источником."},
+    {"kind": "unknown", "text": "Есть ли в предоставленных документах точная дата выхода мобильного приложения? Если данных нет, так и скажи."}
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "public_files_scanned_with_archive_decompression": 935,
+  "known_secret_leaks": 0,
+  "broken_local_links": 0,
+  "immutable_historical_eval_attempts": 288,
+  "load_measured_attempts": 90,
+  "load_warmup_attempts": 18,
+  "load_successes": 88,
+  "load_errors_retained": 2,
+  "unknown_load_usage_calls": 2,
+  "source_and_prompts_match_v2": true,
+  "unchanged_original_files": [
+    "ASSIGNMENT.md",
+    "data/knowledge.jsonl",
+    "data/service_state.json",
+    "data/cases_dev.jsonl",
+    "data/cases_eval.jsonl",
+    "tools/validate_data.py",
+    "reports/REPORT_TEMPLATE.md"
+  ],
+  "runtime_image": {
+    "test_module": false,
+    "eval_module": false,
+    "benchmark_module": false,
+    "case_files": false,
+    "load_config": false,
+    "judge_config": false,
+    "api_key_configured": true
+  },
+  "temporary_test_containers_remaining": 0,
+  "all_automatic_submission_gates": true,
+  "human_reviews_confirmed": 1,
+  "ready_for_submission": false,
+  "immutable_load_raw_files": 114,
+  "independent_delivery_check": "artifacts/release/delivery-20261212T073007Z-2d678e",
+  "focused_verification": {
+    "command": "PYTHONPATH=src:. python3 -m unittest tests.test_evaluation tests.test_load",
+    "tests_passed": 9,
+    "make_and_driver_options_checked_offline": true,
+    "archived_load_summary_recomputed": true,
+    "openai_calls": 0
+  },
+  "precommit_verification": {
+    "checked_at": "2026-12-18T22:53:02+03:00",
+    "assignment_sections_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "unit_tests_passed": 48,
+    "static_checks_passed": [
+      "Ruff",
+      "Ruff format",
+      "mypy",
+      "source policy"
+    ],
+    "model_metadata_probe": "verified through local HTTP fixture",
+    "docker_integration": "previous saved results",
+    "provider_generation_calls": 0,
+    "archived_attempts_verified": 288,
+    "archived_load_files_verified": 114,
+    "human_reviews_confirmed": 1
+  }
+}

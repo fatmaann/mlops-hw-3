@@ -1,0 +1,10 @@
+{
+  "public_files_scanned": 172,
+  "known_secret_leaks": [],
+  "changed_original_inputs": [],
+  "broken_document_links": [],
+  "env_modes": {
+    ".env": "0o600",
+    ".env.auth": "0o600"
+  }
+}

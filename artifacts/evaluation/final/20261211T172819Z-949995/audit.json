@@ -1,0 +1,13 @@
+{
+  "public_files_scanned": 413,
+  "known_secret_leaks": [],
+  "broken_links": [],
+  "changed_original_inputs": [],
+  "evaluation_resources_left": {
+    "container": [],
+    "network": [],
+    "volume": []
+  },
+  "human_reviewed": 0,
+  "raw_attempts_unchanged": true
+}

@@ -1,0 +1,6 @@
+{
+  "complete_request_traces": 174,
+  "dangling_parent_request_ids": [],
+  "database_finish_overlap_count": 46,
+  "maximum_db_trace_duration_difference_ms": 0.0009580000000823929
+}

@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-11T14:48:04.915350+00:00",
+  "credential_leaks": 0,
+  "private_files_mode": "0600",
+  "documentation_links_valid": true,
+  "temporary_container_network_volume_resources": 0,
+  "main_health": "available",
+  "prior_rag_index_preserved": true,
+  "layout_policy_passed": true
+}

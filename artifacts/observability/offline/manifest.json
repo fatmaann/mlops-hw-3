@@ -1,0 +1,34 @@
+[
+  {
+    "scenario_id": "normal",
+    "request_ids": [
+      "50ac3a3b87758e1d5f3aa59049dc3842"
+    ],
+    "successful": true,
+    "trace_id": "50ac3a3b87758e1d5f3aa59049dc3842"
+  },
+  {
+    "scenario_id": "multiple-tools",
+    "request_ids": [
+      "95a976c696a96553d3188041229829ae"
+    ],
+    "successful": true,
+    "trace_id": "95a976c696a96553d3188041229829ae"
+  },
+  {
+    "scenario_id": "recovery",
+    "request_ids": [
+      "c1fa66b7e9b4966feac724383918a6ea"
+    ],
+    "successful": true,
+    "trace_id": "c1fa66b7e9b4966feac724383918a6ea"
+  },
+  {
+    "scenario_id": "limit",
+    "request_ids": [
+      "a7e3af5cb8e59047affa5ff007c7f9ce"
+    ],
+    "successful": false,
+    "trace_id": "a7e3af5cb8e59047affa5ff007c7f9ce"
+  }
+]

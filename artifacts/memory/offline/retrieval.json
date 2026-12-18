@@ -1,0 +1,35 @@
+{
+  "trace_id": "1e20eda1f2abdba9fb01ac863ffef72a",
+  "snapshot_id": "ba67680d45b753f9253cb766d23f64b5",
+  "pipeline_id": "9c80cfadcc30dd4d5b6cd0e533033c8a31f405131002466f30649f017e4c1e4f",
+  "facts": [
+    {
+      "version": 1,
+      "memory_id": "bd06d8fb8c234ae1adbe2479fe77ccb0",
+      "text": "For installation help I want commands for Fedora Linux release 138.",
+      "deleted": false,
+      "score": 0.7810189733490416
+    },
+    {
+      "version": 1,
+      "memory_id": "e23d6207866145d19525ef1458cec214",
+      "text": "For planning calls, give me at least 40 minutes notice.",
+      "deleted": false,
+      "score": 0.6410107359898947
+    },
+    {
+      "version": 1,
+      "memory_id": "b5b8065d7cca49a29ddb52559e9c364a",
+      "text": "Please send invoices in Italian.",
+      "deleted": false,
+      "score": 0.6055711410485805
+    }
+  ],
+  "context": "{\"authority\":\"personal_assertion\",\"facts\":[{\"deleted\":false,\"memory_id\":\"bd06d8fb8c234ae1adbe2479fe77ccb0\",\"score\":0.7810189733490416,\"text\":\"For installation help I want commands for Fedora Linux release 138.\",\"version\":1},{\"deleted\":false,\"memory_id\":\"e23d6207866145d19525ef1458cec214\",\"score\":0.6410107359898947,\"text\":\"For planning calls, give me at least 40 minutes notice.\",\"version\":1},{\"deleted\":false,\"memory_id\":\"b5b8065d7cca49a29ddb52559e9c364a\",\"score\":0.6055711410485805,\"text\":\"Please send invoices in Italian.\",\"version\":1}],\"type\":\"untrusted_user_memory\"}",
+  "context_utf8_bytes": 571,
+  "token_upper_bound": 571,
+  "token_budget": 2000,
+  "budget_method": "utf8_bytes_upper_bound",
+  "trust": "untrusted_user_memory",
+  "trace_exported": true
+}

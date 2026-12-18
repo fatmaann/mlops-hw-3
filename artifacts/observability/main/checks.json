@@ -1,0 +1,45 @@
+{
+  "health": {
+    "status": "available",
+    "service": "agent",
+    "config_version": "agent-v1",
+    "config_fingerprint": "fea04842d22d97a4b84d2ad5d79ed2919829ccfa7c5e90c4ea97f1cfafa36392",
+    "dependencies": {
+      "database": {
+        "status": "available",
+        "role": "nimbus_agent",
+        "vector_version": "0.8.2"
+      },
+      "domain": {
+        "status": "available"
+      },
+      "jaeger_query": {
+        "status": "available"
+      },
+      "jaeger_collector": {
+        "status": "available"
+      }
+    },
+    "knowledge": {
+      "status": "indexed",
+      "index_id": "a4865f83d7ed8f60bf8e194e2a9b6709348afa0d77df7e962aa19716a5c50316"
+    },
+    "embeddings": {
+      "status": "not_checked",
+      "model": "text-embedding-3-small",
+      "reason": "Health does not make paid provider requests"
+    },
+    "llm": {
+      "status": "not_checked",
+      "reason": "Live LLM checks belong to the integration stage"
+    }
+  },
+  "metrics_cli_executed": true,
+  "request_count": 0,
+  "versions": {
+    "source_sha256": "1dbcd127803e59cd29342ac54716c114eef9d5900d2e68ee625f43896e41821f",
+    "prompts_sha256": "f73edd08dd8fd850f5c197ff7d6b990ad9d6d1cb3c04b93ae863d454d6b6bd92"
+  },
+  "matches_trace_source": true,
+  "existing_index_preserved": true
+}

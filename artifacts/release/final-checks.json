@@ -1,0 +1,19 @@
+{
+  "successful": true,
+  "command": "make test PYTHON=.venv/bin/python",
+  "unit_host_tests": 46,
+  "docker_test_counts": [
+    46,
+    13,
+    8,
+    9,
+    16,
+    6,
+    2,
+    6
+  ],
+  "docker_unit_skips": 1,
+  "failure_markers": false,
+  "notes": "Controlled provider/vector/fault failures are expected test inputs; they do not represent failed test assertions.",
+  "release_switch_phases": 3
+}

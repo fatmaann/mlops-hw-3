@@ -1,0 +1,50 @@
+{
+  "index": {
+    "index_id": "a4865f83d7ed8f60bf8e194e2a9b6709348afa0d77df7e962aa19716a5c50316",
+    "pipeline_id": "7c07c6db8800704e652f4cc7cd1fac23a97dbf62f45b0590524e077e2f434fb2",
+    "documents": 27,
+    "chunks": 22,
+    "reused": false,
+    "operation_id": "2d95b5bfb22c4842b925b6dd480522fc"
+  },
+  "embedding_calls": [
+    {
+      "model": "text-embedding-3-small",
+      "attempt": 0,
+      "call_id": "0d38d633d702436c8b5009f710524251",
+      "outcome": "success",
+      "purpose": "index",
+      "namespace": "template",
+      "price_url": "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+      "created_at": "2026-12-11T19:31:28.257685+00:00",
+      "dimensions": 1536,
+      "price_date": "2026-12-11",
+      "request_id": "551529212b03d23ce75af1c3bb5e43b5",
+      "duration_ms": 3386.7897099698894,
+      "http_status": 200,
+      "input_tokens": 1499,
+      "operation_id": "2d95b5bfb22c4842b925b6dd480522fc",
+      "estimated_usd": 2.998e-05,
+      "price_usd_per_million": 0.02
+    },
+    {
+      "model": "text-embedding-3-small",
+      "attempt": 0,
+      "call_id": "e06feeb986db4401ab3370676b3b1c27",
+      "outcome": "success",
+      "purpose": "index",
+      "namespace": "template",
+      "price_url": "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+      "created_at": "2026-12-11T19:31:28.993672+00:00",
+      "dimensions": 1536,
+      "price_date": "2026-12-11",
+      "request_id": "716e00c59fda0d4543809027f5ad738b",
+      "duration_ms": 732.0400839671493,
+      "http_status": 200,
+      "input_tokens": 630,
+      "operation_id": "2d95b5bfb22c4842b925b6dd480522fc",
+      "estimated_usd": 1.26e-05,
+      "price_usd_per_million": 0.02
+    }
+  ]
+}

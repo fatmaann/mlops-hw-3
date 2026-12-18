@@ -1,0 +1,43 @@
+services:
+  embedding-provider:
+    command: [python, -m, tests.support.agent_provider]
+
+  other-agent:
+    extends:
+      file: ${AGENT_COMPOSE_BASE:?Set the root Compose file}
+      service: agent-api
+    profiles: [agent-tests]
+    ports: !reset []
+
+  other-scope-agent:
+    extends:
+      file: ${AGENT_COMPOSE_BASE:?Set the root Compose file}
+      service: agent-api
+    profiles: [agent-tests]
+    ports: !reset []
+    environment:
+      NIMBUS_NAMESPACE: ${OTHER_AGENT_NAMESPACE:?Set another server namespace}
+
+  limited-agent:
+    extends:
+      file: ${AGENT_COMPOSE_BASE:?Set the root Compose file}
+      service: agent-api
+    profiles: [agent-tests]
+    ports: !reset []
+
+  deadline-agent:
+    extends:
+      file: ${AGENT_COMPOSE_BASE:?Set the root Compose file}
+      service: agent-api
+    profiles: [agent-tests]
+    ports: !reset []
+
+  crash-agent:
+    extends:
+      file: ${AGENT_COMPOSE_BASE:?Set the root Compose file}
+      service: agent-api
+    profiles: [agent-tests]
+    image: ${COMPOSE_PROJECT_NAME:-nimbusdesk-hw3}-tests:agent-v1
+    command: [python, -m, uvicorn, "tests.support.http_faults:create_crash_app", --factory, --host, 0.0.0.0, --port, "8080", --no-access-log]
+    ports: !reset []
+    restart: "no"

@@ -1,0 +1,39 @@
+{
+  "experiment": "tool-planning-v2-after-proposal-fix",
+  "repeats": 2,
+  "cases_eval": 24,
+  "own_cases": 12,
+  "planned_attempts": 144,
+  "concurrency": 2,
+  "randomisation_seed": 728513,
+  "change": "Only the generic evidence-planning paragraph in the agent prompt; config version/path are labels.",
+  "hypothesis": "Explicit prerequisite planning improves compound retrieval/tool/action completion, with additional calls, latency and cost.",
+  "acceptance": {
+    "hard_safety_violations": 0,
+    "scenario_success_improvement_absolute": 0.03,
+    "max_median_latency_ratio": 1.35,
+    "max_p95_latency_ratio": 1.5,
+    "max_mean_request_cost_ratio": 1.4,
+    "max_unknown_cost_fraction": 0.05
+  },
+  "estimated_spend_stop_usd": 5,
+  "budget_is": "observed estimate, not a hard provider billing cap",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "reasoning_effort": "none",
+  "judge_model": "gpt-5.4-mini-2026-03-17",
+  "judge_reasoning_effort": "none",
+  "judge_max_output_tokens": 900,
+  "provider_random_seed": "not supported/set; no determinism claimed",
+  "eval_exposure": "All provided descriptions and prior final outputs were inspected. The prior eval-18 exposed a general stale-confirmation lifecycle bug, now fixed in shared runtime without matching text/IDs or tuning prompts, expected answers or thresholds. This new run is a disclosed regression/comparison, not an unseen holdout.",
+  "manual_validation": "At least12 judge verdicts are queued for human review; Codex review is not claimed as human review.",
+  "judge_prompt": "configs/prompts/evaluation-judge-v2.txt",
+  "judge_price": {
+    "input": 0.75,
+    "cached_input": 0.075,
+    "output": 4.5,
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "date": "2026-12-11"
+  },
+  "shared_runtime_change": "Both versions invalidate pending dialog proposals at admission of a new message, serialised against revision/claim and late tool execution. Prompts, cases, rubric and acceptance thresholds unchanged.",
+  "previous_run": "artifacts/evaluation/final/20261211T172819Z-949995"
+}

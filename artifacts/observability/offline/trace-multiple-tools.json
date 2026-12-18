@@ -1,0 +1,967 @@
+{
+  "result": {
+    "resourceSpans": [
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusdesk"
+            },
+            "spans": [
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "83be77b2cf3c67b1",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031060050386",
+                "endTimeUnixNano": "1797018031635669012",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a\",\"http_status\":200,\"method\":\"POST\",\"request_id\":\"95a976c696a96553d3188041229829ae\",\"state\":\"completed\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "68f1c9595da9f63c",
+                "parentSpanId": "83be77b2cf3c67b1",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031060356261",
+                "endTimeUnixNano": "1797018031066831553",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "c5ad5ec96a8a7706",
+                "parentSpanId": "83be77b2cf3c67b1",
+                "name": "agent.run",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031087807345",
+                "endTimeUnixNano": "1797018031440264637",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "dbcb156fc402018a",
+                "parentSpanId": "83be77b2cf3c67b1",
+                "name": "stream.delivery",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031088129095",
+                "endTimeUnixNano": "1797018031630153053",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"bytes\":1230,\"chunks\":10,\"nonempty_text_emitted\":true}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "5f355082efcda81d",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "context.build",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031121133970",
+                "endTimeUnixNano": "1797018031185740511",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"exclusions\":[],\"history_messages\":0}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "af6f5ce1cfa317d0",
+                "parentSpanId": "5f355082efcda81d",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031124438720",
+                "endTimeUnixNano": "1797018031129009928",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "1df17312bd421307",
+                "parentSpanId": "5f355082efcda81d",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031129757886",
+                "endTimeUnixNano": "1797018031133983053",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "2e70da2234c3654c",
+                "parentSpanId": "5f355082efcda81d",
+                "name": "memory.search",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031138500220",
+                "endTimeUnixNano": "1797018031167141095",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"memory.retrieval\":{\"budget_method\":\"utf8_bytes_upper_bound\",\"candidates\":[{\"memory_id\":\"be51c27456e84cbd8a657031da7095e4\",\"score\":0.7921721703184722,\"version\":1}],\"config_fingerprint\":\"30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a\",\"context_utf8_bytes\":260,\"dropped\":[],\"duration_ms\":24.11175,\"filters\":{\"deleted\":false,\"namespace\":\"scope_34d52a90f33145a3b4764cd188f3f298\",\"tenant_id\":\"org_0ecaa8bd121f485c9ead62559352b927\",\"user_id\":\"user_2d08f76f3fe24ecca858a7b5da8040f5\",\"version\":\"current\"},\"pipeline_id\":\"9c80cfadcc30dd4d5b6cd0e533033c8a31f405131002466f30649f017e4c1e4f\",\"recheck_exclusions\":[],\"recheck_removed\":0,\"request_trace_id\":\"95a976c696a96553d3188041229829ae\",\"selected\":[\"be51c27456e84cbd8a657031da7095e4\"],\"snapshot_ref\":\"agent.memory_retrieval_events:ee63c85d73bad340a94a05371ae2aaf5\",\"token_budget\":2000,\"token_upper_bound\":260,\"trust\":\"untrusted_user_memory\"}}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "27e4f064092a25b5",
+                "parentSpanId": "5f355082efcda81d",
+                "name": "embeddings.call",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031138511761",
+                "endTimeUnixNano": "1797018031142934636",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"model\":\"text-embedding-3-small\",\"purpose\":\"memory_query\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "dde52a02aa8816d1",
+                "parentSpanId": "5f355082efcda81d",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031143657095",
+                "endTimeUnixNano": "1797018031148113095",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "15b74fb30340904b",
+                "parentSpanId": "5f355082efcda81d",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031152968845",
+                "endTimeUnixNano": "1797018031157420636",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "fb9b5999e1f37000",
+                "parentSpanId": "5f355082efcda81d",
+                "name": "history.load",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031168427595",
+                "endTimeUnixNano": "1797018031175562595",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "9bcb6de23169a515",
+                "parentSpanId": "5f355082efcda81d",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031176124678",
+                "endTimeUnixNano": "1797018031183867470",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"services\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "f4f78d3856c5341f",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031189969928",
+                "endTimeUnixNano": "1797018031194518428",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "89f0c7b8725f80df",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "llm.attempt",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031195239761",
+                "endTimeUnixNano": "1797018031211731178",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"attempt\":1,\"call_id\":\"dd565bf5ab0b4cd2b557760c17dc7b77\",\"estimated_usd\":0.0,\"first_text_ms\":null,\"http_status\":200,\"input_tokens\":1633,\"model\":\"gpt-5.4-mini-2026-03-17\",\"outcome\":\"success\",\"output_tokens\":1,\"prompt_version\":\"configs/prompts/agent-v1.txt\",\"snapshot_ref\":\"agent.model_calls:dd565bf5ab0b4cd2b557760c17dc7b77\",\"usage_unavailable_reason\":null}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "a8b7697bce096d86",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "tool.execute",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031213809011",
+                "endTimeUnixNano": "1797018031261713012",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"call_id\":\"call_6c0991349aeb45a1880694dba725867a\",\"outcome\":\"success\",\"tool\":\"get_account\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "6352af0c02f3848d",
+                "parentSpanId": "a8b7697bce096d86",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031217302095",
+                "endTimeUnixNano": "1797018031221579386",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "0a6f34e137e92882",
+                "parentSpanId": "a8b7697bce096d86",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031232924220",
+                "endTimeUnixNano": "1797018031242035720",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"account\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "239206d80aa1ba58",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "tool.execute",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031262922970",
+                "endTimeUnixNano": "1797018031312836762",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"call_id\":\"call_ed1062ac966f4c43bb125db87632e021\",\"outcome\":\"success\",\"tool\":\"get_service_status\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "4f895677a78b92c1",
+                "parentSpanId": "239206d80aa1ba58",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031266876637",
+                "endTimeUnixNano": "1797018031272824887",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "56ebdaea82fef852",
+                "parentSpanId": "239206d80aa1ba58",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031286478803",
+                "endTimeUnixNano": "1797018031295671178",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"services\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "cce3f0950a19d951",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "context.build",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031325402512",
+                "endTimeUnixNano": "1797018031386327637",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"exclusions\":[],\"history_messages\":0}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "74d00f6001f04096",
+                "parentSpanId": "cce3f0950a19d951",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031328655803",
+                "endTimeUnixNano": "1797018031333331345",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "1dcb809dfbffdc54",
+                "parentSpanId": "cce3f0950a19d951",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031347589720",
+                "endTimeUnixNano": "1797018031355901512",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"account\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "e18c7efe3ab6391b",
+                "parentSpanId": "cce3f0950a19d951",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031360676178",
+                "endTimeUnixNano": "1797018031368423720",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"services\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "ec53383ed21ed02a",
+                "parentSpanId": "cce3f0950a19d951",
+                "name": "history.load",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031369339303",
+                "endTimeUnixNano": "1797018031376505553",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "557a0a79c3246add",
+                "parentSpanId": "cce3f0950a19d951",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031377042553",
+                "endTimeUnixNano": "1797018031384588470",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"services\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "47c00542de50578a",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031390285220",
+                "endTimeUnixNano": "1797018031394550178",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "1f2e5a105f368d48",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "llm.attempt",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031395153512",
+                "endTimeUnixNano": "1797018031422643970",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"attempt\":2,\"call_id\":\"2dd6b42c4ab64e3a96828170c6606517\",\"estimated_usd\":0.0,\"first_text_ms\":12.633958016522229,\"http_status\":200,\"input_tokens\":1981,\"model\":\"gpt-5.4-mini-2026-03-17\",\"outcome\":\"success\",\"output_tokens\":10,\"prompt_version\":\"configs/prompts/agent-v1.txt\",\"snapshot_ref\":\"agent.model_calls:2dd6b42c4ab64e3a96828170c6606517\",\"usage_unavailable_reason\":null}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "07d82b312dde2ba4",
+                "parentSpanId": "c5ad5ec96a8a7706",
+                "name": "request.commit",
+                "kind": 1,
+                "startTimeUnixNano": "1797018031432351137",
+                "endTimeUnixNano": "1797018031439009720",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"changed\":true,\"request_id\":\"95a976c696a96553d3188041229829ae\",\"state\":\"completed\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-domain"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusdesk"
+            },
+            "spans": [
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "ebc2c1f9ed9c1f31",
+                "parentSpanId": "68f1c9595da9f63c",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031061081470",
+                "endTimeUnixNano": "1797018031066761511",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "185e0f90451393f3",
+                "parentSpanId": "af6f5ce1cfa317d0",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031124993178",
+                "endTimeUnixNano": "1797018031128928136",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "eb0c44816d9b5d04",
+                "parentSpanId": "1df17312bd421307",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031130054928",
+                "endTimeUnixNano": "1797018031133927553",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "f5265a1223bed943",
+                "parentSpanId": "dde52a02aa8816d1",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031144105845",
+                "endTimeUnixNano": "1797018031148056053",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "8d8a11ab6e996843",
+                "parentSpanId": "15b74fb30340904b",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031153389636",
+                "endTimeUnixNano": "1797018031157360220",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "ae017065e0405ddd",
+                "parentSpanId": "9bcb6de23169a515",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031176522470",
+                "endTimeUnixNano": "1797018031183802970",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "74ef5e0088e76630",
+                "parentSpanId": "f4f78d3856c5341f",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031190398803",
+                "endTimeUnixNano": "1797018031194460636",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "c8ab74c637ee7606",
+                "parentSpanId": "6352af0c02f3848d",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031217754886",
+                "endTimeUnixNano": "1797018031221511386",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "34be6d0a4e74791f",
+                "parentSpanId": "0a6f34e137e92882",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031233562886",
+                "endTimeUnixNano": "1797018031241933386",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "a1f3a7c0b7fc1fb0",
+                "parentSpanId": "4f895677a78b92c1",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031267617012",
+                "endTimeUnixNano": "1797018031272717553",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "6d291a1e36f7ec10",
+                "parentSpanId": "56ebdaea82fef852",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031287257137",
+                "endTimeUnixNano": "1797018031295565845",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "c065cb910aef48e4",
+                "parentSpanId": "74d00f6001f04096",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031329123428",
+                "endTimeUnixNano": "1797018031333245512",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "c898f34d915cbcf5",
+                "parentSpanId": "1dcb809dfbffdc54",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031348119762",
+                "endTimeUnixNano": "1797018031355838012",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "9f3dda90bf0727bb",
+                "parentSpanId": "e18c7efe3ab6391b",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031361058095",
+                "endTimeUnixNano": "1797018031368362428",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "2115558b483bba01",
+                "parentSpanId": "557a0a79c3246add",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031377406887",
+                "endTimeUnixNano": "1797018031384536553",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "95a976c696a96553d3188041229829ae",
+                "spanId": "3195cbc7f9bf9b6c",
+                "parentSpanId": "47c00542de50578a",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797018031390615970",
+                "endTimeUnixNano": "1797018031394506720",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

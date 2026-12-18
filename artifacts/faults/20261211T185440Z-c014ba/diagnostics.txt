@@ -1,0 +1,26 @@
+ Container nimbusagent-701588d8dd-tests-run-52f0eefeef2a Creating 
+ Container nimbusagent-701588d8dd-tests-run-52f0eefeef2a Created 
+test_domain_http_read_failure_and_timeout (__main__.DependencyFaultTests.test_domain_http_read_failure_and_timeout) ... ok
+test_embedding_unavailable_inside_knowledge_tool (__main__.DependencyFaultTests.test_embedding_unavailable_inside_knowledge_tool) ... FAIL
+test_memory_vector_failure_stops_before_model (__main__.DependencyFaultTests.test_memory_vector_failure_stops_before_model) ... ok
+test_vector_partition_failure_inside_graph_then_recovery (__main__.DependencyFaultTests.test_vector_partition_failure_inside_graph_then_recovery) ... ok
+test_write_lost_response_and_natural_lease_recovery (__main__.DependencyFaultTests.test_write_lost_response_and_natural_lease_recovery) ... ok
+
+======================================================================
+FAIL: test_embedding_unavailable_inside_knowledge_tool (__main__.DependencyFaultTests.test_embedding_unavailable_inside_knowledge_tool)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/tests/integration/faults.py", line 83, in test_embedding_unavailable_inside_knowledge_tool
+    self.run_read("search_knowledge", {"query": uuid.uuid4().hex}, False)
+  File "/app/tests/integration/faults.py", line 33, in run_read
+    self.assertEqual(result["state"], "error" if terminal_error else "completed", result)
+AssertionError: 'error' != 'completed'
+- error
++ completed
+ : {'request_id': '7715004ce2345ba3ccaeb54a207deb70', 'dialog_id': 'be077615522347b6bb16d7147d54f782', 'state': 'error', 'text': '', 'result': {'code': 'execution_failed', 'message': 'Execution failed; inspect the request trace and retry with a new key', 'trace_id': '7715004ce2345ba3ccaeb54a207deb70', 'error_type': 'EmbeddingError'}, 'config_fingerprint': '30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a'}
+
+----------------------------------------------------------------------
+Ran 5 tests in 11.045s
+
+FAILED (failures=1)
+

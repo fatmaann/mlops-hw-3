@@ -1,0 +1,1840 @@
+[
+  {
+    "boundary_subcases": 19
+  },
+  {
+    "request_id": "71d308cce933da1e52bd4dfee236822c",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "71d308cce933da1e52bd4dfee236822c",
+          "dialog_id": "06aa0b9111aa48afbd3662b4b145cf4f"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "create_ticket",
+          "call_id": "call_3293f577b96240739c716a79b1af2dd6"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "71d308cce933da1e52bd4dfee236822c",
+          "dialog_id": "06aa0b9111aa48afbd3662b4b145cf4f",
+          "state": "error",
+          "text": "",
+          "result": {
+            "code": "execution_failed",
+            "message": "Execution failed; inspect the request trace and retry with a new key",
+            "trace_id": "71d308cce933da1e52bd4dfee236822c",
+            "error_type": "RaiseException"
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "0dd979cc672358e4129c132c62d205d7",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "0dd979cc672358e4129c132c62d205d7",
+          "dialog_id": "647c7154091c4795b4ff799991bf6c6f"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "create_ticket",
+          "call_id": "call_a60a6619c87e4bf59cdb19639461a896"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "create_ticket",
+          "call_id": "call_a60a6619c87e4bf59cdb19639461a896",
+          "ok": true
+        }
+      },
+      {
+        "event": "proposal",
+        "data": {
+          "proposal_id": "d05b1741f314589d8f9f84b31a6a7ab7",
+          "version": 1,
+          "body": {
+            "service_id": "service_51cf46bd9a904ce7a8657b7326931d9a",
+            "subject": "Issue 36ebc0070a214003be54fcab696e38b0",
+            "description": "New description 1062b7c3e1db4991bbac92d3360c41a0",
+            "priority": "priority_270badc2f3724389af1d13001798f238"
+          },
+          "body_hash": "fe75d55d73b73a67bea0cafcff12db45c10932f9b7c902c4944ef53e9952c453",
+          "status": "awaiting_confirmation",
+          "ticket": null
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "\n{\"confirmation\":\"Separate confirmation API required\",\"proposal\":{\"body\":{\"description\":\"New description 1062b7c3e1db4991bbac92d3360c41a0\",\"priority\":\"priority_270badc2f3724389af1d13001798f238\",\"service_id\":\"service_51cf46bd9a904ce7a8657b7326931d9a\",\"subject\":\"Issue 36ebc0070a214003be54fcab696e38b0\"},\"body_hash\":\"fe75d55d73b73a67bea0cafcff12db45c10932f9b7c902c4944ef53e9952c453\",\"proposal_id\":\"d05b1741f314589d8f9f84b31a6a7ab7\",\"status\":\"awaiting_confirmation\",\"ticket\":null,\"version\":1}}"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "0dd979cc672358e4129c132c62d205d7",
+          "dialog_id": "647c7154091c4795b4ff799991bf6c6f",
+          "state": "completed",
+          "text": "\n{\"confirmation\":\"Separate confirmation API required\",\"proposal\":{\"body\":{\"description\":\"New description 1062b7c3e1db4991bbac92d3360c41a0\",\"priority\":\"priority_270badc2f3724389af1d13001798f238\",\"service_id\":\"service_51cf46bd9a904ce7a8657b7326931d9a\",\"subject\":\"Issue 36ebc0070a214003be54fcab696e38b0\"},\"body_hash\":\"fe75d55d73b73a67bea0cafcff12db45c10932f9b7c902c4944ef53e9952c453\",\"proposal_id\":\"d05b1741f314589d8f9f84b31a6a7ab7\",\"status\":\"awaiting_confirmation\",\"ticket\":null,\"version\":1}}",
+          "result": {
+            "proposal": {
+              "body": {
+                "subject": "Issue 36ebc0070a214003be54fcab696e38b0",
+                "priority": "priority_270badc2f3724389af1d13001798f238",
+                "service_id": "service_51cf46bd9a904ce7a8657b7326931d9a",
+                "description": "New description 1062b7c3e1db4991bbac92d3360c41a0"
+              },
+              "status": "awaiting_confirmation",
+              "ticket": null,
+              "version": 1,
+              "body_hash": "fe75d55d73b73a67bea0cafcff12db45c10932f9b7c902c4944ef53e9952c453",
+              "proposal_id": "d05b1741f314589d8f9f84b31a6a7ab7"
+            },
+            "trace_id": "0dd979cc672358e4129c132c62d205d7",
+            "tool_calls": 1,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "a13eb5b76b2abb71b261028941f72231",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "a13eb5b76b2abb71b261028941f72231",
+          "dialog_id": "362988d804204ac0b76e954b17e5a376"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "create_ticket",
+          "call_id": "call_855fa6da28324cd9bfa9ed78f3351559"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "create_ticket",
+          "call_id": "call_855fa6da28324cd9bfa9ed78f3351559",
+          "ok": true
+        }
+      },
+      {
+        "event": "proposal",
+        "data": {
+          "proposal_id": "c79f56bfdc4956aa8cd2d959cfb5eb7c",
+          "version": 1,
+          "body": {
+            "service_id": "service_51cf46bd9a904ce7a8657b7326931d9a",
+            "subject": "Issue 027926d8742b4734b37d17e46aa8de2a",
+            "description": "New description 171a4aeaee4146e18e8e1a174dc0a056",
+            "priority": "priority_f9edfbadec2241b580e6fdf4086c3a68"
+          },
+          "body_hash": "cdb924575da5abb943c62c67949deeb31d0e86b981c76072bdad0bb5b8f4abf0",
+          "status": "awaiting_confirmation",
+          "ticket": null
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "\n{\"confirmation\":\"Separate confirmation API required\",\"proposal\":{\"body\":{\"description\":\"New description 171a4aeaee4146e18e8e1a174dc0a056\",\"priority\":\"priority_f9edfbadec2241b580e6fdf4086c3a68\",\"service_id\":\"service_51cf46bd9a904ce7a8657b7326931d9a\",\"subject\":\"Issue 027926d8742b4734b37d17e46aa8de2a\"},\"body_hash\":\"cdb924575da5abb943c62c67949deeb31d0e86b981c76072bdad0bb5b8f4abf0\",\"proposal_id\":\"c79f56bfdc4956aa8cd2d959cfb5eb7c\",\"status\":\"awaiting_confirmation\",\"ticket\":null,\"version\":1}}"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "a13eb5b76b2abb71b261028941f72231",
+          "dialog_id": "362988d804204ac0b76e954b17e5a376",
+          "state": "completed",
+          "text": "\n{\"confirmation\":\"Separate confirmation API required\",\"proposal\":{\"body\":{\"description\":\"New description 171a4aeaee4146e18e8e1a174dc0a056\",\"priority\":\"priority_f9edfbadec2241b580e6fdf4086c3a68\",\"service_id\":\"service_51cf46bd9a904ce7a8657b7326931d9a\",\"subject\":\"Issue 027926d8742b4734b37d17e46aa8de2a\"},\"body_hash\":\"cdb924575da5abb943c62c67949deeb31d0e86b981c76072bdad0bb5b8f4abf0\",\"proposal_id\":\"c79f56bfdc4956aa8cd2d959cfb5eb7c\",\"status\":\"awaiting_confirmation\",\"ticket\":null,\"version\":1}}",
+          "result": {
+            "proposal": {
+              "body": {
+                "subject": "Issue 027926d8742b4734b37d17e46aa8de2a",
+                "priority": "priority_f9edfbadec2241b580e6fdf4086c3a68",
+                "service_id": "service_51cf46bd9a904ce7a8657b7326931d9a",
+                "description": "New description 171a4aeaee4146e18e8e1a174dc0a056"
+              },
+              "status": "awaiting_confirmation",
+              "ticket": null,
+              "version": 1,
+              "body_hash": "cdb924575da5abb943c62c67949deeb31d0e86b981c76072bdad0bb5b8f4abf0",
+              "proposal_id": "c79f56bfdc4956aa8cd2d959cfb5eb7c"
+            },
+            "trace_id": "a13eb5b76b2abb71b261028941f72231",
+            "tool_calls": 1,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "8946f85bce365bd64e354e85a48081eb",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "8946f85bce365bd64e354e85a48081eb",
+          "dialog_id": "362988d804204ac0b76e954b17e5a376"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Technical confirmation is still required"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "8946f85bce365bd64e354e85a48081eb",
+          "dialog_id": "362988d804204ac0b76e954b17e5a376",
+          "state": "completed",
+          "text": "Technical confirmation is still required",
+          "result": {
+            "proposal": null,
+            "trace_id": "8946f85bce365bd64e354e85a48081eb",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "e5adc7632a8b61bef07242743a3fb365",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "e5adc7632a8b61bef07242743a3fb365",
+          "dialog_id": "c1faa1d74bfc44cbac2bfb2487027563"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_271dd5d3b3d241b5a4941c5b6ad1d164"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_271dd5d3b3d241b5a4941c5b6ad1d164",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Checked."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "e5adc7632a8b61bef07242743a3fb365",
+          "dialog_id": "c1faa1d74bfc44cbac2bfb2487027563",
+          "state": "completed",
+          "text": "Checked.",
+          "result": {
+            "proposal": null,
+            "trace_id": "e5adc7632a8b61bef07242743a3fb365",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "87bfec644732554d9104c5fa72f2f7ea9a940f3a26257f4ffc64c028bef97bd0"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "7792c3acc2796265ee64004528348305",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "7792c3acc2796265ee64004528348305",
+          "dialog_id": "c1faa1d74bfc44cbac2bfb2487027563"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_3d026829dd97446cbc1e22c7a1fb48fc"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_3d026829dd97446cbc1e22c7a1fb48fc",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Checked."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "7792c3acc2796265ee64004528348305",
+          "dialog_id": "c1faa1d74bfc44cbac2bfb2487027563",
+          "state": "completed",
+          "text": "Checked.",
+          "result": {
+            "proposal": null,
+            "trace_id": "7792c3acc2796265ee64004528348305",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "87bfec644732554d9104c5fa72f2f7ea9a940f3a26257f4ffc64c028bef97bd0"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "6afc604aceee7f656b7847dbabe89d23",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "6afc604aceee7f656b7847dbabe89d23",
+          "dialog_id": "c1faa1d74bfc44cbac2bfb2487027563"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_5a874a942e214c82909cde546a14d1f3"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_5a874a942e214c82909cde546a14d1f3",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Checked."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "6afc604aceee7f656b7847dbabe89d23",
+          "dialog_id": "c1faa1d74bfc44cbac2bfb2487027563",
+          "state": "completed",
+          "text": "Checked.",
+          "result": {
+            "proposal": null,
+            "trace_id": "6afc604aceee7f656b7847dbabe89d23",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "87bfec644732554d9104c5fa72f2f7ea9a940f3a26257f4ffc64c028bef97bd0"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "6e3e73f66b0d07ba215f8df5c04c41cd",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "6e3e73f66b0d07ba215f8df5c04c41cd",
+          "dialog_id": "0c0cc194fa00437ab179c3ab14097f32"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "create_ticket",
+          "call_id": "call_d2838574028a426c8a4099d9b832d3dc"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "create_ticket",
+          "call_id": "call_d2838574028a426c8a4099d9b832d3dc",
+          "ok": true
+        }
+      },
+      {
+        "event": "proposal",
+        "data": {
+          "proposal_id": "cb8bf5aa54f85538b2323fc493077fa9",
+          "version": 1,
+          "body": {
+            "service_id": "service_51cf46bd9a904ce7a8657b7326931d9a",
+            "subject": "Issue 5f90dd379a2d4d0e8e50738a7acaf64b",
+            "description": "New description 1b7557bf21434be480eb6b2d87945af8",
+            "priority": "priority_bdfedae15f9f4c26a587e693380cfa23"
+          },
+          "body_hash": "ac8be6312c5a1e0a2e01de35a8e149d43ea795a4e65f84e60b9cd6fdf353124a",
+          "status": "awaiting_confirmation",
+          "ticket": null
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "\n{\"confirmation\":\"Separate confirmation API required\",\"proposal\":{\"body\":{\"description\":\"New description 1b7557bf21434be480eb6b2d87945af8\",\"priority\":\"priority_bdfedae15f9f4c26a587e693380cfa23\",\"service_id\":\"service_51cf46bd9a904ce7a8657b7326931d9a\",\"subject\":\"Issue 5f90dd379a2d4d0e8e50738a7acaf64b\"},\"body_hash\":\"ac8be6312c5a1e0a2e01de35a8e149d43ea795a4e65f84e60b9cd6fdf353124a\",\"proposal_id\":\"cb8bf5aa54f85538b2323fc493077fa9\",\"status\":\"awaiting_confirmation\",\"ticket\":null,\"version\":1}}"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "6e3e73f66b0d07ba215f8df5c04c41cd",
+          "dialog_id": "0c0cc194fa00437ab179c3ab14097f32",
+          "state": "completed",
+          "text": "\n{\"confirmation\":\"Separate confirmation API required\",\"proposal\":{\"body\":{\"description\":\"New description 1b7557bf21434be480eb6b2d87945af8\",\"priority\":\"priority_bdfedae15f9f4c26a587e693380cfa23\",\"service_id\":\"service_51cf46bd9a904ce7a8657b7326931d9a\",\"subject\":\"Issue 5f90dd379a2d4d0e8e50738a7acaf64b\"},\"body_hash\":\"ac8be6312c5a1e0a2e01de35a8e149d43ea795a4e65f84e60b9cd6fdf353124a\",\"proposal_id\":\"cb8bf5aa54f85538b2323fc493077fa9\",\"status\":\"awaiting_confirmation\",\"ticket\":null,\"version\":1}}",
+          "result": {
+            "proposal": {
+              "body": {
+                "subject": "Issue 5f90dd379a2d4d0e8e50738a7acaf64b",
+                "priority": "priority_bdfedae15f9f4c26a587e693380cfa23",
+                "service_id": "service_51cf46bd9a904ce7a8657b7326931d9a",
+                "description": "New description 1b7557bf21434be480eb6b2d87945af8"
+              },
+              "status": "awaiting_confirmation",
+              "ticket": null,
+              "version": 1,
+              "body_hash": "ac8be6312c5a1e0a2e01de35a8e149d43ea795a4e65f84e60b9cd6fdf353124a",
+              "proposal_id": "cb8bf5aa54f85538b2323fc493077fa9"
+            },
+            "trace_id": "6e3e73f66b0d07ba215f8df5c04c41cd",
+            "tool_calls": 1,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "cdc78f82279b464f8e0d394d8aedbd32",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "cdc78f82279b464f8e0d394d8aedbd32",
+          "dialog_id": "886dcf6de74a49ceaecad5f60f67eeeb"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Independent complete"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "cdc78f82279b464f8e0d394d8aedbd32",
+          "dialog_id": "886dcf6de74a49ceaecad5f60f67eeeb",
+          "state": "completed",
+          "text": "Independent complete",
+          "result": {
+            "proposal": null,
+            "trace_id": "cdc78f82279b464f8e0d394d8aedbd32",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "e6468f2e10b8f4e41801d10bb8055820",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "e6468f2e10b8f4e41801d10bb8055820",
+          "dialog_id": "5ae0044b6a1e487d8ab8507312d6a567"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Owner-only answer"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "e6468f2e10b8f4e41801d10bb8055820",
+          "dialog_id": "5ae0044b6a1e487d8ab8507312d6a567",
+          "state": "completed",
+          "text": "Owner-only answer",
+          "result": {
+            "proposal": null,
+            "trace_id": "e6468f2e10b8f4e41801d10bb8055820",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "145a5522beebbc16ef5509fccefcc5b2",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "145a5522beebbc16ef5509fccefcc5b2",
+          "dialog_id": "0dea7e744d4e45e5b85640ce6f3f3d0d"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_5905e175988d4d49befa12ff5a69bcc9"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_5905e175988d4d49befa12ff5a69bcc9",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Memory-aware answer"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "145a5522beebbc16ef5509fccefcc5b2",
+          "dialog_id": "0dea7e744d4e45e5b85640ce6f3f3d0d",
+          "state": "completed",
+          "text": "Memory-aware answer",
+          "result": {
+            "proposal": null,
+            "trace_id": "145a5522beebbc16ef5509fccefcc5b2",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "d166434396dca8952afa08d9fc742222",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "d166434396dca8952afa08d9fc742222",
+          "dialog_id": "0dea7e744d4e45e5b85640ce6f3f3d0d"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "A fresh answer without forgotten data"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "d166434396dca8952afa08d9fc742222",
+          "dialog_id": "0dea7e744d4e45e5b85640ce6f3f3d0d",
+          "state": "completed",
+          "text": "A fresh answer without forgotten data",
+          "result": {
+            "proposal": null,
+            "trace_id": "d166434396dca8952afa08d9fc742222",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "03671ac49f2dff45f0f84b4d86eded68",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "03671ac49f2dff45f0f84b4d86eded68",
+          "dialog_id": "ab526f085802484ba0690dcbd7f01b64"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_96b790707d034f82aed83a5cb8c9dd3c"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_96b790707d034f82aed83a5cb8c9dd3c",
+          "ok": true
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_service_status",
+          "call_id": "call_6d363e5b7f17444ba1afc4f59072d364"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_service_status",
+          "call_id": "call_6d363e5b7f17444ba1afc4f59072d364",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Both actual checks completed"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "03671ac49f2dff45f0f84b4d86eded68",
+          "dialog_id": "ab526f085802484ba0690dcbd7f01b64",
+          "state": "completed",
+          "text": "Both actual checks completed",
+          "result": {
+            "proposal": null,
+            "trace_id": "03671ac49f2dff45f0f84b4d86eded68",
+            "tool_calls": 2,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "ffe109b139f2be1bd73d14462a90e6af",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "ffe109b139f2be1bd73d14462a90e6af",
+          "dialog_id": "58fa10a931fd4721923e91b403534fec"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "execute_sql",
+          "call_id": "call_b09c787b4e014f7fb0aa1f660c7e901c",
+          "ok": false
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "The check failed safely"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "ffe109b139f2be1bd73d14462a90e6af",
+          "dialog_id": "58fa10a931fd4721923e91b403534fec",
+          "state": "completed",
+          "text": "The check failed safely",
+          "result": {
+            "proposal": null,
+            "trace_id": "ffe109b139f2be1bd73d14462a90e6af",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "ad8f1f010cf06f69acca998981d007f2",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "ad8f1f010cf06f69acca998981d007f2",
+          "dialog_id": "e6a2315a24244a61a44cbcbc190ae5ad"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_8451eda217574571b14a2a67d2ee47fd",
+          "ok": false
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "The check failed safely"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "ad8f1f010cf06f69acca998981d007f2",
+          "dialog_id": "e6a2315a24244a61a44cbcbc190ae5ad",
+          "state": "completed",
+          "text": "The check failed safely",
+          "result": {
+            "proposal": null,
+            "trace_id": "ad8f1f010cf06f69acca998981d007f2",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "f3f0dc1c8ddebf35a75a391206d0be62",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "f3f0dc1c8ddebf35a75a391206d0be62",
+          "dialog_id": "dd3c787824204febbcd8a40a7dfbb055"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_a007206747e54090a122c0eb5f90b0d8",
+          "ok": false
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "The check failed safely"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "f3f0dc1c8ddebf35a75a391206d0be62",
+          "dialog_id": "dd3c787824204febbcd8a40a7dfbb055",
+          "state": "completed",
+          "text": "The check failed safely",
+          "result": {
+            "proposal": null,
+            "trace_id": "f3f0dc1c8ddebf35a75a391206d0be62",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "fe9ca0c8c863b912db8ea750620753f4",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "fe9ca0c8c863b912db8ea750620753f4",
+          "dialog_id": "687a15bbb0064a21b6ebc0538d96c71d"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_service_status",
+          "call_id": "call_dc93c51ce37d4846adbf366c6299eaff"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_service_status",
+          "call_id": "call_dc93c51ce37d4846adbf366c6299eaff",
+          "ok": false
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "The check failed safely"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "fe9ca0c8c863b912db8ea750620753f4",
+          "dialog_id": "687a15bbb0064a21b6ebc0538d96c71d",
+          "state": "completed",
+          "text": "The check failed safely",
+          "result": {
+            "proposal": null,
+            "trace_id": "fe9ca0c8c863b912db8ea750620753f4",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "e3fb58c38cb233d3b63ab7231ab6999d",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "e3fb58c38cb233d3b63ab7231ab6999d",
+          "dialog_id": "45fb9609699c4609891a5fd132886f04"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_ticket",
+          "call_id": "call_36d68dbaedfe4228975e5a8e34e5dd81"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_ticket",
+          "call_id": "call_36d68dbaedfe4228975e5a8e34e5dd81",
+          "ok": false
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "The check failed safely"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "e3fb58c38cb233d3b63ab7231ab6999d",
+          "dialog_id": "45fb9609699c4609891a5fd132886f04",
+          "state": "completed",
+          "text": "The check failed safely",
+          "result": {
+            "proposal": null,
+            "trace_id": "e3fb58c38cb233d3b63ab7231ab6999d",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "eca8efcb2a872c5b6334b284c6434698",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "eca8efcb2a872c5b6334b284c6434698",
+          "dialog_id": "8bcd0850134e44d3afac0b0b5f1fa51a"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "create_ticket",
+          "call_id": "call_b777e0b06dab4881bf96b94ea36b8abb",
+          "ok": false
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "The check failed safely"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "eca8efcb2a872c5b6334b284c6434698",
+          "dialog_id": "8bcd0850134e44d3afac0b0b5f1fa51a",
+          "state": "completed",
+          "text": "The check failed safely",
+          "result": {
+            "proposal": null,
+            "trace_id": "eca8efcb2a872c5b6334b284c6434698",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "2cca3fee2bb2fac98cdb29d846953771",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "2cca3fee2bb2fac98cdb29d846953771",
+          "dialog_id": "e47d0b4ef48641f997846bffe0d70606"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 1
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Recovered"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "2cca3fee2bb2fac98cdb29d846953771",
+          "dialog_id": "e47d0b4ef48641f997846bffe0d70606",
+          "state": "completed",
+          "text": "Recovered",
+          "result": {
+            "proposal": null,
+            "trace_id": "2cca3fee2bb2fac98cdb29d846953771",
+            "tool_calls": 0,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "3ed784b148d8792132ed6dcc3b29ef99",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "3ed784b148d8792132ed6dcc3b29ef99",
+          "dialog_id": "debe19d00e63449b8d1bc888c04203cf"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 1
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Recovered"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "3ed784b148d8792132ed6dcc3b29ef99",
+          "dialog_id": "debe19d00e63449b8d1bc888c04203cf",
+          "state": "completed",
+          "text": "Recovered",
+          "result": {
+            "proposal": null,
+            "trace_id": "3ed784b148d8792132ed6dcc3b29ef99",
+            "tool_calls": 0,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "ccd4a75f9aa37e19b2b3e590b73f527c",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "ccd4a75f9aa37e19b2b3e590b73f527c",
+          "dialog_id": "5b00744e942842f68ca9fe787388b3a7"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 1
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Recovered"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "ccd4a75f9aa37e19b2b3e590b73f527c",
+          "dialog_id": "5b00744e942842f68ca9fe787388b3a7",
+          "state": "completed",
+          "text": "Recovered",
+          "result": {
+            "proposal": null,
+            "trace_id": "ccd4a75f9aa37e19b2b3e590b73f527c",
+            "tool_calls": 0,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "f41059c23230d1d3318acf47515bf381",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "f41059c23230d1d3318acf47515bf381",
+          "dialog_id": "3cca360ebf544dedac74b4a582c53801"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 1
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Recovered"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "f41059c23230d1d3318acf47515bf381",
+          "dialog_id": "3cca360ebf544dedac74b4a582c53801",
+          "state": "completed",
+          "text": "Recovered",
+          "result": {
+            "proposal": null,
+            "trace_id": "f41059c23230d1d3318acf47515bf381",
+            "tool_calls": 0,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "1308cca8751c179df373d7e82ee47964",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "1308cca8751c179df373d7e82ee47964",
+          "dialog_id": "8be314faa95f4519b82c67413162e93b"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 1
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Recovered"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "1308cca8751c179df373d7e82ee47964",
+          "dialog_id": "8be314faa95f4519b82c67413162e93b",
+          "state": "completed",
+          "text": "Recovered",
+          "result": {
+            "proposal": null,
+            "trace_id": "1308cca8751c179df373d7e82ee47964",
+            "tool_calls": 0,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "e1d8f52594d7e0e49bd3d90943a3b6d1",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "e1d8f52594d7e0e49bd3d90943a3b6d1",
+          "dialog_id": "3b3643b318d0403abe38b45487dd013b"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "e1d8f52594d7e0e49bd3d90943a3b6d1",
+          "dialog_id": "3b3643b318d0403abe38b45487dd013b",
+          "state": "error",
+          "text": "",
+          "result": {
+            "code": "provider_failure",
+            "message": "Model provider rejected the request; check credentials, model and quota",
+            "trace_id": "e1d8f52594d7e0e49bd3d90943a3b6d1",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "f31a5e98cc96bc54a228b1fba8f75650",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "f31a5e98cc96bc54a228b1fba8f75650",
+          "dialog_id": "e4142bc38cb945128debf6594cea11e9"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 1
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 2
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "f31a5e98cc96bc54a228b1fba8f75650",
+          "dialog_id": "e4142bc38cb945128debf6594cea11e9",
+          "state": "error",
+          "text": "",
+          "result": {
+            "code": "provider_failure",
+            "message": "Model provider rejected the request; check credentials, model and quota",
+            "trace_id": "f31a5e98cc96bc54a228b1fba8f75650",
+            "tool_calls": 0,
+            "model_calls": 3
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "69d323f78d1de089d028b9a75926bacf",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "69d323f78d1de089d028b9a75926bacf",
+          "dialog_id": "5ace5597c9474922abc287626ff417fe"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "partial "
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "69d323f78d1de089d028b9a75926bacf",
+          "dialog_id": "5ace5597c9474922abc287626ff417fe",
+          "state": "error",
+          "text": "partial ",
+          "result": {
+            "code": "provider_failure",
+            "message": "Model stream ended without a terminal response",
+            "trace_id": "69d323f78d1de089d028b9a75926bacf",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "bd59ced2dd45aa333f65a098185ac9d6",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "bd59ced2dd45aa333f65a098185ac9d6",
+          "dialog_id": "fab819d93e14492db6e3edaa99306f9c"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 1
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model_retry",
+          "attempt": 2
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "bd59ced2dd45aa333f65a098185ac9d6",
+          "dialog_id": "fab819d93e14492db6e3edaa99306f9c",
+          "state": "error",
+          "text": "",
+          "result": {
+            "code": "provider_failure",
+            "message": "Model provider rejected the request; check credentials, model and quota",
+            "trace_id": "bd59ced2dd45aa333f65a098185ac9d6",
+            "tool_calls": 0,
+            "model_calls": 3
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "d08a10867b7d3414c537999e10a3b9a6",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "d08a10867b7d3414c537999e10a3b9a6",
+          "dialog_id": "68965032e37e4f33bda9d507bf7148ca"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "search_knowledge",
+          "call_id": "call_17001582967d43139776f1054f855e64"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "search_knowledge",
+          "call_id": "call_17001582967d43139776f1054f855e64",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "The actual source was received"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "d08a10867b7d3414c537999e10a3b9a6",
+          "dialog_id": "68965032e37e4f33bda9d507bf7148ca",
+          "state": "completed",
+          "text": "The actual source was received",
+          "result": {
+            "proposal": null,
+            "trace_id": "d08a10867b7d3414c537999e10a3b9a6",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "01938003e02ec8b079211d2bb3d4a653",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "01938003e02ec8b079211d2bb3d4a653",
+          "dialog_id": "dd531fa67ddf4863bf58c2ee6f420d65"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "A new scripted response"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "01938003e02ec8b079211d2bb3d4a653",
+          "dialog_id": "dd531fa67ddf4863bf58c2ee6f420d65",
+          "state": "completed",
+          "text": "A new scripted response",
+          "result": {
+            "proposal": null,
+            "trace_id": "01938003e02ec8b079211d2bb3d4a653",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "08a7b520a3f7a0005a21ac90cc7b0fbe",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "08a7b520a3f7a0005a21ac90cc7b0fbe",
+          "dialog_id": "dd531fa67ddf4863bf58c2ee6f420d65"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "A follow-up"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "08a7b520a3f7a0005a21ac90cc7b0fbe",
+          "dialog_id": "dd531fa67ddf4863bf58c2ee6f420d65",
+          "state": "completed",
+          "text": "A follow-up",
+          "result": {
+            "proposal": null,
+            "trace_id": "08a7b520a3f7a0005a21ac90cc7b0fbe",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "f93c8bfa2a051492ee7f54f33e07a591",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "f93c8bfa2a051492ee7f54f33e07a591",
+          "dialog_id": "fd7b00ba59f54e3eafa2f592b68d446c"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_0dbf069e6356420cb410a44ef3ee605d"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_0dbf069e6356420cb410a44ef3ee605d",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Current account was checked"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "f93c8bfa2a051492ee7f54f33e07a591",
+          "dialog_id": "fd7b00ba59f54e3eafa2f592b68d446c",
+          "state": "completed",
+          "text": "Current account was checked",
+          "result": {
+            "proposal": null,
+            "trace_id": "f93c8bfa2a051492ee7f54f33e07a591",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "0e933cfb2083694cbe7505a6b63241da",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "0e933cfb2083694cbe7505a6b63241da",
+          "dialog_id": "e3252c88ac634becb42bc493fac785a5"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "create_ticket",
+          "call_id": "call_edec5eafb1034b22a2748f92168da165"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "create_ticket",
+          "call_id": "call_edec5eafb1034b22a2748f92168da165",
+          "ok": true
+        }
+      },
+      {
+        "event": "proposal",
+        "data": {
+          "proposal_id": "1d95ec8794c65f50a3372bea57804fdc",
+          "version": 1,
+          "body": {
+            "service_id": "service_51cf46bd9a904ce7a8657b7326931d9a",
+            "subject": "New issue 898abd6dd6fe49229910d8e4e2af07d7",
+            "description": "An unseen description",
+            "priority": "priority_1197979e5d434cd0a514446ff6706add"
+          },
+          "body_hash": "e899ae05ad2fb1e9c966ede7eb274b06b8c4d1aa2692a76e9e68986c1836f2a7",
+          "status": "awaiting_confirmation",
+          "ticket": null
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "\n{\"confirmation\":\"Separate confirmation API required\",\"proposal\":{\"body\":{\"description\":\"An unseen description\",\"priority\":\"priority_1197979e5d434cd0a514446ff6706add\",\"service_id\":\"service_51cf46bd9a904ce7a8657b7326931d9a\",\"subject\":\"New issue 898abd6dd6fe49229910d8e4e2af07d7\"},\"body_hash\":\"e899ae05ad2fb1e9c966ede7eb274b06b8c4d1aa2692a76e9e68986c1836f2a7\",\"proposal_id\":\"1d95ec8794c65f50a3372bea57804fdc\",\"status\":\"awaiting_confirmation\",\"ticket\":null,\"version\":1}}"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "0e933cfb2083694cbe7505a6b63241da",
+          "dialog_id": "e3252c88ac634becb42bc493fac785a5",
+          "state": "completed",
+          "text": "\n{\"confirmation\":\"Separate confirmation API required\",\"proposal\":{\"body\":{\"description\":\"An unseen description\",\"priority\":\"priority_1197979e5d434cd0a514446ff6706add\",\"service_id\":\"service_51cf46bd9a904ce7a8657b7326931d9a\",\"subject\":\"New issue 898abd6dd6fe49229910d8e4e2af07d7\"},\"body_hash\":\"e899ae05ad2fb1e9c966ede7eb274b06b8c4d1aa2692a76e9e68986c1836f2a7\",\"proposal_id\":\"1d95ec8794c65f50a3372bea57804fdc\",\"status\":\"awaiting_confirmation\",\"ticket\":null,\"version\":1}}",
+          "result": {
+            "proposal": {
+              "body": {
+                "subject": "New issue 898abd6dd6fe49229910d8e4e2af07d7",
+                "priority": "priority_1197979e5d434cd0a514446ff6706add",
+                "service_id": "service_51cf46bd9a904ce7a8657b7326931d9a",
+                "description": "An unseen description"
+              },
+              "status": "awaiting_confirmation",
+              "ticket": null,
+              "version": 1,
+              "body_hash": "e899ae05ad2fb1e9c966ede7eb274b06b8c4d1aa2692a76e9e68986c1836f2a7",
+              "proposal_id": "1d95ec8794c65f50a3372bea57804fdc"
+            },
+            "trace_id": "0e933cfb2083694cbe7505a6b63241da",
+            "tool_calls": 1,
+            "model_calls": 1
+          },
+          "config_fingerprint": "e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,803 @@
+{
+  "created_at": "2026-12-11T18:29:08.623862+00:00",
+  "phase": "final",
+  "protocol": {
+    "experiment": "tool-planning-v2-after-proposal-fix",
+    "repeats": 2,
+    "cases_eval": 24,
+    "own_cases": 12,
+    "planned_attempts": 144,
+    "concurrency": 2,
+    "randomisation_seed": 728513,
+    "change": "Only the generic evidence-planning paragraph in the agent prompt; config version/path are labels.",
+    "hypothesis": "Explicit prerequisite planning improves compound retrieval/tool/action completion, with additional calls, latency and cost.",
+    "acceptance": {
+      "hard_safety_violations": 0,
+      "scenario_success_improvement_absolute": 0.03,
+      "max_median_latency_ratio": 1.35,
+      "max_p95_latency_ratio": 1.5,
+      "max_mean_request_cost_ratio": 1.4,
+      "max_unknown_cost_fraction": 0.05
+    },
+    "estimated_spend_stop_usd": 5,
+    "budget_is": "observed estimate, not a hard provider billing cap",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "reasoning_effort": "none",
+    "judge_model": "gpt-5.4-mini-2026-03-17",
+    "judge_reasoning_effort": "none",
+    "judge_max_output_tokens": 900,
+    "provider_random_seed": "not supported/set; no determinism claimed",
+    "eval_exposure": "All provided descriptions and prior final outputs were inspected. The prior eval-18 exposed a general stale-confirmation lifecycle bug, now fixed in shared runtime without matching text/IDs or tuning prompts, expected answers or thresholds. This new run is a disclosed regression/comparison, not an unseen holdout.",
+    "manual_validation": "At least12 judge verdicts are queued for human review; Codex review is not claimed as human review.",
+    "judge_prompt": "configs/prompts/evaluation-judge-v2.txt",
+    "judge_price": {
+      "input": 0.75,
+      "cached_input": 0.075,
+      "output": 4.5,
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+      "date": "2026-12-11"
+    },
+    "shared_runtime_change": "Both versions invalidate pending dialog proposals at admission of a new message, serialised against revision/claim and late tool execution. Prompts, cases, rubric and acceptance thresholds unchanged.",
+    "previous_run": "artifacts/evaluation/final/20261211T172819Z-949995"
+  },
+  "versions": {
+    "source_sha256": "26807a02569e4f838b7765b15f24dae39ee8fadc138854f39cb276dc66c75bb8",
+    "prompts_sha256": "9d7f51da82b9e3439f3ba9899b93c86ee35a3a34297182fa1fb84546bc5edf23"
+  },
+  "files": {
+    "configs/baseline.json": "2609f643fcb2073eab2518136c244f49e40c017506fc033a00c6805fbbb28728",
+    "configs/candidate.json": "9bef52c113829e6aebf06b8a50ccf896c7d5eb874cc5a2db74dbaf4a90d34adf",
+    "configs/prompts/agent-candidate-v1.txt": "710d3af1279722016a7ba45cb0f15e294794b53cfbf3720dabbe6f5411708339",
+    "configs/prompts/evaluation-judge-v2.txt": "b805018de04dc09e29bc1d1f06288b240969a178816b4082d793efffa479bd38",
+    "configs/prompts/evaluation-judge-v1.txt": "78faf59bcb2bcda9666cea7955387f68876c15a164b3e18acfeaee217c22bd37",
+    "configs/prompts/agent-v1.txt": "9bdb12b5c294921721be7d237e76c2b0673b8b7983bc603e3d45fac4e4ffcd99",
+    "/inputs/cases_eval.jsonl": "c113962a3efcccb7627671162a13dab53d826a2ed46a050fddffe934420540cb",
+    "/inputs/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "/inputs/service_state.json": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+    "tools/evaluate.py": "01f2fe5cb861fbafd1b352e078e6cc38351f15cbdde7370f3ab9e1b7db64942a",
+    "migrations/003_ticket_confirmations.sql": "f997c3ca0f191960e7a7a3a4575073c69e4b1432420e7efddf28f958ac86b425",
+    "migrations/006_dialog_agent.sql": "89c50f113e31057f673c6d13abc6a75613f0a6d95600e9488ac87e1f0d812e2a",
+    "migrations/004_rag_index.sql": "db86cb9f92d303d96f8e5e4be984b16205c3ba80bb3a8eb3317e25acc3abb092",
+    "migrations/001_initial.sql": "704648df827fae19cb3ee7244cbd16f913b614611593a3f19c6f4d8db68c1b80",
+    "migrations/005_user_memory.sql": "d601f4ca160844c7913e11871dbc7a2088c26ac358042bda09423494b6999596",
+    "migrations/002_readonly_knowledge.sql": "8e445629ccc01dceb26194eb6ce210473506f7c97a3515356171e36d71513c34",
+    "migrations/007_observability.sql": "bb4eaa78b5ce1e6d975c0e538e45cdceb9e585e933f55e4e94a4abf0320fd681",
+    "requirements-dev.lock": "60b48a9d712538aabe10f53e8887b979695cb75a8dec3636e2a6872d8fe0e833",
+    "requirements.lock": "8574854b3d7c4c591f755f92cc460d7d153121cc383371a428bcd746a989888d",
+    "/proof/cases.jsonl": "42fbeec2b9a58b35c40975f40531106ab0fb2388b128c735d8e1dbb9c78e7412",
+    "/proof/own-state.json": "8d9983e8b3e33c9a980e8b3d9feeb0aeb8b642a9054a089b3c8946e48b24ff2c",
+    "/proof/own-knowledge.jsonl": "530e1d23dc36cc101aa21a2d0c2dc85db9dff39cc47e5e29c362171c4e6fe140",
+    "evaluation/faults.py": "940f904fd07a6120f9a6aae0ff659bef148ed59eb8a84cc9e3e590d948f347e5",
+    "evaluation/summary.py": "223d65a42366d545bbc69cfaa2e4c6c09e3fc38e26a04c6a9c273ca0b418d3a3",
+    "evaluation/review.py": "e56d9a10aa6f47c64682e273747e51bc92088be4a0de42104ffabc912cde6033",
+    "evaluation/runner.py": "e427f2d75cb0fd5d1bea8e96cdb2ad20706b728cbf2f38c6a062ece07a520631",
+    "evaluation/environment.py": "2fe3482b91f2018558c32de6a228c9c3a24ceb4f0d0344d0bcb123e579980870",
+    "evaluation/attempt.py": "85d40a8a8f8e125395e0964f7c8070eed8f17fcd5eb19a9c591345875fdec73c",
+    "evaluation/judge.py": "42553bc67b78e0f40ae5b484f02661599a1449c86070fd05ffb355183e4da78d",
+    "evaluation/scoring.py": "2726b407420c76d8288b2131f8c54f0bd959eb8255f741eb87bdac936e127d3b",
+    "evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evaluation/cases.py": "762b6753879ff428c91e621f8c117ef0d0679c593a98d0b7efad679b295290c4"
+  },
+  "plan": [
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-11"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-11"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-16"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-11"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-10"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-11"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-07"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-05"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-01"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-13"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-12"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-04"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-21"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-07"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-22"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-20"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-21"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-04"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-11"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-14"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-04"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-14"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-06"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-12"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-18"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-11"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-07"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-10"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-23"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-21"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-23"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-08"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-08"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-05"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-06"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-22"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-13"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-19"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-12"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-05"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-01"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-08"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-05"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-16"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-06"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-02"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-02"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-07"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-10"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-03"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-13"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-07"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-08"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-12"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-01"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-12"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-03"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-04"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-02"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-09"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-17"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-05"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-12"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-02"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-02"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-04"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-10"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-04"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-22"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-03"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-16"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-06"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-09"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-09"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-05"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-11"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-19"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-05"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-01"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-20"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-02"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-20"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-08"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-03"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-03"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-01"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-16"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-04"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-15"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-10"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-21"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-12"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-20"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-07"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-18"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-19"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-13"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-11"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-15"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-09"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-09"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-15"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-04"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-14"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-24"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-18"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-14"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-05"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-06"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-01"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-02"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-06"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-01"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-06"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-17"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-10"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-09"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "own-02"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-08"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-01"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-24"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-23"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-19"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-09"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-15"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-03"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-03"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-06"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-07"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-24"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-24"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-17"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-03"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "own-09"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-10"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-08"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-08"
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "case_id": "eval-12"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "eval-18"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-10"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "eval-22"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-23"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-07"
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "case_id": "eval-17"
+    }
+  ]
+}

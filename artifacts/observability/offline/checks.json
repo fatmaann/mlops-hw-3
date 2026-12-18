@@ -1,0 +1,14 @@
+{
+  "tests_run": 2,
+  "successful": true,
+  "failures": 0,
+  "errors": 0,
+  "provider": "scripted-protocol-only",
+  "semantic_quality_checked": false,
+  "trace_families": 4,
+  "namespace": "scope_34d52a90f33145a3b4764cd188f3f298",
+  "checked_at": "2026-12-11T19:40:48.187734+00:00",
+  "restart_preserved_traces_and_metrics": true,
+  "randomised_source_data": true,
+  "temporary_resources_removed": true
+}

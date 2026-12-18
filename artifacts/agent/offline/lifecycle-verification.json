@@ -1,0 +1,23 @@
+{
+  "implementation_files": {
+    "src/nimbusdesk/agent/store.py": "fdd57297618b5e0a5b430fd47a637cfd1319da4c8e756963aa12ea82bce89136",
+    "src/nimbusdesk/agent/router.py": "0d1ec70eff911f02e588771b14f7d24af6239b22efb19adc524abb159a984ae0",
+    "src/nimbusdesk/agent/dialog_lock.py": "5c98335eba74542b8e4a53c92925e3c4fb7dd7e562991e79ab98647adfd1f5b4",
+    "src/nimbusdesk/domain/proposals.py": "2af0f0e1bbc7e051350fba4376cbb1167c29fc9496697258250af70dafdd8269",
+    "tests/integration/agent_http.py": "af536638085bb632c30bfc11bb0c3742200d056d8bb110501dd296891c115b01",
+    "tests/integration/proposal_lifecycle_http.py": "a42868edd0aa6d0a9df3029fec926d495e288b4cda1f0ecfa72f4c9fc47afef3",
+    "tools/check_agent.py": "f5b4af18258a6c1323f549f7668c3bab879bb038caf23dca0cfae2b79bfa29be"
+  },
+  "normal_check": "make check",
+  "unit_tests": 45,
+  "agent_http_groups": 16,
+  "lifecycle_http_groups": 6,
+  "domain_http_groups": 13,
+  "observability_http_groups": 2,
+  "restart_rejected_stale_confirmation": true,
+  "new_production_dependencies": [],
+  "new_migrations": [],
+  "claim_boundary": "Only confirming/created survive later new turns. A failed confirm-request before claim does not reserve the proposal.",
+  "infrastructure_retry": "First observability startup collided with concurrently allocated evaluation Docker subnet before sending requests; retried after evaluation network creation, no daemon/config changes.",
+  "failed_fixture_run": "artifacts/agent/attempts/nimbusagent-7a8aa254e2"
+}

@@ -1,0 +1,16 @@
+{
+  "public_files_scanned": 174,
+  "known_secret_leaks": [],
+  "broken_links": [],
+  "changed_original_inputs": [],
+  "temporary_resources": {
+    "container": [],
+    "network": [],
+    "volume": []
+  },
+  "removed_generated_bytecode_files": 60,
+  "env_modes": {
+    ".env": "0o600",
+    ".env.auth": "0o600"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-11T16:54:58.759964+00:00",
+  "checks": [
+    "real_dependency_health_without_openai",
+    "seed_twice_no_duplicates_on_changed_data",
+    "seed_preserves_new_ticket_and_modified_account",
+    "role_separation_and_own_schema_access",
+    "agent_cannot_insert_update_delete_knowledge",
+    "runtime_excludes_evaluation_files_and_other_role_secrets",
+    "invalid_corpus_rejected_without_partial_writes_and_retry_is_safe",
+    "database_and_jaeger_trace_survive_down_up",
+    "health_reports_dependency_failure_and_recovers"
+  ],
+  "input_counts": {
+    "accounts": 2,
+    "identities": 4,
+    "service_statuses": 6,
+    "tickets": 3,
+    "documents": 27
+  },
+  "trace_id": "8bdf0039cdc921e3b602e083cb73fa6e",
+  "config_fingerprint": "fea04842d22d97a4b84d2ad5d79ed2919829ccfa7c5e90c4ea97f1cfafa36392",
+  "paid_calls": 0
+}

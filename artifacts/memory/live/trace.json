@@ -1,0 +1,44 @@
+{
+  "result": {
+    "resourceSpans": [
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusdesk.memory"
+            },
+            "spans": [
+              {
+                "traceId": "c9246e7d761fcbe37a6a156053026f1c",
+                "spanId": "4a0be17d27467099",
+                "name": "memory.search",
+                "kind": 1,
+                "startTimeUnixNano": "1797000040922692920",
+                "endTimeUnixNano": "1797000041283377628",
+                "attributes": [
+                  {
+                    "key": "memory.retrieval",
+                    "value": {
+                      "stringValue": "{\"budget_method\":\"utf8_bytes_upper_bound\",\"candidates\":[{\"memory_id\":\"79dfa81d03e74bc4b7eaeedc46e9ec91\",\"score\":0.49994195979747624,\"version\":1},{\"memory_id\":\"f4820169706e48d3ba389803cdeeb5ad\",\"score\":0.14671559110088395,\"version\":1},{\"memory_id\":\"1748088cdd404264aaf9247c24b1b324\",\"score\":0.13216706109916876,\"version\":1}],\"config_fingerprint\":\"0f6c9b6b61ddfa2e513ddfdf1bee59507bba5524e14afef9a6136ceef2fcf589\",\"context_utf8_bytes\":574,\"dropped\":[],\"filters\":{\"deleted\":false,\"namespace\":\"scope_a1a8fda4c65e4b26b93dc9e39e7e0c82\",\"tenant_id\":\"org_c068a3045d724b87bbbc4e3cfef5d985\",\"user_id\":\"user_94922424738b4254bdfa30c3fd74e988\",\"version\":\"current\"},\"pipeline_id\":\"73eb4fd494c62d778be26978a1842c2520ddfae7f709c502acdcea574b7199a9\",\"recheck_removed\":0,\"selected\":[\"79dfa81d03e74bc4b7eaeedc46e9ec91\",\"f4820169706e48d3ba389803cdeeb5ad\",\"1748088cdd404264aaf9247c24b1b324\"],\"snapshot_ref\":\"agent.memory_retrieval_events:c9246e7d761fcbe37a6a156053026f1c\",\"token_budget\":2000,\"token_upper_bound\":574,\"trust\":\"untrusted_user_memory\"}"
+                    }
+                  }
+                ],
+                "status": {}
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

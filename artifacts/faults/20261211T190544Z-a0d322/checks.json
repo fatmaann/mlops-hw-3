@@ -1,0 +1,10 @@
+{
+  "tests_run": 6,
+  "successful": true,
+  "provider": "scripted-protocol-only",
+  "semantic_quality_checked": false,
+  "checked_at": "2026-12-11T19:07:01.175358+00:00",
+  "restart_preserved_request_and_history": true,
+  "randomised_source_data": true,
+  "temporary_resources_removed": true
+}

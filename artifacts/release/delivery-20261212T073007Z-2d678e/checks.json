@@ -1,0 +1,36 @@
+{
+  "public_files": 937,
+  "successful": true,
+  "commands": [
+    {
+      "command": "configure",
+      "exit_code": 0
+    },
+    {
+      "command": "compose-config",
+      "exit_code": 0
+    },
+    {
+      "command": "check",
+      "exit_code": 0
+    },
+    {
+      "command": "check-environment",
+      "exit_code": 0
+    },
+    {
+      "command": "release-status",
+      "exit_code": 0
+    },
+    {
+      "command": "down",
+      "exit_code": 0
+    }
+  ],
+  "independent_copy": true,
+  "compose_file": "compose.yaml",
+  "build_contexts_in_copy": true,
+  "no_existing_env_or_auth_or_git": true,
+  "generated_fresh_secrets": true,
+  "paid_api_calls": 0
+}

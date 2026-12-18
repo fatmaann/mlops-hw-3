@@ -1,0 +1,12 @@
+{
+  "commands": [
+    "up",
+    "seed",
+    "health",
+    "down",
+    "clean"
+  ],
+  "started_without_env": true,
+  "down_preserved_volumes": true,
+  "clean_removed_only_temporary_project_volumes": true
+}

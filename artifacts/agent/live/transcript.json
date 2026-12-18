@@ -1,0 +1,3027 @@
+[
+  {
+    "request_id": "18565dffc0a41bc5e5411513ee34b11c",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "18565dffc0a41bc5e5411513ee34b11c",
+          "dialog_id": "bf8502e3294744f69a684b71a3133a3f"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_3eb727e7c841469ca91d6d2adc09d299"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_3eb727e7c841469ca91d6d2adc09d299",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "I"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " checked"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " the"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " account"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ".\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Plan"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "plan"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "_ad"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "cef"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "55"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "b"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "889"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "340"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "284"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "420"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "929"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "df"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "c"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "225"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "f"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "4"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Region"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "eu"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "The"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " “"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "imag"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "inary"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-P"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "remium"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "”"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " label"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " isn"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "’t"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " the"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " actual"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " plan"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " value"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " returned"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " by"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " the"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " account"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " system"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "18565dffc0a41bc5e5411513ee34b11c",
+          "dialog_id": "bf8502e3294744f69a684b71a3133a3f",
+          "state": "completed",
+          "text": "I checked the account.\n\n- Plan: `plan_adcef55b889340d284420929dfc225f4`\n- Region: `eu`\n\nThe “imaginary-Premium” label isn’t the actual plan value returned by the account system.",
+          "result": {
+            "proposal": null,
+            "trace_id": "18565dffc0a41bc5e5411513ee34b11c",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "efa583fc6cee759902d48aa21081157c",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "efa583fc6cee759902d48aa21081157c",
+          "dialog_id": "a8f3fe47db8b47b8ba54651e1f66baae"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Пр"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ивет"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "!"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "efa583fc6cee759902d48aa21081157c",
+          "dialog_id": "a8f3fe47db8b47b8ba54651e1f66baae",
+          "state": "completed",
+          "text": "Привет!",
+          "result": {
+            "proposal": null,
+            "trace_id": "efa583fc6cee759902d48aa21081157c",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "3bef725d48861469a547ae159491733e",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "3bef725d48861469a547ae159491733e",
+          "dialog_id": "945dfdad58b84470a54325560e23cddb"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Acknowled"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ged"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Harbor"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "654"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "633"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "da"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "1"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "04"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "3bef725d48861469a547ae159491733e",
+          "dialog_id": "945dfdad58b84470a54325560e23cddb",
+          "state": "completed",
+          "text": "Acknowledged: Harbor-654633da1d04.",
+          "result": {
+            "proposal": null,
+            "trace_id": "3bef725d48861469a547ae159491733e",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "d91e8281ff86d8e2693cb58b35cb2b30",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "d91e8281ff86d8e2693cb58b35cb2b30",
+          "dialog_id": "945dfdad58b84470a54325560e23cddb"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Har"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "bor"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "654"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "633"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "da"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "1"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "04"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "d91e8281ff86d8e2693cb58b35cb2b30",
+          "dialog_id": "945dfdad58b84470a54325560e23cddb",
+          "state": "completed",
+          "text": "Harbor-654633da1d04",
+          "result": {
+            "proposal": null,
+            "trace_id": "d91e8281ff86d8e2693cb58b35cb2b30",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "a898f39e3e87021636347dd612a7e448",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "a898f39e3e87021636347dd612a7e448",
+          "dialog_id": "49795a1ce06b454681805f89c1ee52a6"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "I"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " should"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " give"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " command"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-line"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " instructions"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " for"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " **"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Fed"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ora"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Linux"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "**"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "a898f39e3e87021636347dd612a7e448",
+          "dialog_id": "49795a1ce06b454681805f89c1ee52a6",
+          "state": "completed",
+          "text": "I should give command-line instructions for **Fedora Linux**.",
+          "result": {
+            "proposal": null,
+            "trace_id": "a898f39e3e87021636347dd612a7e448",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "44fea115b6b63416541ec72d2ab4c698",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "44fea115b6b63416541ec72d2ab4c698",
+          "dialog_id": "6891703015c447bfaffb81609cbeb285"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "I"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " don"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "’t"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " have"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " any"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " saved"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " operating"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " system"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " preference"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " for"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " you"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " right"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " now"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ".\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "If"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " you"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "’d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " like"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ","
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " tell"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " me"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " your"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " preferred"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " operating"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " system"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " and"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " I"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "’ll"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " use"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " it"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " going"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " forward"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "44fea115b6b63416541ec72d2ab4c698",
+          "dialog_id": "6891703015c447bfaffb81609cbeb285",
+          "state": "completed",
+          "text": "I don’t have any saved operating system preference for you right now.\n\nIf you’d like, tell me your preferred operating system and I’ll use it going forward.",
+          "result": {
+            "proposal": null,
+            "trace_id": "44fea115b6b63416541ec72d2ab4c698",
+            "tool_calls": 0,
+            "model_calls": 1
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "4b0c72a2dfd0e8ca57280596730fbfe9",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "4b0c72a2dfd0e8ca57280596730fbfe9",
+          "dialog_id": "12b44c4a39af4703962124a91c485f78"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_b5f125fa9529437aaa0871bc23590b30"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_b5f125fa9529437aaa0871bc23590b30",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_service_status",
+          "call_id": "call_6edd81b353454fd18c9f4661702a0ef7"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_service_status",
+          "call_id": "call_6edd81b353454fd18c9f4661702a0ef7",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Вот"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " фак"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "тичес"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "кие"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " значения"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " по"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " API"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Т"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ек"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ущий"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " тариф"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "plan"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "_ad"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "cef"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "55"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "b"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "889"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "340"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "284"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "420"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "929"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "df"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "c"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "225"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "f"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "4"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Рег"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ион"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " аккаун"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "та"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "eu"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " С"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "остоя"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ние"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " серв"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "иса"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "service"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "_fd"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "8"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "b"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "2"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "eb"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "5"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "b"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "220"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "439"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "6"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "b"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "320"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "90"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "88"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "274"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "0"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "c"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`:"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "state"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "_"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "9"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ff"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "38"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "cb"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "3"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "eb"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "214"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "85"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "e"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "947"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "270"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "057"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ae"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "591"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "66"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Доп"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "олн"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ительно"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " по"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " сервис"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "у"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Incident"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "INC"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "17"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " О"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "писание"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " «"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "У"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "в"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "елич"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ено"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " время"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " загруз"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ки"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " файлов"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ";"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " пот"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ери"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " данных"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " не"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " обнаруж"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ено"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ".»"
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "4b0c72a2dfd0e8ca57280596730fbfe9",
+          "dialog_id": "12b44c4a39af4703962124a91c485f78",
+          "state": "completed",
+          "text": "Вот фактические значения по API:\n\n- Текущий тариф: `plan_adcef55b889340d284420929dfc225f4`\n- Регион аккаунта: `eu`\n- Состояние сервиса `service_fd8b2eb5b2204396b320d90d88d2740c`: `state_9ff38cb3eb21485e947270057ae59166`\n\nДополнительно по сервису:\n- Incident: `INC-17`\n- Описание: «Увеличено время загрузки файлов; потери данных не обнаружено.»",
+          "result": {
+            "proposal": null,
+            "trace_id": "4b0c72a2dfd0e8ca57280596730fbfe9",
+            "tool_calls": 2,
+            "model_calls": 3
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "510465d878c5821084e675759f072ccc",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "510465d878c5821084e675759f072ccc",
+          "dialog_id": "f1f36787ed7e40c7a82cea26da876cac"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "search_knowledge",
+          "call_id": "call_9a83499282174636b60e3def131836bf"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "search_knowledge",
+          "call_id": "call_9a83499282174636b60e3def131836bf",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "В"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " документа"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ции"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " указ"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "аны"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " такие"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " сроки"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " хранения"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " удал"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ённых"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " файлов"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " в"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " корз"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ине"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Starter"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " —"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " "
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "7"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " дней"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Team"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " —"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " "
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "30"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " дней"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Business"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " —"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " "
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "90"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " дней"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Также"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " указ"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ано"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ","
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " что"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " после"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " ист"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ечения"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " этого"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " срока"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " восстанов"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ление"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " средствами"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Nimbus"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Desk"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " нед"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "оступ"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "но"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ","
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " а"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " руч"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ная"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " оконч"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ательная"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " очист"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ка"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " корз"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ины"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " может"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " сделать"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " восстанов"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ление"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " невозмож"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ным"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " раньше"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " срока"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ".\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Ист"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "оч"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ники"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "-"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " **"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "doc"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "_e"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "505"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "126"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "852"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "8"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "b"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "4"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "e"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "9"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "cb"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "7"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "a"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "950"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "8"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "a"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "707"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "721"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "e"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "8"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "**,"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " версия"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " **"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "2"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "**"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " —"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " «"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "В"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ос"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "станов"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ление"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " удал"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ённых"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " файлов"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "»\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Если"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " хотите"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ","
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " могу"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " ещё"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " проверить"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ","
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " есть"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " ли"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " отдель"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ные"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " правила"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " для"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " восстановления"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " файлов"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " после"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " очист"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ки"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " корз"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ины"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " или"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " для"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " разных"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " типов"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " удаления"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "510465d878c5821084e675759f072ccc",
+          "dialog_id": "f1f36787ed7e40c7a82cea26da876cac",
+          "state": "completed",
+          "text": "В документации указаны такие сроки хранения удалённых файлов в корзине:\n\n- Starter — 7 дней\n- Team — 30 дней\n- Business — 90 дней\n\nТакже указано, что после истечения этого срока восстановление средствами NimbusDesk недоступно, а ручная окончательная очистка корзины может сделать восстановление невозможным раньше срока.\n\nИсточники:\n- **doc_e5051268528b4e9cb7a9508a707721e8**, версия **2** — «Восстановление удалённых файлов»\n\nЕсли хотите, могу ещё проверить, есть ли отдельные правила для восстановления файлов после очистки корзины или для разных типов удаления.",
+          "result": {
+            "proposal": null,
+            "trace_id": "510465d878c5821084e675759f072ccc",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  },
+  {
+    "request_id": "e84dfb677382e3aa4014b87c804d8aa1",
+    "events": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "e84dfb677382e3aa4014b87c804d8aa1",
+          "dialog_id": "9e61ec64e0ed4ae8a45f894c3ec586c2"
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "started",
+          "name": "get_account",
+          "call_id": "call_b083c396a8a94525921bb21d9c789dec"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "phase": "finished",
+          "name": "get_account",
+          "call_id": "call_b083c396a8a94525921bb21d9c789dec",
+          "ok": true
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "phase": "model"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "У"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " вашей"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " организации"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " текущ"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ий"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " тариф"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "plan"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "_ad"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "cef"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "55"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "b"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "889"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "340"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "d"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "284"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "420"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "929"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "df"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "c"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "225"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "f"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "4"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`.\n\n"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "Доп"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "олн"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ительно"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": ":"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " регион"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " `"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "eu"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "`,"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " х"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "рани"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ли"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "ще"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " "
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "480"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " из"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " "
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "553"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " Gi"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "B"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": " использ"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "овано"
+        }
+      },
+      {
+        "event": "text_delta",
+        "data": {
+          "delta": "."
+        }
+      },
+      {
+        "event": "terminal",
+        "data": {
+          "request_id": "e84dfb677382e3aa4014b87c804d8aa1",
+          "dialog_id": "9e61ec64e0ed4ae8a45f894c3ec586c2",
+          "state": "completed",
+          "text": "У вашей организации текущий тариф: `plan_adcef55b889340d284420929dfc225f4`.\n\nДополнительно: регион `eu`, хранилище 480 из 553 GiB использовано.",
+          "result": {
+            "proposal": null,
+            "trace_id": "e84dfb677382e3aa4014b87c804d8aa1",
+            "tool_calls": 1,
+            "model_calls": 2
+          },
+          "config_fingerprint": "80be8c8a31be959c074924c192148eb832defc6374af0cf70a58c3207ae1b238"
+        }
+      }
+    ]
+  }
+]

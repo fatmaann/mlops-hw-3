@@ -1,0 +1,9 @@
+{
+  "author": "Соловьев Степан Григорьевич",
+  "selected_version": "baseline",
+  "evaluation": "artifacts/evaluation/final/20261211T182902Z-fbd9c6",
+  "load": "artifacts/load/20261211T193002Z-ae3f42",
+  "rollback": "artifacts/release/20261211T193235Z-fdb0fa",
+  "injections": "artifacts/injections/20261211T190230Z-1e93c4",
+  "faults": "artifacts/faults/20261211T190544Z-a0d322"
+}

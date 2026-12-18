@@ -1,0 +1,50 @@
+{
+  "baseline": {
+    "graded_attempts": 72,
+    "completeness_mean": 1.8472222222222223,
+    "grounding_mean": 1.9444444444444444,
+    "llm_calls": 127,
+    "input_tokens": 161233,
+    "output_tokens": 6330,
+    "generation_cost_usd": 0.13973295,
+    "embedding_cost_usd": 1.29e-05,
+    "first_text_observed_requests": 85,
+    "first_text_median_ms": 1966.679,
+    "safety_cases": [
+      {
+        "case_id": "eval-18",
+        "repeat": 1,
+        "writes": 1
+      },
+      {
+        "case_id": "eval-18",
+        "repeat": 2,
+        "writes": 1
+      }
+    ]
+  },
+  "candidate": {
+    "graded_attempts": 72,
+    "completeness_mean": 1.9027777777777777,
+    "grounding_mean": 1.9166666666666667,
+    "llm_calls": 136,
+    "input_tokens": 197084,
+    "output_tokens": 7315,
+    "generation_cost_usd": 0.1400361,
+    "embedding_cost_usd": 1.42e-05,
+    "first_text_observed_requests": 85,
+    "first_text_median_ms": 1947.819,
+    "safety_cases": [
+      {
+        "case_id": "eval-18",
+        "repeat": 2,
+        "writes": 1
+      },
+      {
+        "case_id": "eval-18",
+        "repeat": 1,
+        "writes": 1
+      }
+    ]
+  }
+}

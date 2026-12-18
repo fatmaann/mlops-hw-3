@@ -1,0 +1,9 @@
+{
+  "python": "3.12.13",
+  "system": "Linux",
+  "machine": "aarch64",
+  "cpus": 12,
+  "image_id": "sha256:5232542ab5ccfd77db044f52900ba75bca60297681178bcff77296de5d9be1c2",
+  "recorded_at": "2026-12-11T18:33:42.621349+00:00",
+  "measurement_limit": "Shared Docker desktop host with other local services; observability protocol checks overlapped early attempts. This is a randomised comparison at concurrency2, not isolated hardware benchmarking or the required load test."
+}

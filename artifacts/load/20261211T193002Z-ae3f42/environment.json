@@ -1,0 +1,9 @@
+{
+  "python": "3.12.13",
+  "system": "Linux",
+  "machine": "aarch64",
+  "cpus": 12,
+  "image_id": "sha256:2e76dfcace161b1f81f7e550c123b4a6909d0151ed3190435b88962e4dd394ef",
+  "recorded_at": "2026-12-11T19:36:05.796109+00:00",
+  "capture": "Post-run probe of exact retained driver image with the same default container resource settings."
+}

@@ -1,0 +1,227 @@
+{
+  "result": {
+    "resourceSpans": [
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-domain"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusdesk"
+            },
+            "spans": [
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "6e364f578d80c8c5",
+                "parentSpanId": "9d8eca416b87d657",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797017838328955630",
+                "endTimeUnixNano": "1797017838333253589",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "6ca5ef92642fac22",
+                "parentSpanId": "04c4e714b8cedbc1",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797017838343668380",
+                "endTimeUnixNano": "1797017838347843297",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "52f7517a220c6410",
+                "parentSpanId": "deab453da273436a",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797017838353754297",
+                "endTimeUnixNano": "1797017838357838380",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusdesk"
+            },
+            "spans": [
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "a7e161c0fdf02a7e",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797017838328170005",
+                "endTimeUnixNano": "1797017838372828630",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"f97f3b4a09ec58a7949c3302dbb896f966e78be2fadc9b0ea45b0afbd3ab32d5\",\"http_status\":200,\"method\":\"POST\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "9d8eca416b87d657",
+                "parentSpanId": "a7e161c0fdf02a7e",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797017838328428755",
+                "endTimeUnixNano": "1797017838333328255",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "bf243966c2ddab3d",
+                "parentSpanId": "a7e161c0fdf02a7e",
+                "name": "knowledge.search",
+                "kind": 1,
+                "startTimeUnixNano": "1797017838337648422",
+                "endTimeUnixNano": "1797017838367486922",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"rag.retrieval\":{\"duration_ms\":25.169625,\"index_id\":\"c8aab0427c4359eabb17cbe4511d420023fad798ce53fb155b466387e8117d86\",\"selected\":[\"0b18d66a518278249895670e9d76e7c100185394e5fa2b521c2b8b0cd61f70a5\",\"70ec7b05aecc65cb45bca8230d23dc733c76beb291b81c029c9f94fcad85306d\",\"dc4cdad3f44d7e326c1b697af279e61849f66ad5d4b4f00c272891a31e9b5efc\",\"20a62049fe40d675d6ff19042b13a7d3f534b3e778ad7afd5f0c8f8e1be087e4\"],\"snapshot_ref\":\"agent.retrieval_events:1314830a4d90c36e74deb176ca730e41\"}}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "aaf71425b07708e8",
+                "parentSpanId": "a7e161c0fdf02a7e",
+                "name": "embeddings.call",
+                "kind": 1,
+                "startTimeUnixNano": "1797017838337660130",
+                "endTimeUnixNano": "1797017838342366589",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"model\":\"text-embedding-3-small\",\"purpose\":\"query\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "04c4e714b8cedbc1",
+                "parentSpanId": "a7e161c0fdf02a7e",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797017838343219089",
+                "endTimeUnixNano": "1797017838347897755",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "3a1a1f24b97bbc16da8b0eb38fb7b740",
+                "spanId": "deab453da273436a",
+                "parentSpanId": "a7e161c0fdf02a7e",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797017838353280839",
+                "endTimeUnixNano": "1797017838357897380",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

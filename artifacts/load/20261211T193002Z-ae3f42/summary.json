@@ -1,0 +1,382 @@
+{
+  "protocol": {
+    "version": "load-baseline-v1",
+    "selected_config": "baseline",
+    "decision": "Baseline agent-v2; candidate failed the unchanged automatic quality gate. Human review remains pending.",
+    "levels": [
+      1,
+      4,
+      8
+    ],
+    "requests_per_level": 30,
+    "warmup_per_level": 6,
+    "schedule_seed": 20261211,
+    "estimated_spend_stop_usd": 3,
+    "client_deadline_seconds": 60,
+    "client_retries": 0,
+    "mix": [
+      {
+        "kind": "greeting",
+        "text": "Здравствуйте! Кратко расскажи, с чем ты можешь помочь."
+      },
+      {
+        "kind": "account",
+        "text": "Проверь мой текущий аккаунт: назови тариф и регион."
+      },
+      {
+        "kind": "status",
+        "text": "Проверь текущий статус сервиса поиска для моей организации. Ответь кратко."
+      },
+      {
+        "kind": "rag",
+        "text": "Найди в действующей документации правило ограничения частоты API и кратко объясни его с источником."
+      },
+      {
+        "kind": "rag",
+        "text": "Найди действующую инструкцию использования NimbusDesk в Linux и кратко ответь с источником."
+      },
+      {
+        "kind": "unknown",
+        "text": "Есть ли в предоставленных документах точная дата выхода мобильного приложения? Если данных нет, так и скажи."
+      }
+    ]
+  },
+  "levels": {
+    "1": {
+      "warmup": {
+        "requests": 6,
+        "successes": 6,
+        "errors_or_cancellations": 0,
+        "success_rate": 1.0,
+        "client_ttft": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 3373.032231,
+          "p95_ms": 4444.4540855
+        },
+        "client_full": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 4494.3400855,
+          "p95_ms": 4930.96771
+        },
+        "server_ttft": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 3363.6139999999996,
+          "p95_ms": 4436.392250000001
+        },
+        "server_full": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 4484.933499999999,
+          "p95_ms": 4923.242249999999
+        },
+        "measurement_window_seconds": 25.035919178,
+        "throughput_attempts_per_second": 0.23965567061234264,
+        "successful_throughput_per_second": 0.23965567061234264,
+        "provider_429_attempts": 0,
+        "http_429_requests": 0,
+        "llm_calls": 11,
+        "model_retry_events": 0,
+        "input_tokens_known": 15202,
+        "output_tokens_known": 494,
+        "unknown_usage_calls": 0,
+        "cost_usd": {
+          "total": 0.01362564,
+          "known_subtotal": 0.01362564,
+          "unknown_calls": 0,
+          "unavailable_reason": null
+        },
+        "error_outcomes": []
+      },
+      "measured": {
+        "requests": 30,
+        "successes": 30,
+        "errors_or_cancellations": 0,
+        "success_rate": 1.0,
+        "client_ttft": {
+          "observed": 30,
+          "missing": 0,
+          "p50_ms": 3389.8803555,
+          "p95_ms": 5587.266795900001
+        },
+        "client_full": {
+          "observed": 30,
+          "missing": 0,
+          "p50_ms": 4393.0590855,
+          "p95_ms": 6782.737688599999
+        },
+        "server_ttft": {
+          "observed": 30,
+          "missing": 0,
+          "p50_ms": 3381.0755,
+          "p95_ms": 5577.0971
+        },
+        "server_full": {
+          "observed": 30,
+          "missing": 0,
+          "p50_ms": 4383.3465,
+          "p95_ms": 6776.05805
+        },
+        "measurement_window_seconds": 135.976005561,
+        "throughput_attempts_per_second": 0.22062716047752812,
+        "successful_throughput_per_second": 0.22062716047752812,
+        "provider_429_attempts": 0,
+        "http_429_requests": 0,
+        "llm_calls": 55,
+        "model_retry_events": 0,
+        "input_tokens_known": 75952,
+        "output_tokens_known": 2520,
+        "unknown_usage_calls": 0,
+        "cost_usd": {
+          "total": 0.06684074,
+          "known_subtotal": 0.06684074,
+          "unknown_calls": 0,
+          "unavailable_reason": null
+        },
+        "error_outcomes": []
+      }
+    },
+    "4": {
+      "warmup": {
+        "requests": 6,
+        "successes": 6,
+        "errors_or_cancellations": 0,
+        "success_rate": 1.0,
+        "client_ttft": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 2610.779335,
+          "p95_ms": 5003.7689915
+        },
+        "client_full": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 3513.1468975,
+          "p95_ms": 5950.1922635
+        },
+        "server_ttft": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 2605.581,
+          "p95_ms": 4997.07325
+        },
+        "server_full": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 3508.126,
+          "p95_ms": 5943.4884999999995
+        },
+        "measurement_window_seconds": 9.439161046,
+        "throughput_attempts_per_second": 0.635649711956403,
+        "successful_throughput_per_second": 0.635649711956403,
+        "provider_429_attempts": 0,
+        "http_429_requests": 0,
+        "llm_calls": 11,
+        "model_retry_events": 0,
+        "input_tokens_known": 15218,
+        "output_tokens_known": 474,
+        "unknown_usage_calls": 0,
+        "cost_usd": {
+          "total": 0.01354792,
+          "known_subtotal": 0.01354792,
+          "unknown_calls": 0,
+          "unavailable_reason": null
+        },
+        "error_outcomes": []
+      },
+      "measured": {
+        "requests": 30,
+        "successes": 29,
+        "errors_or_cancellations": 1,
+        "success_rate": 0.9666666666666667,
+        "client_ttft": {
+          "observed": 29,
+          "missing": 1,
+          "p50_ms": 3279.39921,
+          "p95_ms": 4937.013860000001
+        },
+        "client_full": {
+          "observed": 30,
+          "missing": 0,
+          "p50_ms": 4454.9183355000005,
+          "p95_ms": 5990.8474402
+        },
+        "server_ttft": {
+          "observed": 29,
+          "missing": 1,
+          "p50_ms": 3275.021,
+          "p95_ms": 4930.256600000001
+        },
+        "server_full": {
+          "observed": 30,
+          "missing": 0,
+          "p50_ms": 4439.9400000000005,
+          "p95_ms": 5983.824750000001
+        },
+        "measurement_window_seconds": 34.574039349,
+        "throughput_attempts_per_second": 0.8677030675291257,
+        "successful_throughput_per_second": 0.8387796319448215,
+        "provider_429_attempts": 0,
+        "http_429_requests": 0,
+        "llm_calls": 55,
+        "model_retry_events": 0,
+        "input_tokens_known": 74957,
+        "output_tokens_known": 2373,
+        "unknown_usage_calls": 1,
+        "cost_usd": {
+          "total": null,
+          "known_subtotal": 0.06551987,
+          "unknown_calls": 1,
+          "unavailable_reason": "provider_usage_not_received"
+        },
+        "error_outcomes": [
+          {
+            "number": 8,
+            "http_status": 200,
+            "outcome": "error",
+            "error": null,
+            "terminal": {
+              "request_id": "7aacac5d724f21ca6fd465b3b1c96523",
+              "dialog_id": "6c231e709e854d82bd775b6d9779eb57",
+              "state": "error",
+              "text": "",
+              "result": {
+                "code": "provider_failure",
+                "message": "Model provider reported a stream error",
+                "trace_id": "7aacac5d724f21ca6fd465b3b1c96523",
+                "tool_calls": 0,
+                "model_calls": 1
+              },
+              "config_fingerprint": "d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448"
+            }
+          }
+        ]
+      }
+    },
+    "8": {
+      "warmup": {
+        "requests": 6,
+        "successes": 6,
+        "errors_or_cancellations": 0,
+        "success_rate": 1.0,
+        "client_ttft": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 2365.6796675,
+          "p95_ms": 2595.46392825
+        },
+        "client_full": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 3061.628939,
+          "p95_ms": 4197.897783
+        },
+        "server_ttft": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 2361.54,
+          "p95_ms": 2591.624
+        },
+        "server_full": {
+          "observed": 6,
+          "missing": 0,
+          "p50_ms": 3057.3284999999996,
+          "p95_ms": 4193.53
+        },
+        "measurement_window_seconds": 4.317650377,
+        "throughput_attempts_per_second": 1.3896447086039734,
+        "successful_throughput_per_second": 1.3896447086039734,
+        "provider_429_attempts": 0,
+        "http_429_requests": 0,
+        "llm_calls": 11,
+        "model_retry_events": 0,
+        "input_tokens_known": 15175,
+        "output_tokens_known": 453,
+        "unknown_usage_calls": 0,
+        "cost_usd": {
+          "total": 0.01195189,
+          "known_subtotal": 0.01195189,
+          "unknown_calls": 0,
+          "unavailable_reason": null
+        },
+        "error_outcomes": []
+      },
+      "measured": {
+        "requests": 30,
+        "successes": 29,
+        "errors_or_cancellations": 1,
+        "success_rate": 0.9666666666666667,
+        "client_ttft": {
+          "observed": 29,
+          "missing": 1,
+          "p50_ms": 3416.795669,
+          "p95_ms": 4468.202918399999
+        },
+        "client_full": {
+          "observed": 30,
+          "missing": 0,
+          "p50_ms": 4764.882711,
+          "p95_ms": 6307.821447050001
+        },
+        "server_ttft": {
+          "observed": 29,
+          "missing": 1,
+          "p50_ms": 3396.0080000000003,
+          "p95_ms": 4459.5109999999995
+        },
+        "server_full": {
+          "observed": 30,
+          "missing": 0,
+          "p50_ms": 4747.952,
+          "p95_ms": 6300.0246
+        },
+        "measurement_window_seconds": 20.255545676,
+        "throughput_attempts_per_second": 1.4810758732383014,
+        "successful_throughput_per_second": 1.4317066774636913,
+        "provider_429_attempts": 0,
+        "http_429_requests": 0,
+        "llm_calls": 55,
+        "model_retry_events": 0,
+        "input_tokens_known": 73669,
+        "output_tokens_known": 2376,
+        "unknown_usage_calls": 1,
+        "cost_usd": {
+          "total": null,
+          "known_subtotal": 0.06162935,
+          "unknown_calls": 1,
+          "unavailable_reason": "provider_usage_not_received"
+        },
+        "error_outcomes": [
+          {
+            "number": 24,
+            "http_status": 200,
+            "outcome": "error",
+            "error": null,
+            "terminal": {
+              "request_id": "9240811f6fef48bebca1189acf42cc39",
+              "dialog_id": "fe0b79c1c0434ef1828f0e8326df435a",
+              "state": "error",
+              "text": "",
+              "result": {
+                "code": "provider_failure",
+                "message": "Model provider reported a stream error",
+                "trace_id": "9240811f6fef48bebca1189acf42cc39",
+                "tool_calls": 1,
+                "model_calls": 2
+              },
+              "config_fingerprint": "d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "completed": true,
+  "warmup_excluded_from_measured": true,
+  "latency_quantile_method": "linear interpolation R7 (statistics.quantiles inclusive); p95 at n30 is imprecise",
+  "success_definition": "HTTP/SSE request completed; load does not grade answer quality",
+  "window_definition": "first POST start to last terminal/client transport-error timestamp; dialog setup and post-run export excluded",
+  "cost_definition": "actual provider usage/price from runtime ledgers; warmup separate, indexing separate, no judge"
+}

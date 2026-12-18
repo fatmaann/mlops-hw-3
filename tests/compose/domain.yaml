@@ -1,0 +1,42 @@
+x-fault-agent: &fault-agent
+  image: ${COMPOSE_PROJECT_NAME:-nimbusdesk-hw3}-tests:agent-v1
+  pull_policy: never
+  profiles: [fault-tests]
+  environment:
+    PGHOST: postgres
+    PGDATABASE: ${POSTGRES_DB:-nimbusdesk}
+    PGUSER: nimbus_agent
+    PGPASSWORD: ${AGENT_DB_PASSWORD:?Test database password required}
+    CONFIG_FILE: /app/configs/${CONFIG:-baseline}.json
+    SERVICE: agent
+    DOMAIN_URL: http://domain-api:8080
+    JAEGER_URL: http://jaeger:16686
+    JAEGER_HEALTH_URL: http://jaeger:13133
+    CONFIRMATION_SECRET: ${CONFIRMATION_SECRET:?Test confirmation secret required}
+    NIMBUS_NAMESPACE: ${NIMBUS_NAMESPACE:-local}
+  read_only: true
+  tmpfs:
+    - /tmp:size=16m
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  depends_on:
+    domain-api:
+      condition: service_healthy
+    jaeger:
+      condition: service_started
+  healthcheck:
+    test: [CMD, python, -m, nimbusdesk.manage, health]
+    interval: 3s
+    timeout: 15s
+    retries: 12
+
+services:
+  lost-agent:
+    <<: *fault-agent
+    build:
+      context: .
+      target: tests
+    command: [python, -m, uvicorn, "tests.support.http_faults:create_lost_app", --factory, --host, 0.0.0.0, --port, "8080", --no-access-log]
+  crash-agent:
+    <<: *fault-agent
+    command: [python, -m, uvicorn, "tests.support.http_faults:create_crash_app", --factory, --host, 0.0.0.0, --port, "8080", --no-access-log]

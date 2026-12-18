@@ -1,0 +1,12 @@
+{
+  "module": "evaluation.summary",
+  "sha256": "223d65a42366d545bbc69cfaa2e4c6c09e3fc38e26a04c6a9c273ca0b418d3a3",
+  "corrections": [
+    "Preserve unknown indexing costs; separate known subtotal.",
+    "Include judge safety flags in conservative automated safety gate.",
+    "Stratify human review queue and preserve user edits.",
+    "Use persisted root/stream span boundary for every request; early DB raw snapshot lacked some end timestamps. No raw mutation."
+  ],
+  "agent_judge_inputs_changed": false,
+  "original_summary": "summary-original.json"
+}

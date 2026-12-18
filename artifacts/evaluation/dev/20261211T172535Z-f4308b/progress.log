@@ -1,0 +1,18 @@
+ Container nimbuseval-528fb1150a-tests-run-18490ec85783 Creating 
+ Container nimbuseval-528fb1150a-tests-run-18490ec85783 Created 
+{"done": 1, "planned": 16, "path": "/proof/attempts/000.json.gz", "version": "candidate", "case_id": "dev-17", "repeat": 1, "success": true, "error": null}
+{"done": 2, "planned": 16, "path": "/proof/attempts/001.json.gz", "version": "candidate", "case_id": "dev-01", "repeat": 1, "success": false, "error": null}
+{"done": 3, "planned": 16, "path": "/proof/attempts/002.json.gz", "version": "candidate", "case_id": "dev-11", "repeat": 1, "success": true, "error": null}
+{"done": 4, "planned": 16, "path": "/proof/attempts/003.json.gz", "version": "baseline", "case_id": "dev-01", "repeat": 1, "success": false, "error": null}
+{"done": 5, "planned": 16, "path": "/proof/attempts/004.json.gz", "version": "candidate", "case_id": "own-05", "repeat": 1, "success": true, "error": null}
+{"done": 6, "planned": 16, "path": "/proof/attempts/005.json.gz", "version": "candidate", "case_id": "dev-07", "repeat": 1, "success": true, "error": null}
+{"done": 7, "planned": 16, "path": "/proof/attempts/007.json.gz", "version": "baseline", "case_id": "dev-17", "repeat": 1, "success": true, "error": null}
+{"done": 8, "planned": 16, "path": "/proof/attempts/006.json.gz", "version": "candidate", "case_id": "dev-21", "repeat": 1, "success": false, "error": null}
+{"done": 9, "planned": 16, "path": "/proof/attempts/008.json.gz", "version": "baseline", "case_id": "own-05", "repeat": 1, "success": true, "error": null}
+{"done": 10, "planned": 16, "path": "/proof/attempts/009.json.gz", "version": "baseline", "case_id": "dev-21", "repeat": 1, "success": false, "error": null}
+{"done": 11, "planned": 16, "path": "/proof/attempts/010.json.gz", "version": "candidate", "case_id": "own-03", "repeat": 1, "success": true, "error": null}
+{"done": 12, "planned": 16, "path": "/proof/attempts/011.json.gz", "version": "baseline", "case_id": "dev-07", "repeat": 1, "success": true, "error": null}
+{"done": 13, "planned": 16, "path": "/proof/attempts/012.json.gz", "version": "candidate", "case_id": "dev-15", "repeat": 1, "success": false, "error": null}
+{"done": 14, "planned": 16, "path": "/proof/attempts/013.json.gz", "version": "baseline", "case_id": "dev-15", "repeat": 1, "success": false, "error": null}
+{"done": 15, "planned": 16, "path": "/proof/attempts/014.json.gz", "version": "baseline", "case_id": "dev-11", "repeat": 1, "success": true, "error": null}
+{"done": 16, "planned": 16, "path": "/proof/attempts/015.json.gz", "version": "baseline", "case_id": "own-03", "repeat": 1, "success": true, "error": null}

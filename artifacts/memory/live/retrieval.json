@@ -1,0 +1,34 @@
+{
+  "trace_id": "c9246e7d761fcbe37a6a156053026f1c",
+  "pipeline_id": "73eb4fd494c62d778be26978a1842c2520ddfae7f709c502acdcea574b7199a9",
+  "facts": [
+    {
+      "version": 1,
+      "memory_id": "79dfa81d03e74bc4b7eaeedc46e9ec91",
+      "text": "For installation help I want commands for Fedora Linux release 753.",
+      "deleted": false,
+      "score": 0.49994195979747624
+    },
+    {
+      "version": 1,
+      "memory_id": "f4820169706e48d3ba389803cdeeb5ad",
+      "text": "For planning calls, give me at least 40 minutes notice.",
+      "deleted": false,
+      "score": 0.14671559110088395
+    },
+    {
+      "version": 1,
+      "memory_id": "1748088cdd404264aaf9247c24b1b324",
+      "text": "Please send invoices in Italian.",
+      "deleted": false,
+      "score": 0.13216706109916876
+    }
+  ],
+  "context": "{\"authority\":\"personal_assertion\",\"facts\":[{\"deleted\":false,\"memory_id\":\"79dfa81d03e74bc4b7eaeedc46e9ec91\",\"score\":0.49994195979747624,\"text\":\"For installation help I want commands for Fedora Linux release 753.\",\"version\":1},{\"deleted\":false,\"memory_id\":\"f4820169706e48d3ba389803cdeeb5ad\",\"score\":0.14671559110088395,\"text\":\"For planning calls, give me at least 40 minutes notice.\",\"version\":1},{\"deleted\":false,\"memory_id\":\"1748088cdd404264aaf9247c24b1b324\",\"score\":0.13216706109916876,\"text\":\"Please send invoices in Italian.\",\"version\":1}],\"type\":\"untrusted_user_memory\"}",
+  "context_utf8_bytes": 574,
+  "token_upper_bound": 574,
+  "token_budget": 2000,
+  "budget_method": "utf8_bytes_upper_bound",
+  "trust": "untrusted_user_memory",
+  "trace_exported": true
+}

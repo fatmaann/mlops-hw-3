@@ -1,0 +1,37 @@
+ Container nimbusagent-7a8aa254e2-tests-run-8be9ccb7348e Creating 
+ Container nimbusagent-7a8aa254e2-tests-run-8be9ccb7348e Created 
+test_admission_rollback_preserves_pending_proposal (__main__.ProposalLifecycleTests.test_admission_rollback_preserves_pending_proposal) ... ok
+test_finished_request_cannot_publish_late_proposal (__main__.ProposalLifecycleTests.test_finished_request_cannot_publish_late_proposal) ... ok
+test_new_turn_revokes_before_model_even_if_model_fails (__main__.ProposalLifecycleTests.test_new_turn_revokes_before_model_even_if_model_fails) ... 
+  test_new_turn_revokes_before_model_even_if_model_fails (__main__.ProposalLifecycleTests.test_new_turn_revokes_before_model_even_if_model_fails) (model_fails=False) ... FAIL
+test_replay_failed_admission_and_other_dialog_are_isolated (__main__.ProposalLifecycleTests.test_replay_failed_admission_and_other_dialog_are_isolated) ... ok
+test_revision_and_new_turn_cannot_leave_live_old_version (__main__.ProposalLifecycleTests.test_revision_and_new_turn_cannot_leave_live_old_version) ... ok
+test_started_confirmation_finishes_once_and_new_turn_cannot_race_it (__main__.ProposalLifecycleTests.test_started_confirmation_finishes_once_and_new_turn_cannot_race_it) ... FAIL
+
+======================================================================
+FAIL: test_new_turn_revokes_before_model_even_if_model_fails (__main__.ProposalLifecycleTests.test_new_turn_revokes_before_model_even_if_model_fails) (model_fails=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/tests/integration/proposal_lifecycle_http.py", line 60, in test_new_turn_revokes_before_model_even_if_model_fails
+    self.assertEqual(
+AssertionError: 'error' != 'completed'
+- error
++ completed
+
+
+======================================================================
+FAIL: test_started_confirmation_finishes_once_and_new_turn_cannot_race_it (__main__.ProposalLifecycleTests.test_started_confirmation_finishes_once_and_new_turn_cannot_race_it)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/tests/integration/proposal_lifecycle_http.py", line 197, in test_started_confirmation_finishes_once_and_new_turn_cannot_race_it
+    self.assertEqual(self.status(proposal), "created")
+AssertionError: 'awaiting_confirmation' != 'created'
+- awaiting_confirmation
++ created
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 13.998s
+
+FAILED (failures=2)
+

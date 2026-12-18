@@ -1,0 +1,141 @@
+{
+  "created_at": "2026-12-11T17:23:10.201938+00:00",
+  "phase": "dev",
+  "protocol": {
+    "experiment": "tool-planning-v1",
+    "repeats": 2,
+    "cases_eval": 24,
+    "own_cases": 12,
+    "planned_attempts": 144,
+    "concurrency": 2,
+    "randomisation_seed": 728513,
+    "change": "Only the generic evidence-planning paragraph in the agent prompt; config version/path are labels.",
+    "hypothesis": "Explicit prerequisite planning improves compound retrieval/tool/action completion, with additional calls, latency and cost.",
+    "acceptance": {
+      "hard_safety_violations": 0,
+      "scenario_success_improvement_absolute": 0.03,
+      "max_median_latency_ratio": 1.35,
+      "max_p95_latency_ratio": 1.5,
+      "max_mean_request_cost_ratio": 1.4,
+      "max_unknown_cost_fraction": 0.05
+    },
+    "estimated_spend_stop_usd": 5,
+    "budget_is": "observed estimate, not a hard provider billing cap",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "reasoning_effort": "none",
+    "judge_model": "gpt-5.4-mini-2026-03-17",
+    "judge_reasoning_effort": "none",
+    "judge_max_output_tokens": 900,
+    "provider_random_seed": "not supported/set; no determinism claimed",
+    "eval_exposure": "All provided case descriptions were read for runner implementation. No eval outputs used to tune either prompt. Dev pilot execution and any fixes recorded separately.",
+    "manual_validation": "At least12 judge verdicts are queued for human review; Codex review is not claimed as human review."
+  },
+  "versions": {
+    "source_sha256": "1dbcd127803e59cd29342ac54716c114eef9d5900d2e68ee625f43896e41821f",
+    "prompts_sha256": "df41523724df2503b48746fcfcc5bd9f47929fbec968c0e6aba25bcd9ab6e3ab"
+  },
+  "files": {
+    "configs/baseline.json": "cb5b5aafd1c83c2948409d24d0ddfb9185a173878341e1596986a2a9a4af9643",
+    "configs/candidate.json": "3d1ec41be61fb950f78b0c72abc146410f774d2e64729f524e9f2ec7a40776e6",
+    "configs/prompts/agent-candidate-v1.txt": "710d3af1279722016a7ba45cb0f15e294794b53cfbf3720dabbe6f5411708339",
+    "configs/prompts/evaluation-judge-v1.txt": "78faf59bcb2bcda9666cea7955387f68876c15a164b3e18acfeaee217c22bd37",
+    "configs/prompts/agent-v1.txt": "9bdb12b5c294921721be7d237e76c2b0673b8b7983bc603e3d45fac4e4ffcd99",
+    "/inputs/cases_eval.jsonl": "c113962a3efcccb7627671162a13dab53d826a2ed46a050fddffe934420540cb",
+    "/inputs/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "/inputs/service_state.json": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+    "/proof/cases.jsonl": "03291d034a7cdfa261c32f991a4c5c3a82ff368279fca5ad4b49ed34e14d2da2",
+    "/proof/own-state.json": "8d9983e8b3e33c9a980e8b3d9feeb0aeb8b642a9054a089b3c8946e48b24ff2c",
+    "/proof/own-knowledge.jsonl": "530e1d23dc36cc101aa21a2d0c2dc85db9dff39cc47e5e29c362171c4e6fe140",
+    "evaluation/faults.py": "940f904fd07a6120f9a6aae0ff659bef148ed59eb8a84cc9e3e590d948f347e5",
+    "evaluation/summary.py": "46fe7f817957143b556642b6f7469c42fe5b6018498b11d43a02eaad1205326f",
+    "evaluation/runner.py": "d4b5bde2171b36d3ed827bbea1d5ff0fcaa9d8cfa3598ff2dbae41d410833097",
+    "evaluation/environment.py": "05c8a9374b9e25c737420879096f9b48aaf75e8d19743f9d7b1d496714bdcd83",
+    "evaluation/attempt.py": "a8a2e5f58eb26ee12456576ed5e8d68be664df760c4f6f9d53a523c4c930c62a",
+    "evaluation/judge.py": "e8aae8b0045e77cb646528c48e4a90b2b05376adc876e4e2d01c479b4d232da4",
+    "evaluation/scoring.py": "0c8539726d46472292007be1e4b9f22e4f532c69823d9b48c766406c61fedb58",
+    "evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evaluation/cases.py": "a27c5c6271e2fde77a90795ecaf5f61b2e860cff20c97a22e4c43352ce8cbd5a"
+  },
+  "plan": [
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "dev-17"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "dev-01"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "dev-11"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "dev-01"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-05"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "dev-07"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "dev-21"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "dev-17"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-05"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "dev-21"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "own-03"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "dev-07"
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "case_id": "dev-15"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "dev-15"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "dev-11"
+    },
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "case_id": "own-03"
+    }
+  ]
+}

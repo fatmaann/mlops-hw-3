@@ -1,0 +1,13 @@
+{
+  "tests_run": 13,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "checked_at": "2026-12-11T19:36:43.725188+00:00",
+  "changed_source_ids": true,
+  "lost_response_after_real_commit": true,
+  "worker_crashed_after_real_commit": true,
+  "restart_preserved_result": true,
+  "llm_calls": 0,
+  "temporary_resources_removed": true
+}

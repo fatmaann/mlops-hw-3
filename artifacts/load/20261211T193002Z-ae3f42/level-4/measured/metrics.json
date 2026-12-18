@@ -1,0 +1,1663 @@
+{
+  "request_count": 30,
+  "terminal_denominator": 30,
+  "running_count": 0,
+  "rates": {
+    "error": 0.03333333333333333,
+    "cancelled": 0.0,
+    "limited": 0.0,
+    "retried": 0.0
+  },
+  "rates_overlap": "limited is a subset of error; retried spans outcomes",
+  "http_duration_median_ms": 4439.9400000000005,
+  "requests": [
+    {
+      "request_id": "3e3924cdb16bb177c71689b0989fc14c",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3275.021,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 3730.162,
+      "execution_duration_ms": 3531.43,
+      "llm_observed_ms": {
+        "total": 3264.8293349775486,
+        "known_subtotal": 3264.8293349775486,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        2120.399417995941
+      ],
+      "tool_duration_ms": [
+        20.770874980371445
+      ],
+      "input_tokens": {
+        "total": 2122.0,
+        "known_subtotal": 2122.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 35.0,
+        "known_subtotal": 35.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "c79d49e4510c3804148af957d5b96f07",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3794.095,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 4816.055,
+      "execution_duration_ms": 4623.255999999999,
+      "llm_observed_ms": {
+        "total": 4021.5928769903257,
+        "known_subtotal": 4021.5928769903257,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1213.2537509896792
+      ],
+      "tool_duration_ms": [
+        389.9039159878157
+      ],
+      "input_tokens": {
+        "total": 3298.0,
+        "known_subtotal": 3298.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 87.0,
+        "known_subtotal": 87.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0014828600000000001,
+        "known_subtotal": 0.0014828600000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0014826000000000002,
+        "known_subtotal": 0.0014826000000000002,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 2.6e-07,
+        "known_subtotal": 2.6e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "8d48367ea231e279e8fed482da67f705",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 2790.464,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 3268.522,
+      "execution_duration_ms": 3063.2259999999997,
+      "llm_observed_ms": {
+        "total": 2815.612500999123,
+        "known_subtotal": 2815.612500999123,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1652.656875026878
+      ],
+      "tool_duration_ms": [
+        20.646875025704503
+      ],
+      "input_tokens": {
+        "total": 2122.0,
+        "known_subtotal": 2122.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 35.0,
+        "known_subtotal": 35.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "810e8987d374ab62ca3a2d9c4eaa8c37",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 4753.446,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5833.067,
+      "execution_duration_ms": 5562.253,
+      "llm_observed_ms": {
+        "total": 2906.855918059591,
+        "known_subtotal": 2906.855918059591,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        855.0132920499891,
+        null
+      ],
+      "tool_duration_ms": [
+        2433.258584002033
+      ],
+      "input_tokens": {
+        "total": 3297.0,
+        "known_subtotal": 3297.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 98.0,
+        "known_subtotal": 98.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00291399,
+        "known_subtotal": 0.00291399,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.00291375,
+        "known_subtotal": 0.00291375,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 2.4e-07,
+        "known_subtotal": 2.4e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "3cc98ef0b963509bd590f5174841f6f0",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 4999.287,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5509.959,
+      "execution_duration_ms": 5269.451,
+      "llm_observed_ms": {
+        "total": 5036.841168999672,
+        "known_subtotal": 5036.841168999672,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        3010.6067509623244
+      ],
+      "tool_duration_ms": [
+        21.212875028140843
+      ],
+      "input_tokens": {
+        "total": 2128.0,
+        "known_subtotal": 2128.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 43.0,
+        "known_subtotal": 43.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017894999999999999,
+        "known_subtotal": 0.0017894999999999999,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017894999999999999,
+        "known_subtotal": 0.0017894999999999999,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "6857bdc0c9a9f4e0d9e5cfd8188e1b08",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 4363.953,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5406.134,
+      "execution_duration_ms": 5216.142,
+      "llm_observed_ms": {
+        "total": 4660.340959962923,
+        "known_subtotal": 4660.340959962923,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        805.5569169810042
+      ],
+      "tool_duration_ms": [
+        321.2499169749208
+      ],
+      "input_tokens": {
+        "total": 3298.0,
+        "known_subtotal": 3298.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 86.0,
+        "known_subtotal": 86.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00286076,
+        "known_subtotal": 0.00286076,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0028605,
+        "known_subtotal": 0.0028605,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 2.6e-07,
+        "known_subtotal": 2.6e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "b8ceb1aa3bf7c29c8c812d4f55afd8e8",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 1,
+      "first_text_ms": 2294.4939999999997,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 4193.536,
+      "execution_duration_ms": 3970.5339999999997,
+      "llm_observed_ms": {
+        "total": 3872.6856680004857,
+        "known_subtotal": 3872.6856680004857,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        2144.600333995186
+      ],
+      "tool_duration_ms": [],
+      "input_tokens": {
+        "total": 1028.0,
+        "known_subtotal": 1028.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 111.0,
+        "known_subtotal": 111.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0012705,
+        "known_subtotal": 0.0012705,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0012705,
+        "known_subtotal": 0.0012705,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "8d9d02e5dbe1a79200d5bfdb36574cfe",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 1,
+      "first_text_ms": 969.9250000000001,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 2628.464,
+      "execution_duration_ms": 2410.0660000000003,
+      "llm_observed_ms": {
+        "total": 2267.245001043193,
+        "known_subtotal": 2267.245001043193,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        780.9911670046858
+      ],
+      "tool_duration_ms": [],
+      "input_tokens": {
+        "total": 1028.0,
+        "known_subtotal": 1028.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 114.0,
+        "known_subtotal": 114.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.001284,
+        "known_subtotal": 0.001284,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.001284,
+        "known_subtotal": 0.001284,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "2b6ee6396940def2c806b7f707479c28",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3054.598,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 3619.2920000000004,
+      "execution_duration_ms": 3406.3430000000003,
+      "llm_observed_ms": {
+        "total": 3147.186833957676,
+        "known_subtotal": 3147.186833957676,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1937.7023340202868
+      ],
+      "tool_duration_ms": [
+        20.852583984378725
+      ],
+      "input_tokens": {
+        "total": 2122.0,
+        "known_subtotal": 2122.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 35.0,
+        "known_subtotal": 35.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "3078b8c0b5686e52449241dbabdd2deb",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 4311.006,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 6333.64,
+      "execution_duration_ms": 6124.879,
+      "llm_observed_ms": {
+        "total": 5535.072502971161,
+        "known_subtotal": 5535.072502971161,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        735.6065420317464
+      ],
+      "tool_duration_ms": [
+        348.5403750091791
+      ],
+      "input_tokens": {
+        "total": 3310.0,
+        "known_subtotal": 3310.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 163.0,
+        "known_subtotal": 163.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00321668,
+        "known_subtotal": 0.00321668,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.003216,
+        "known_subtotal": 0.003216,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 6.8e-07,
+        "known_subtotal": 6.8e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "7aacac5d724f21ca6fd465b3b1c96523",
+      "state": "error",
+      "code": "provider_failure",
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 1,
+      "first_text_ms": null,
+      "first_text_unavailable_reason": "no_observed_nonempty_text_or_legacy_timing",
+      "http_duration_ms": 725.529,
+      "execution_duration_ms": 611.881,
+      "llm_observed_ms": {
+        "total": 515.8229590160772,
+        "known_subtotal": 515.8229590160772,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null
+      ],
+      "tool_duration_ms": [],
+      "input_tokens": {
+        "total": null,
+        "known_subtotal": 0,
+        "unknown_calls": 1,
+        "unavailable_reason": "provider_usage_not_received"
+      },
+      "output_tokens": {
+        "total": null,
+        "known_subtotal": 0,
+        "unknown_calls": 1,
+        "unavailable_reason": "provider_usage_not_received"
+      },
+      "cost_usd": {
+        "total": null,
+        "known_subtotal": 0,
+        "unknown_calls": 1,
+        "unavailable_reason": "provider_usage_not_received"
+      },
+      "llm_cost_usd": {
+        "total": null,
+        "known_subtotal": 0,
+        "unknown_calls": 1,
+        "unavailable_reason": "provider_usage_not_received"
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "074b3fec2ccb04ac97f9e361ffe988be",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 4207.347000000001,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 4745.545,
+      "execution_duration_ms": 4553.164,
+      "llm_observed_ms": {
+        "total": 3882.27125297999,
+        "known_subtotal": 3882.27125297999,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1863.46450104611
+      ],
+      "tool_duration_ms": [
+        436.4077089703642
+      ],
+      "input_tokens": {
+        "total": 3314.0,
+        "known_subtotal": 3314.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 45.0,
+        "known_subtotal": 45.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0026883000000000002,
+        "known_subtotal": 0.0026883000000000002,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0026880000000000003,
+        "known_subtotal": 0.0026880000000000003,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 3e-07,
+        "known_subtotal": 3e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "17494b5bfa63b6cd26991d25bd7da5a2",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3500.3030000000003,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 4686.344,
+      "execution_duration_ms": 4428.134,
+      "llm_observed_ms": {
+        "total": 3796.7045010300353,
+        "known_subtotal": 3796.7045010300353,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1762.2411249903962
+      ],
+      "tool_duration_ms": [
+        329.68570897355676
+      ],
+      "input_tokens": {
+        "total": 3300.0,
+        "known_subtotal": 3300.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 96.0,
+        "known_subtotal": 96.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00290726,
+        "known_subtotal": 0.00290726,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0029070000000000003,
+        "known_subtotal": 0.0029070000000000003,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 2.6e-07,
+        "known_subtotal": 2.6e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "579f8e192a1ad29fc051c4fb8f481cad",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 4826.711,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5328.58,
+      "execution_duration_ms": 5119.671,
+      "llm_observed_ms": {
+        "total": 4847.140376979951,
+        "known_subtotal": 4847.140376979951,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        2766.657626023516,
+        null
+      ],
+      "tool_duration_ms": [
+        43.693792016711086
+      ],
+      "input_tokens": {
+        "total": 2128.0,
+        "known_subtotal": 2128.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 41.0,
+        "known_subtotal": 41.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017805,
+        "known_subtotal": 0.0017805,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017805,
+        "known_subtotal": 0.0017805,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "6417b9a70748893552c380d6853d8887",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 2146.443,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 2754.5440000000003,
+      "execution_duration_ms": 2512.558,
+      "llm_observed_ms": {
+        "total": 2216.2715420126915,
+        "known_subtotal": 2216.2715420126915,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        868.5504170134664
+      ],
+      "tool_duration_ms": [
+        20.29779099393636
+      ],
+      "input_tokens": {
+        "total": 2128.0,
+        "known_subtotal": 2128.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 43.0,
+        "known_subtotal": 43.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017894999999999999,
+        "known_subtotal": 0.0017894999999999999,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017894999999999999,
+        "known_subtotal": 0.0017894999999999999,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "848d1041fb2411676ca71ee46de69c16",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 5227.309,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 6107.1720000000005,
+      "execution_duration_ms": 5923.7789999999995,
+      "llm_observed_ms": {
+        "total": 5213.121835084166,
+        "known_subtotal": 5213.121835084166,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        1573.331876017619,
+        null
+      ],
+      "tool_duration_ms": [
+        498.56179096968845
+      ],
+      "input_tokens": {
+        "total": 3335.0,
+        "known_subtotal": 3335.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 77.0,
+        "known_subtotal": 77.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00284829,
+        "known_subtotal": 0.00284829,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.00284775,
+        "known_subtotal": 0.00284775,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 5.4e-07,
+        "known_subtotal": 5.4e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "0d454e022e5653c0ae2ec7e1546e8693",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3145.3199999999997,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 3922.065,
+      "execution_duration_ms": 3726.002,
+      "llm_observed_ms": {
+        "total": 3137.6462099142373,
+        "known_subtotal": 3137.6462099142373,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1551.8637499772012
+      ],
+      "tool_duration_ms": [
+        380.6919999769889
+      ],
+      "input_tokens": {
+        "total": 3281.0,
+        "known_subtotal": 3281.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 59.0,
+        "known_subtotal": 59.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00272663,
+        "known_subtotal": 0.00272663,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.00272625,
+        "known_subtotal": 0.00272625,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 3.8e-07,
+        "known_subtotal": 3.8e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "79e347d8f976bbc859d3fd9243c586b9",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 1721.222,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 2250.5130000000004,
+      "execution_duration_ms": 2031.238,
+      "llm_observed_ms": {
+        "total": 1799.518543004524,
+        "known_subtotal": 1799.518543004524,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        625.9600420016795
+      ],
+      "tool_duration_ms": [
+        20.085750031284988
+      ],
+      "input_tokens": {
+        "total": 2122.0,
+        "known_subtotal": 2122.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 35.0,
+        "known_subtotal": 35.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "1fbd6e2a550a3fec52189e031503934c",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 2418.2760000000003,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 3363.9790000000003,
+      "execution_duration_ms": 3167.824,
+      "llm_observed_ms": {
+        "total": 2412.6357510103844,
+        "known_subtotal": 2412.6357510103844,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        807.9090010141954
+      ],
+      "tool_duration_ms": [
+        555.5997919873334
+      ],
+      "input_tokens": {
+        "total": 3305.0,
+        "known_subtotal": 3305.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 92.0,
+        "known_subtotal": 92.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00289337,
+        "known_subtotal": 0.00289337,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0028927500000000004,
+        "known_subtotal": 0.0028927500000000004,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 6.2e-07,
+        "known_subtotal": 6.2e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "21fc60afd1bacc42cc0eecdaa08bf70c",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 2485.822,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 2965.5209999999997,
+      "execution_duration_ms": 2776.058,
+      "llm_observed_ms": {
+        "total": 2532.1991259697825,
+        "known_subtotal": 2532.1991259697825,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1366.6652510291897
+      ],
+      "tool_duration_ms": [
+        22.085624979808927
+      ],
+      "input_tokens": {
+        "total": 2122.0,
+        "known_subtotal": 2122.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 35.0,
+        "known_subtotal": 35.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017490000000000001,
+        "known_subtotal": 0.0017490000000000001,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "5e448690faebf78ef312c2abe3f995d8",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 1,
+      "first_text_ms": 1058.159,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 2895.719,
+      "execution_duration_ms": 2690.346,
+      "llm_observed_ms": {
+        "total": 2585.7287510298193,
+        "known_subtotal": 2585.7287510298193,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        910.0343760219403
+      ],
+      "tool_duration_ms": [],
+      "input_tokens": {
+        "total": 1028.0,
+        "known_subtotal": 1028.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 111.0,
+        "known_subtotal": 111.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0012705,
+        "known_subtotal": 0.0012705,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0012705,
+        "known_subtotal": 0.0012705,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "8bd43c13951eb30be7a08a61266ba323",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 2248.843,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 2878.8779999999997,
+      "execution_duration_ms": 2661.935,
+      "llm_observed_ms": {
+        "total": 2429.9558760249056,
+        "known_subtotal": 2429.9558760249056,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        724.6754170046188
+      ],
+      "tool_duration_ms": [
+        20.780500024557114
+      ],
+      "input_tokens": {
+        "total": 2128.0,
+        "known_subtotal": 2128.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 45.0,
+        "known_subtotal": 45.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017985,
+        "known_subtotal": 0.0017985,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017985,
+        "known_subtotal": 0.0017985,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "439c6af85c920945a18c0b19e6d06d60",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 4428.591,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5498.942999999999,
+      "execution_duration_ms": 5275.488,
+      "llm_observed_ms": {
+        "total": 3691.9565849821083,
+        "known_subtotal": 3691.9565849821083,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1889.7394179948606
+      ],
+      "tool_duration_ms": [
+        1364.2478759866208
+      ],
+      "input_tokens": {
+        "total": 3328.0,
+        "known_subtotal": 3328.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 91.0,
+        "known_subtotal": 91.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00290598,
+        "known_subtotal": 0.00290598,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0029055,
+        "known_subtotal": 0.0029055,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 4.8e-07,
+        "known_subtotal": 4.8e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "710561a56dbe15286c04588d2fde9751",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3672.714,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5451.380999999999,
+      "execution_duration_ms": 5228.945000000001,
+      "llm_observed_ms": {
+        "total": 4066.9540429953486,
+        "known_subtotal": 4066.9540429953486,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        529.5779169537127
+      ],
+      "tool_duration_ms": [
+        970.3562499489635
+      ],
+      "input_tokens": {
+        "total": 3297.0,
+        "known_subtotal": 3297.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 143.0,
+        "known_subtotal": 143.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0031166500000000003,
+        "known_subtotal": 0.0031166500000000003,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.00311625,
+        "known_subtotal": 0.00311625,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 4e-07,
+        "known_subtotal": 4e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "cf399b87229cc174e2cbf7c16d7c344f",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3266.794,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5104.254,
+      "execution_duration_ms": 4861.812,
+      "llm_observed_ms": {
+        "total": 3239.681417995598,
+        "known_subtotal": 3239.681417995598,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        586.3147499621846
+      ],
+      "tool_duration_ms": [
+        1412.988833966665
+      ],
+      "input_tokens": {
+        "total": 3321.0,
+        "known_subtotal": 3321.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 156.0,
+        "known_subtotal": 156.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00319319,
+        "known_subtotal": 0.00319319,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.00319275,
+        "known_subtotal": 0.00319275,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 4.4e-07,
+        "known_subtotal": 4.4e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "d6bbb49ea844f4aa461134bfe7c4f917",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3794.5829999999996,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 4889.384,
+      "execution_duration_ms": 4668.027,
+      "llm_observed_ms": {
+        "total": 3122.603250958491,
+        "known_subtotal": 3122.603250958491,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1585.8751669875346
+      ],
+      "tool_duration_ms": [
+        1321.0969589999877
+      ],
+      "input_tokens": {
+        "total": 3300.0,
+        "known_subtotal": 3300.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 88.0,
+        "known_subtotal": 88.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00287126,
+        "known_subtotal": 0.00287126,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0028710000000000003,
+        "known_subtotal": 0.0028710000000000003,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 2.6e-07,
+        "known_subtotal": 2.6e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "dbb5f78d8ed317e23875ce832c0a9be2",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 1,
+      "first_text_ms": 687.757,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 2283.2400000000002,
+      "execution_duration_ms": 2081.7239999999997,
+      "llm_observed_ms": {
+        "total": 1985.6339180259965,
+        "known_subtotal": 1985.6339180259965,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        549.0362920099869
+      ],
+      "tool_duration_ms": [],
+      "input_tokens": {
+        "total": 1028.0,
+        "known_subtotal": 1028.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 86.0,
+        "known_subtotal": 86.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.001158,
+        "known_subtotal": 0.001158,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.001158,
+        "known_subtotal": 0.001158,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "29d44158e83ae8a0d684fe4097e3def0",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 2231.674,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 2740.0730000000003,
+      "execution_duration_ms": 2549.3579999999997,
+      "llm_observed_ms": {
+        "total": 2224.233501998242,
+        "known_subtotal": 2224.233501998242,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1189.490418008063
+      ],
+      "tool_duration_ms": [
+        19.788250036071986
+      ],
+      "input_tokens": {
+        "total": 2128.0,
+        "known_subtotal": 2128.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 43.0,
+        "known_subtotal": 43.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.0017894999999999999,
+        "known_subtotal": 0.0017894999999999999,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0017894999999999999,
+        "known_subtotal": 0.0017894999999999999,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 0,
+        "known_subtotal": 0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "896bed52fa84181268108d54d876b0e7",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 3841.463,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5767.85,
+      "execution_duration_ms": 5553.093,
+      "llm_observed_ms": {
+        "total": 4286.078793054912,
+        "known_subtotal": 4286.078793054912,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        735.8816250343807
+      ],
+      "tool_duration_ms": [
+        1077.716917032376
+      ],
+      "input_tokens": {
+        "total": 3307.0,
+        "known_subtotal": 3307.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 155.0,
+        "known_subtotal": 155.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00317811,
+        "known_subtotal": 0.00317811,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.00317775,
+        "known_subtotal": 0.00317775,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 3.6e-07,
+        "known_subtotal": 3.6e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    },
+    {
+      "request_id": "41374df79d583bfdc71d57ee9e1cdc31",
+      "state": "completed",
+      "code": null,
+      "limit": false,
+      "retries": 0,
+      "llm_calls": 2,
+      "first_text_ms": 4246.461,
+      "first_text_unavailable_reason": null,
+      "http_duration_ms": 5645.361,
+      "execution_duration_ms": 5418.024,
+      "llm_observed_ms": {
+        "total": 3714.570834999904,
+        "known_subtotal": 3714.570834999904,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_first_text_ms": [
+        null,
+        1557.3011669912376
+      ],
+      "tool_duration_ms": [
+        1491.5371669922024
+      ],
+      "input_tokens": {
+        "total": 3304.0,
+        "known_subtotal": 3304.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "output_tokens": {
+        "total": 125.0,
+        "known_subtotal": 125.0,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "cost_usd": {
+        "total": 0.00304104,
+        "known_subtotal": 0.00304104,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "llm_cost_usd": {
+        "total": 0.0030405,
+        "known_subtotal": 0.0030405,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      },
+      "embedding_cost_usd": {
+        "total": 5.4e-07,
+        "known_subtotal": 5.4e-07,
+        "unknown_calls": 0,
+        "unavailable_reason": null
+      }
+    }
+  ],
+  "cost_usd": {
+    "total": null,
+    "known_subtotal": 0.06551987,
+    "unknown_calls": 1,
+    "unavailable_reason": "provider_usage_not_received"
+  },
+  "scenario_count": null,
+  "successful_scenarios": null,
+  "cost_per_successful_scenario_usd": null,
+  "scenario_cost_unavailable_reason": "scenario_outcomes_not_supplied",
+  "provider_internal_time": "unavailable; llm_observed_ms includes network and streaming",
+  "currency": "USD",
+  "local_token_estimates": false
+}

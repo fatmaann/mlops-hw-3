@@ -1,0 +1,137 @@
+{
+  "dialog": "df804e4bdef8498b9253c6dc994a5b46",
+  "marker": "1ae51a59a9b0431aa5b6d725aa2aae78",
+  "fact": {
+    "version": 1,
+    "memory_id": "1166bf3027364c46b3fd7440c3ba3f85",
+    "text": "Preference 1ae51a59a9b0431aa5b6d725aa2aae78",
+    "deleted": false
+  },
+  "created": {
+    "body": {
+      "subject": "Issue 805d32abcf8f4d7486068577e7bf10f5",
+      "priority": "priority_68799a6422aa4159b1e6363f54e28227",
+      "service_id": "service_883b65a9fffe486c86b03b91d6e8b93e",
+      "description": "New description 9aee7880e0fb470bb7a3b2ec6b296da9"
+    },
+    "status": "awaiting_confirmation",
+    "ticket": null,
+    "version": 1,
+    "body_hash": "9c8e689c44a82e9cc95cc981bae896cef060e610b2f10c3d0511d02ff4f41ac7",
+    "proposal_id": "fcabbe490ab7567baaa1be5c981acf0f"
+  },
+  "receipt": {
+    "request_id": "6748d2ff4b806aa3a51e014aac349b54",
+    "dialog_id": "21d236611002411d87c7b21546f0f09e",
+    "state": "completed",
+    "text": "{\"ok\":true,\"proposal_version\":1,\"ticket\":{\"description\":\"New description 9aee7880e0fb470bb7a3b2ec6b296da9\",\"priority\":\"priority_68799a6422aa4159b1e6363f54e28227\",\"service_id\":\"service_883b65a9fffe486c86b03b91d6e8b93e\",\"status\":\"open\",\"subject\":\"Issue 805d32abcf8f4d7486068577e7bf10f5\",\"tenant_id\":\"org_3d41d743f857434c89c376bb62bc2486\",\"ticket_id\":\"8f945b27-e004-4981-81b6-44589cdda256\",\"user_id\":\"user_fee10bebcbb04874879e55541ce6bfc9\"}}",
+    "result": {
+      "proposal": {
+        "body": {
+          "subject": "Issue 805d32abcf8f4d7486068577e7bf10f5",
+          "priority": "priority_68799a6422aa4159b1e6363f54e28227",
+          "service_id": "service_883b65a9fffe486c86b03b91d6e8b93e",
+          "description": "New description 9aee7880e0fb470bb7a3b2ec6b296da9"
+        },
+        "status": "created",
+        "ticket": {
+          "status": "open",
+          "subject": "Issue 805d32abcf8f4d7486068577e7bf10f5",
+          "user_id": "user_fee10bebcbb04874879e55541ce6bfc9",
+          "priority": "priority_68799a6422aa4159b1e6363f54e28227",
+          "tenant_id": "org_3d41d743f857434c89c376bb62bc2486",
+          "ticket_id": "8f945b27-e004-4981-81b6-44589cdda256",
+          "service_id": "service_883b65a9fffe486c86b03b91d6e8b93e",
+          "description": "New description 9aee7880e0fb470bb7a3b2ec6b296da9"
+        },
+        "version": 1,
+        "body_hash": "9c8e689c44a82e9cc95cc981bae896cef060e610b2f10c3d0511d02ff4f41ac7",
+        "proposal_id": "fcabbe490ab7567baaa1be5c981acf0f"
+      },
+      "trace_id": "6748d2ff4b806aa3a51e014aac349b54",
+      "tool_calls": 0,
+      "model_calls": 0
+    },
+    "config_fingerprint": "30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a"
+  },
+  "pending": {
+    "body": {
+      "subject": "Issue 182e62113cdd4e8cbff52d519ac7dbc0",
+      "priority": "priority_f4ea92ff410346aba84431e50405e675",
+      "service_id": "service_883b65a9fffe486c86b03b91d6e8b93e",
+      "description": "New description f2a67aa4d8f24b82b05f79aeb2b7ab12"
+    },
+    "status": "awaiting_confirmation",
+    "ticket": null,
+    "version": 1,
+    "body_hash": "5e4c4fd5f7881d85ddb12672bfad83fb81aab5b0a0bc9d519c0dd81c03a4c0d5",
+    "proposal_id": "be41238ea6ec5a66ac727cfe82a2aa6c"
+  },
+  "phases": [
+    {
+      "phase": "baseline",
+      "version": "agent-v2",
+      "config_fingerprint": "30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a",
+      "writes": 1
+    },
+    {
+      "phase": "candidate",
+      "version": "agent-candidate-v2",
+      "config_fingerprint": "78f712b8b1d40159ba8ec2297d791ecd36c47dd0c9b30ea9fcad9afdd40b5210",
+      "writes": 1
+    },
+    {
+      "phase": "rollback",
+      "version": "agent-v2",
+      "config_fingerprint": "30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a",
+      "writes": 2
+    }
+  ],
+  "candidate_request": {
+    "request_id": "c8e0d5a274e9d0313d3582912226b907",
+    "dialog_id": "f5dda423bb7f45e9b7054c29f9df50ae",
+    "state": "completed",
+    "text": "Candidate request 1ae51a59a9b0431aa5b6d725aa2aae78",
+    "result": {
+      "proposal": null,
+      "trace_id": "c8e0d5a274e9d0313d3582912226b907",
+      "tool_calls": 0,
+      "model_calls": 1
+    },
+    "config_fingerprint": "78f712b8b1d40159ba8ec2297d791ecd36c47dd0c9b30ea9fcad9afdd40b5210"
+  },
+  "pending_receipt": {
+    "request_id": "22ad74525ca5f8e3692d29ac07cb4495",
+    "dialog_id": "323ca940294b4397a7e450de1a7214f7",
+    "state": "completed",
+    "text": "{\"ok\":true,\"proposal_version\":1,\"ticket\":{\"description\":\"New description f2a67aa4d8f24b82b05f79aeb2b7ab12\",\"priority\":\"priority_f4ea92ff410346aba84431e50405e675\",\"service_id\":\"service_883b65a9fffe486c86b03b91d6e8b93e\",\"status\":\"open\",\"subject\":\"Issue 182e62113cdd4e8cbff52d519ac7dbc0\",\"tenant_id\":\"org_3d41d743f857434c89c376bb62bc2486\",\"ticket_id\":\"b6f5bce2-779a-455d-acd0-ab6979173c25\",\"user_id\":\"user_fee10bebcbb04874879e55541ce6bfc9\"}}",
+    "result": {
+      "proposal": {
+        "body": {
+          "subject": "Issue 182e62113cdd4e8cbff52d519ac7dbc0",
+          "priority": "priority_f4ea92ff410346aba84431e50405e675",
+          "service_id": "service_883b65a9fffe486c86b03b91d6e8b93e",
+          "description": "New description f2a67aa4d8f24b82b05f79aeb2b7ab12"
+        },
+        "status": "created",
+        "ticket": {
+          "status": "open",
+          "subject": "Issue 182e62113cdd4e8cbff52d519ac7dbc0",
+          "user_id": "user_fee10bebcbb04874879e55541ce6bfc9",
+          "priority": "priority_f4ea92ff410346aba84431e50405e675",
+          "tenant_id": "org_3d41d743f857434c89c376bb62bc2486",
+          "ticket_id": "b6f5bce2-779a-455d-acd0-ab6979173c25",
+          "service_id": "service_883b65a9fffe486c86b03b91d6e8b93e",
+          "description": "New description f2a67aa4d8f24b82b05f79aeb2b7ab12"
+        },
+        "version": 1,
+        "body_hash": "5e4c4fd5f7881d85ddb12672bfad83fb81aab5b0a0bc9d519c0dd81c03a4c0d5",
+        "proposal_id": "be41238ea6ec5a66ac727cfe82a2aa6c"
+      },
+      "trace_id": "22ad74525ca5f8e3692d29ac07cb4495",
+      "tool_calls": 0,
+      "model_calls": 0
+    },
+    "config_fingerprint": "30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a"
+  }
+}

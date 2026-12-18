@@ -1,0 +1,9 @@
+services:
+  embedding-provider:
+    image: ${COMPOSE_PROJECT_NAME:-nimbusdesk-hw3}-tests:agent-v1
+    pull_policy: never
+    profiles: [rag-tests]
+    command: [python, -m, tests.support.embedding_provider]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]

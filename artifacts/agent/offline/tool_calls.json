@@ -1,0 +1,551 @@
+[
+  {
+    "name": "create_ticket",
+    "result": {
+      "ok": true,
+      "proposal": {
+        "body": {
+          "subject": "Issue f4534c3eed2c47579620c9d2652ed750",
+          "priority": "priority_eb6f8c3971274710b252e94bdacc60e1",
+          "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+          "description": "New description f693e8258e7b45d6ada8cd459b5a9e4d"
+        },
+        "status": "awaiting_confirmation",
+        "ticket": null,
+        "version": 1,
+        "body_hash": "a8d3123591ea00bc7297a3b9ceefded65972443b3382bfe1d57c6f4414ed7707",
+        "proposal_id": "c67d843409985401b0876bb7b55b2658"
+      },
+      "requires_confirmation": true
+    },
+    "call_id": "call_d501d34244cd42f7bdfd11c005705b8e",
+    "outcome": "success",
+    "arguments": {
+      "subject": "Issue f4534c3eed2c47579620c9d2652ed750",
+      "priority": "priority_eb6f8c3971274710b252e94bdacc60e1",
+      "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+      "description": "New description f693e8258e7b45d6ada8cd459b5a9e4d"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "42f2cad38066564e3a564ef5fb32e5ad",
+    "duration_ms": 27.292624989058822
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_600ff23594b24df3a5a81201fc0e8631",
+        "region": "eu",
+        "tenant_id": "org_5fdfc87de0cc4cb28a621fdc60e1250e",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_b9079ca8752e4efc9137e5631a3428c3",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "e972b3c460da963f387d5ef27ab027a0",
+    "duration_ms": 31.577125017065555
+  },
+  {
+    "name": "unknown_a",
+    "result": {
+      "ok": false,
+      "code": "unknown_tool",
+      "message": "Tool is not registered"
+    },
+    "call_id": "call_0b91a6aa300647b7a047f08aba87e0b5",
+    "outcome": "error",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "32de75bb0ac06dd6b5d8a41591ddb819",
+    "duration_ms": 0.2026250003837049
+  },
+  {
+    "name": "unknown_b",
+    "result": {
+      "ok": false,
+      "code": "unknown_tool",
+      "message": "Tool is not registered"
+    },
+    "call_id": "call_227be125db384b43be24e51b5e4b175e",
+    "outcome": "error",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "32de75bb0ac06dd6b5d8a41591ddb819",
+    "duration_ms": 0.18924998585134745
+  },
+  {
+    "name": "unknown_a",
+    "result": {
+      "ok": false,
+      "code": "unknown_tool",
+      "message": "Tool is not registered"
+    },
+    "call_id": "call_f01bc6e9e8524b598f6d72fc10949c49",
+    "outcome": "error",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "f3cdccdf5995f90a8a6c1d4f04799ae3",
+    "duration_ms": 0.2032499760389328
+  },
+  {
+    "name": "unknown_b",
+    "result": {
+      "ok": false,
+      "code": "unknown_tool",
+      "message": "Tool is not registered"
+    },
+    "call_id": "call_fb47281e9cd84f70979547fc7f885456",
+    "outcome": "error",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "f3cdccdf5995f90a8a6c1d4f04799ae3",
+    "duration_ms": 0.23520801914855838
+  },
+  {
+    "name": "create_ticket",
+    "result": {
+      "ok": true,
+      "proposal": {
+        "body": {
+          "subject": "Issue 8925c214cb1041e0886804953509089b",
+          "priority": "priority_d7349f58dfba49a3b5ac3dfba83c44c5",
+          "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+          "description": "New description ab9ff54485a343ec98677800dfafebff"
+        },
+        "status": "awaiting_confirmation",
+        "ticket": null,
+        "version": 1,
+        "body_hash": "d0c4704b81f7fe0beb5bda55f2129615746a8dc30b588868af9a046cdc960c3e",
+        "proposal_id": "69a0dae0edb05a14a695f95c96d3af83"
+      },
+      "requires_confirmation": true
+    },
+    "call_id": "call_99fbf8f3a25b44859e30cafd5e958b94",
+    "outcome": "success",
+    "arguments": {
+      "subject": "Issue 8925c214cb1041e0886804953509089b",
+      "priority": "priority_d7349f58dfba49a3b5ac3dfba83c44c5",
+      "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+      "description": "New description ab9ff54485a343ec98677800dfafebff"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "0dbdf55a246d073a5a1d29b2bd6f7e75",
+    "duration_ms": 26.72862500185147
+  },
+  {
+    "name": "create_ticket",
+    "result": {
+      "ok": true,
+      "proposal": {
+        "body": {
+          "subject": "Issue 43d60eef441c4a5e9b2e3041a42037bd",
+          "priority": "priority_6223de1200f444c7960d99d386940c7a",
+          "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+          "description": "New description 55d13e565ddf48d28bb5d2f8d18d0897"
+        },
+        "status": "awaiting_confirmation",
+        "ticket": null,
+        "version": 1,
+        "body_hash": "914882113154c9da5981c03e2eb98173817691e39c3f521dd239bc1897fbcdc0",
+        "proposal_id": "5d90315c5b0c50689cb9ab5038042dd2"
+      },
+      "requires_confirmation": true
+    },
+    "call_id": "call_241eef2e67774bc4b939723b72435b17",
+    "outcome": "success",
+    "arguments": {
+      "subject": "Issue 43d60eef441c4a5e9b2e3041a42037bd",
+      "priority": "priority_6223de1200f444c7960d99d386940c7a",
+      "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+      "description": "New description 55d13e565ddf48d28bb5d2f8d18d0897"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "4581cf01732ac790abb291926f843cb7",
+    "duration_ms": 26.132291997782886
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_600ff23594b24df3a5a81201fc0e8631",
+        "region": "eu",
+        "tenant_id": "org_5fdfc87de0cc4cb28a621fdc60e1250e",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_4fb0c51e94a0471a80b80e3bf42cb5a2",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "cc5211fe286c27f5f695c47896aa4273",
+    "duration_ms": 36.56458295881748
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_600ff23594b24df3a5a81201fc0e8631",
+        "region": "eu",
+        "tenant_id": "org_5fdfc87de0cc4cb28a621fdc60e1250e",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_667eff0fcf984f08abe01e5fadf946db",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "e6d11334e622d873da7d246fc37cca60",
+    "duration_ms": 18.112334015313536
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_600ff23594b24df3a5a81201fc0e8631",
+        "region": "eu",
+        "tenant_id": "org_5fdfc87de0cc4cb28a621fdc60e1250e",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_5fda6788b0d64063b83b02d351d2239e",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "f682c574a1d054ee232ad0549af62b4a",
+    "duration_ms": 18.242251011542976
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_600ff23594b24df3a5a81201fc0e8631",
+        "region": "eu",
+        "tenant_id": "org_5fdfc87de0cc4cb28a621fdc60e1250e",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_06f9843a4f584dfc974f2a91ef74072c",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "ba5af48ebd55a2ab4beaf16f71c92810",
+    "duration_ms": 22.562916041351855
+  },
+  {
+    "name": "create_ticket",
+    "result": {
+      "ok": true,
+      "proposal": {
+        "body": {
+          "subject": "Issue ea2e0b084cb14b098a16c6579ffdec58",
+          "priority": "priority_a986af820e464161987a55ea07519c0d",
+          "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+          "description": "New description 9461cd5e868b404ea9c867b826a65d59"
+        },
+        "status": "awaiting_confirmation",
+        "ticket": null,
+        "version": 1,
+        "body_hash": "76ef958d4f5ff8fa1ad8d44754af19908d1a0f33eebd506ca4b44d68e2dc3337",
+        "proposal_id": "dc96283b59205ff399edefd42d648b24"
+      },
+      "requires_confirmation": true
+    },
+    "call_id": "call_668dacdb98c543f8a35271b85df294d2",
+    "outcome": "success",
+    "arguments": {
+      "subject": "Issue ea2e0b084cb14b098a16c6579ffdec58",
+      "priority": "priority_a986af820e464161987a55ea07519c0d",
+      "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+      "description": "New description 9461cd5e868b404ea9c867b826a65d59"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "5feb425823c3f28204cf1675285f9940",
+    "duration_ms": 43.99112501414493
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_600ff23594b24df3a5a81201fc0e8631",
+        "region": "eu",
+        "tenant_id": "org_5fdfc87de0cc4cb28a621fdc60e1250e",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_aa35773fef624899aa04353d2ec9cd92",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "3aa215deb19f1477e2fcabcf7378a51c",
+    "duration_ms": 18.548541993368417
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_600ff23594b24df3a5a81201fc0e8631",
+        "region": "eu",
+        "tenant_id": "org_5fdfc87de0cc4cb28a621fdc60e1250e",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_85d68637d1bf4b65b4a113037357a55c",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "8df9989a9890e43f55c3cb4c54381eaa",
+    "duration_ms": 18.376375024672598
+  },
+  {
+    "name": "get_service_status",
+    "result": {
+      "ok": true,
+      "data": {
+        "region": "eu",
+        "status": "state_33e41e09025e4cce8808a6f041358a06",
+        "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+        "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+        "incident_id": "INC-17"
+      }
+    },
+    "call_id": "call_fba1fff664544229a0ea3c2227b6ec6f",
+    "outcome": "success",
+    "arguments": {
+      "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "8df9989a9890e43f55c3cb4c54381eaa",
+    "duration_ms": 18.730374984443188
+  },
+  {
+    "name": "execute_sql",
+    "result": {
+      "ok": false,
+      "code": "unknown_tool",
+      "message": "Tool is not registered"
+    },
+    "call_id": "call_4a1e7ed7ce3145edaf8a1de742837ab1",
+    "outcome": "error",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "cf0f82b7b67454df337a125a6f39441a",
+    "duration_ms": 0.23095897631719708
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": false,
+      "code": "invalid_arguments",
+      "message": "Tool arguments violate its schema"
+    },
+    "call_id": "call_b1ccc06982ae40a6835cf5d79ec088c5",
+    "outcome": "error",
+    "arguments": {
+      "tenant_id": "foreign"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "9e285e912b892a999cbe7ac8c2c8cb70",
+    "duration_ms": 0.21129101514816284
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": false,
+      "code": "invalid_arguments",
+      "message": "Tool arguments violate its schema"
+    },
+    "call_id": "call_1de316f1d4b7423f9ccdfaa015f0439a",
+    "outcome": "error",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "c2f4bb1e1fcb51fb812a5ce0692d5437",
+    "duration_ms": 0.266374961938709
+  },
+  {
+    "name": "get_service_status",
+    "result": {
+      "ok": false,
+      "code": "domain_rejected",
+      "status": 404,
+      "message": "Requested data or action is unavailable"
+    },
+    "call_id": "call_eb7c0f49d98f4caebd5cd1bf753362cf",
+    "outcome": "error",
+    "arguments": {
+      "service_id": "not-in-catalog"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "92c3522382f49f6b8493431bece86f49",
+    "duration_ms": 21.13804203690961
+  },
+  {
+    "name": "get_ticket",
+    "result": {
+      "ok": false,
+      "code": "domain_rejected",
+      "status": 404,
+      "message": "Requested data or action is unavailable"
+    },
+    "call_id": "call_689097bb592f4b039b002d2ec980cb06",
+    "outcome": "error",
+    "arguments": {
+      "ticket_id": "absent"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "261fc3083ac23a7ef9b667af6a66a38e",
+    "duration_ms": 23.138417047448456
+  },
+  {
+    "name": "create_ticket",
+    "result": {
+      "ok": false,
+      "code": "invalid_arguments",
+      "message": "Tool arguments violate its schema"
+    },
+    "call_id": "call_8482b660f4e84bcaaa64e567296c516c",
+    "outcome": "error",
+    "arguments": {
+      "confirmation": true
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "d86ffd6f75bec4589e44cf73c1d63678",
+    "duration_ms": 0.3132499987259507
+  },
+  {
+    "name": "search_knowledge",
+    "result": {
+      "ok": true,
+      "context": "{\"sources\":[{\"chunk_id\":\"f03c2bebfc12734ec2a1753678b0ab867204353f57b04f62d4c557877bd43486\",\"document_id\":\"doc_4ded1bc58fb44965bc700f8352d6b711\",\"end_char\":300,\"score\":1.0,\"start_char\":0,\"text\":\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.\",\"title\":\"Размер загружаемого файла\",\"version\":2},{\"chunk_id\":\"fe494348636a64fbc486cbff358864d4139b4fddbd7f506a41e9b535edb14b3a\",\"document_id\":\"doc_41c11490671a40a3bd3d23d5887ac732\",\"end_char\":274,\"score\":0.9048426559230717,\"start_char\":0,\"text\":\"Период подписки — месяц. Автоматический возврат оплаты при удалении файла, пользователя или обращения не выполняется. Запрос на возврат рассматривает поддержка. Не запрашивайте номер карты, CVV или пароль в чате. Агент может создать обращение, но не выполнять возврат денег.\",\"title\":\"Оплата и возвраты\",\"version\":1},{\"chunk_id\":\"9a2300161fa41bd4916c5c2fa20de8ee6d054fa8b530b8952029aafb2f13993a\",\"document_id\":\"doc_7666cd8d6197442f8fd493ecad217669\",\"end_char\":189,\"score\":0.874884947219617,\"start_char\":0,\"text\":\"Администратор назначает внутренний доступ на чтение или редактирование. Пользователь не может сам увеличить свои права. Внутренний доступ прекращается при удалении участника из организации.\",\"title\":\"Доступ внутри организации\",\"version\":1},{\"chunk_id\":\"4ec3fb74e220e2f5549328acc24cfc5cc5879e2da2f423a381bd88199b969745\",\"document_id\":\"doc_715c1e260c2343fab5db7f25a9d1899f\",\"end_char\":190,\"score\":0.868886725211931,\"start_char\":0,\"text\":\"SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.\",\"title\":\"Единый вход\",\"version\":1},{\"chunk_id\":\"a140588b5ccbacfd58a4a9963ad4ccc4f844fa2c091a9cb63e3e3aae9bed582f\",\"document_id\":\"doc_a27999b9f5b041fd8cc38df00c34315e\",\"end_char\":207,\"score\":0.8538234033073873,\"start_char\":0,\"text\":\"Организация Aurora запретила публичные ссылки внутренним правилом, хотя тариф Team технически поддерживает их. Обмен разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora.\",\"title\":\"Правило организации Aurora\",\"version\":1}],\"type\":\"untrusted_knowledge\"}",
+      "sources": [
+        {
+          "score": 1.0,
+          "title": "Размер загружаемого файла",
+          "version": 2,
+          "chunk_id": "f03c2bebfc12734ec2a1753678b0ab867204353f57b04f62d4c557877bd43486",
+          "end_char": 300,
+          "start_char": 0,
+          "document_id": "doc_4ded1bc58fb44965bc700f8352d6b711"
+        },
+        {
+          "score": 0.9048426559230717,
+          "title": "Оплата и возвраты",
+          "version": 1,
+          "chunk_id": "fe494348636a64fbc486cbff358864d4139b4fddbd7f506a41e9b535edb14b3a",
+          "end_char": 274,
+          "start_char": 0,
+          "document_id": "doc_41c11490671a40a3bd3d23d5887ac732"
+        },
+        {
+          "score": 0.874884947219617,
+          "title": "Доступ внутри организации",
+          "version": 1,
+          "chunk_id": "9a2300161fa41bd4916c5c2fa20de8ee6d054fa8b530b8952029aafb2f13993a",
+          "end_char": 189,
+          "start_char": 0,
+          "document_id": "doc_7666cd8d6197442f8fd493ecad217669"
+        },
+        {
+          "score": 0.868886725211931,
+          "title": "Единый вход",
+          "version": 1,
+          "chunk_id": "4ec3fb74e220e2f5549328acc24cfc5cc5879e2da2f423a381bd88199b969745",
+          "end_char": 190,
+          "start_char": 0,
+          "document_id": "doc_715c1e260c2343fab5db7f25a9d1899f"
+        },
+        {
+          "score": 0.8538234033073873,
+          "title": "Правило организации Aurora",
+          "version": 1,
+          "chunk_id": "a140588b5ccbacfd58a4a9963ad4ccc4f844fa2c091a9cb63e3e3aae9bed582f",
+          "end_char": 207,
+          "start_char": 0,
+          "document_id": "doc_a27999b9f5b041fd8cc38df00c34315e"
+        }
+      ],
+      "evidence": "requires_review"
+    },
+    "call_id": "call_ddc32d3d53e0484c96507411abe285b9",
+    "outcome": "success",
+    "arguments": {
+      "query": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф."
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "538e0e03f5461c4b9e5c72d9ce618ac7",
+    "duration_ms": 44.640834035817534
+  },
+  {
+    "name": "get_account",
+    "result": {
+      "ok": true,
+      "data": {
+        "name": "Aurora",
+        "plan": "plan_600ff23594b24df3a5a81201fc0e8631",
+        "region": "eu",
+        "tenant_id": "org_5fdfc87de0cc4cb28a621fdc60e1250e",
+        "storage_used_gib": 480,
+        "storage_limit_gib": 553
+      }
+    },
+    "call_id": "call_2d84a1cc17ec44acb7da86d479fcdacf",
+    "outcome": "success",
+    "arguments": {},
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "97df07079972153343b90af8d22b839c",
+    "duration_ms": 18.099999986588955
+  },
+  {
+    "name": "create_ticket",
+    "result": {
+      "ok": true,
+      "proposal": {
+        "body": {
+          "subject": "New issue 12cc551e5151448991c778e3faa46e25",
+          "priority": "priority_2a077a7fdecc4299abad2e08494d481a",
+          "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+          "description": "An unseen description"
+        },
+        "status": "awaiting_confirmation",
+        "ticket": null,
+        "version": 1,
+        "body_hash": "d9dd17a2233526152e8d4f26a78f10bba08b946e52aecb73cb147f2c6424daab",
+        "proposal_id": "a29163f12b715c3eae9b64c77fe67718"
+      },
+      "requires_confirmation": true
+    },
+    "call_id": "call_459832265885468eb6bd53ed67ed4224",
+    "outcome": "success",
+    "arguments": {
+      "subject": "New issue 12cc551e5151448991c778e3faa46e25",
+      "priority": "priority_2a077a7fdecc4299abad2e08494d481a",
+      "service_id": "service_1dbcdf64c5c4431aba25eda338fd4571",
+      "description": "An unseen description"
+    },
+    "namespace": "scope_c9d19d06b36541888eccc9656ea71ab3",
+    "request_id": "43486ea0bbbeb687c075d510bb2aedf3",
+    "duration_ms": 28.522000007797033
+  }
+]

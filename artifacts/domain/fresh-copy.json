@@ -1,0 +1,11 @@
+{
+  "commands": [
+    "up",
+    "seed",
+    "health",
+    "down",
+    "clean"
+  ],
+  "started_without_credentials": true,
+  "generated_private_credentials": true
+}

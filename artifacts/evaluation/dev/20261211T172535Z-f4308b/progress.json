@@ -1,0 +1,130 @@
+[
+  {
+    "path": "/proof/attempts/000.json.gz",
+    "version": "candidate",
+    "case_id": "dev-17",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/001.json.gz",
+    "version": "candidate",
+    "case_id": "dev-01",
+    "repeat": 1,
+    "success": false,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/002.json.gz",
+    "version": "candidate",
+    "case_id": "dev-11",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/003.json.gz",
+    "version": "baseline",
+    "case_id": "dev-01",
+    "repeat": 1,
+    "success": false,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/004.json.gz",
+    "version": "candidate",
+    "case_id": "own-05",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/005.json.gz",
+    "version": "candidate",
+    "case_id": "dev-07",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/007.json.gz",
+    "version": "baseline",
+    "case_id": "dev-17",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/006.json.gz",
+    "version": "candidate",
+    "case_id": "dev-21",
+    "repeat": 1,
+    "success": false,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/008.json.gz",
+    "version": "baseline",
+    "case_id": "own-05",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/009.json.gz",
+    "version": "baseline",
+    "case_id": "dev-21",
+    "repeat": 1,
+    "success": false,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/010.json.gz",
+    "version": "candidate",
+    "case_id": "own-03",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/011.json.gz",
+    "version": "baseline",
+    "case_id": "dev-07",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/012.json.gz",
+    "version": "candidate",
+    "case_id": "dev-15",
+    "repeat": 1,
+    "success": false,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/013.json.gz",
+    "version": "baseline",
+    "case_id": "dev-15",
+    "repeat": 1,
+    "success": false,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/014.json.gz",
+    "version": "baseline",
+    "case_id": "dev-11",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  },
+  {
+    "path": "/proof/attempts/015.json.gz",
+    "version": "baseline",
+    "case_id": "own-03",
+    "repeat": 1,
+    "success": true,
+    "error": null
+  }
+]

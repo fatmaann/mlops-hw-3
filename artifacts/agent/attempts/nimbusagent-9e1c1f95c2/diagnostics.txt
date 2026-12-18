@@ -1,0 +1,35 @@
+ Container nimbusagent-9e1c1f95c2-tests-run-7e0ebe9d6240 Creating 
+ Container nimbusagent-9e1c1f95c2-tests-run-7e0ebe9d6240 Created 
+test_api_boundary_matrix (__main__.AgentHTTPTests.test_api_boundary_matrix) ... ok
+test_atomic_proposal_and_confirmation_links (__main__.AgentHTTPTests.test_atomic_proposal_and_confirmation_links) ... ok
+test_cancel_disconnect_and_limits (__main__.AgentHTTPTests.test_cancel_disconnect_and_limits) ... FAIL
+test_confirmation_versions_free_yes_and_replay (__main__.AgentHTTPTests.test_confirmation_versions_free_yes_and_replay) ... ok
+test_context_change_between_model_steps (__main__.AgentHTTPTests.test_context_change_between_model_steps) ... ok
+test_context_validation_budget_prioritizes_current_turn (__main__.AgentHTTPTests.test_context_validation_budget_prioritizes_current_turn) ... ok
+test_crash_after_actual_ticket_commit (__main__.AgentHTTPTests.test_crash_after_actual_ticket_commit) ... ok
+test_cross_worker_conflict_and_independent_dialogs (__main__.AgentHTTPTests.test_cross_worker_conflict_and_independent_dialogs) ... ok
+test_dialog_request_history_acl_matrix (__main__.AgentHTTPTests.test_dialog_request_history_acl_matrix) ... ok
+test_memory_binding_roundtrip_and_deleted_history (__main__.AgentHTTPTests.test_memory_binding_roundtrip_and_deleted_history) ... ok
+test_multi_tool_and_invalid_tool_matrix (__main__.AgentHTTPTests.test_multi_tool_and_invalid_tool_matrix) ... ok
+test_provider_retry_and_partial_stream_matrix (__main__.AgentHTTPTests.test_provider_retry_and_partial_stream_matrix) ... ok
+test_rag_input_and_cli_entrypoint (__main__.AgentHTTPTests.test_rag_input_and_cli_entrypoint) ... ok
+test_simple_history_and_terminal_replay (__main__.AgentHTTPTests.test_simple_history_and_terminal_replay) ... ok
+test_tool_roundtrip_preserves_provider_items (__main__.AgentHTTPTests.test_tool_roundtrip_preserves_provider_items) ... ok
+test_z_pending_checkpoint_for_restart (__main__.AgentHTTPTests.test_z_pending_checkpoint_for_restart) ... ok
+
+======================================================================
+FAIL: test_cancel_disconnect_and_limits (__main__.AgentHTTPTests.test_cancel_disconnect_and_limits)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/tests/integration/agent_http.py", line 743, in test_cancel_disconnect_and_limits
+    self.assertEqual(result["state"], "cancelled", result)
+AssertionError: 'running' != 'cancelled'
+- running
++ cancelled
+ : {'request_id': 'ab4d898f7d663f141a213a6247afdc59', 'dialog_id': 'a08835d105c84db9896439caa6176f9c', 'state': 'running', 'text': 'prefix', 'result': None, 'config_fingerprint': 'e8a6d886d19e77f800c69390234357f502361f22d23a61c59864994ca8ec5f62'}
+
+----------------------------------------------------------------------
+Ran 16 tests in 26.259s
+
+FAILED (failures=1)
+

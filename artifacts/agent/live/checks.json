@@ -1,0 +1,17 @@
+{
+  "tests_run": 7,
+  "successful": true,
+  "failures": 0,
+  "errors": 0,
+  "provider": "openai",
+  "semantic_quality_checked": true,
+  "model_calls": 14,
+  "input_tokens": 19838,
+  "output_tokens": 586,
+  "estimated_usd": "0.01354110",
+  "unknown_usage_calls": 0,
+  "checked_at": "2026-12-11T16:54:09.822434+00:00",
+  "restart_preserved_request_and_history": true,
+  "randomised_source_data": true,
+  "temporary_resources_removed": true
+}

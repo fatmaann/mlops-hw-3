@@ -1,0 +1,6 @@
+{
+  "tests_run": 6,
+  "successful": true,
+  "provider": "scripted-protocol-only",
+  "semantic_quality_checked": false
+}

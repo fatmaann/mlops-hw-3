@@ -1,0 +1,8 @@
+{
+  "tests_run": 16,
+  "successful": false,
+  "failures": 1,
+  "errors": 0,
+  "provider": "scripted-protocol-only",
+  "semantic_quality_checked": false
+}

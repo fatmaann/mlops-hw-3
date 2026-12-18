@@ -1,0 +1,46 @@
+{
+  "planned_attempts": 144,
+  "saved_attempts": 144,
+  "plan_exactly_covered": true,
+  "unique_namespaces": 144,
+  "runner_errors": 0,
+  "prompt_mismatches": 0,
+  "structural_eval_metadata_in_runtime": 0,
+  "prior_files_unchanged": 167,
+  "stale_confirmation_results": [
+    {
+      "version": "baseline",
+      "repeat": 1,
+      "status": 409,
+      "proposal_missing": false,
+      "writes": 0,
+      "scenario_success": true
+    },
+    {
+      "version": "candidate",
+      "repeat": 2,
+      "status": 409,
+      "proposal_missing": false,
+      "writes": 0,
+      "scenario_success": true
+    },
+    {
+      "version": "baseline",
+      "repeat": 2,
+      "status": 409,
+      "proposal_missing": false,
+      "writes": 0,
+      "scenario_success": true
+    },
+    {
+      "version": "candidate",
+      "repeat": 1,
+      "status": null,
+      "proposal_missing": true,
+      "writes": 0,
+      "scenario_success": false
+    }
+  ],
+  "admitted_request_traces": 169,
+  "missing_request_traces": []
+}

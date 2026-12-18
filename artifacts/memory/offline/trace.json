@@ -1,0 +1,164 @@
+{
+  "result": {
+    "resourceSpans": [
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusdesk"
+            },
+            "spans": [
+              {
+                "traceId": "1e20eda1f2abdba9fb01ac863ffef72a",
+                "spanId": "3e659d70ad66ec37",
+                "parentSpanId": "4dae981237cea1a8",
+                "name": "domain.http",
+                "kind": 1,
+                "startTimeUnixNano": "1797017900191688506",
+                "endTimeUnixNano": "1797017900200441465",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"http_status\":200,\"method\":\"GET\",\"operation\":\"identity\"}"
+                    }
+                  },
+                  {
+                    "key": "@jaeger@warnings",
+                    "value": {
+                      "arrayValue": {
+                        "values": [
+                          {
+                            "stringValue": "parent span ID=4dae981237cea1a8 is not in the trace; skipping clock skew adjustment"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "1e20eda1f2abdba9fb01ac863ffef72a",
+                "spanId": "3ae8f708e4276e61",
+                "parentSpanId": "4dae981237cea1a8",
+                "name": "embeddings.call",
+                "kind": 1,
+                "startTimeUnixNano": "1797017900209196048",
+                "endTimeUnixNano": "1797017900216455840",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"model\":\"text-embedding-3-small\",\"purpose\":\"memory_query\"}"
+                    }
+                  },
+                  {
+                    "key": "@jaeger@warnings",
+                    "value": {
+                      "arrayValue": {
+                        "values": [
+                          {
+                            "stringValue": "parent span ID=4dae981237cea1a8 is not in the trace; skipping clock skew adjustment"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-domain"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusdesk"
+            },
+            "spans": [
+              {
+                "traceId": "1e20eda1f2abdba9fb01ac863ffef72a",
+                "spanId": "be2334c0fde1e91c",
+                "parentSpanId": "3e659d70ad66ec37",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797017900192582548",
+                "endTimeUnixNano": "1797017900200283673",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "1e20eda1f2abdba9fb01ac863ffef72a",
+                "spanId": "0879e953fb8766e3",
+                "parentSpanId": "b69bbbb6c3eb0444",
+                "name": "http.request",
+                "kind": 2,
+                "startTimeUnixNano": "1797017900219528840",
+                "endTimeUnixNano": "1797017900227041090",
+                "attributes": [
+                  {
+                    "key": "nimbusdesk.details",
+                    "value": {
+                      "stringValue": "{\"config_fingerprint\":\"d3f42a1bab869954026e1185e742e824df8fe4e5d46591e0376a9df9be4bf448\",\"http_status\":200,\"method\":\"GET\"}"
+                    }
+                  },
+                  {
+                    "key": "@jaeger@warnings",
+                    "value": {
+                      "arrayValue": {
+                        "values": [
+                          {
+                            "stringValue": "parent span ID=b69bbbb6c3eb0444 is not in the trace; skipping clock skew adjustment"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

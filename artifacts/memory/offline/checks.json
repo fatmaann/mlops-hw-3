@@ -1,0 +1,22 @@
+{
+  "tests_run": 9,
+  "skipped": 0,
+  "successful": true,
+  "failures": 0,
+  "errors": 0,
+  "provider": "test-double",
+  "semantic_quality_checked": false,
+  "llm_generation_calls": 0,
+  "embedding_calls": 30,
+  "provider_input_tokens": 1331,
+  "estimated_usd": "0",
+  "unknown_usage_calls": 3,
+  "cost_completeness": "known_portion_only",
+  "price_url": "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+  "price_date": "2026-12-11",
+  "checked_at": "2026-12-11T19:38:31.161804+00:00",
+  "restart_preserved_memory": true,
+  "randomised_source_data": true,
+  "owner_and_namespace_isolation": true,
+  "temporary_resources_removed": true
+}

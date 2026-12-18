@@ -1,0 +1,200 @@
+name: ${COMPOSE_PROJECT_NAME:-nimbusdesk-hw3}
+
+x-runtime: &runtime
+  image: ${COMPOSE_PROJECT_NAME:-nimbusdesk-hw3}-app:agent-v1
+  pull_policy: never
+  read_only: true
+  tmpfs:
+    - /tmp:size=16m
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+
+x-agent-environment: &agent-environment
+  PGHOST: postgres
+  PGDATABASE: ${POSTGRES_DB:-nimbusdesk}
+  PGUSER: nimbus_agent
+  PGPASSWORD: ${AGENT_DB_PASSWORD:?Run make configure first}
+  CONFIG_FILE: /app/configs/${CONFIG:-baseline}.json
+  NIMBUS_NAMESPACE: ${NIMBUS_NAMESPACE:-local}
+
+x-domain-environment: &domain-environment
+  PGHOST: postgres
+  PGDATABASE: ${POSTGRES_DB:-nimbusdesk}
+  PGUSER: nimbus_domain
+  PGPASSWORD: ${DOMAIN_DB_PASSWORD:?Run make configure first}
+  CONFIG_FILE: /app/configs/${CONFIG:-baseline}.json
+  NIMBUS_NAMESPACE: ${NIMBUS_NAMESPACE:-local}
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.2-pg17-bookworm@sha256:feb68f4f15446397d8cac7f4fe48fe4586de83160d1fc48b46283312d1a33966
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-nimbusdesk}
+      POSTGRES_USER: ${POSTGRES_USER:-nimbus_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run make configure first}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  migrate:
+    <<: *runtime
+    build:
+      context: .
+      target: runtime
+    command: [python, -m, nimbusdesk.manage, migrate]
+    environment:
+      PGHOST: postgres
+      PGDATABASE: ${POSTGRES_DB:-nimbusdesk}
+      PGUSER: ${POSTGRES_USER:-nimbus_admin}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run make configure first}
+      AGENT_DB_PASSWORD: ${AGENT_DB_PASSWORD:?Run make configure first}
+      DOMAIN_DB_PASSWORD: ${DOMAIN_DB_PASSWORD:?Run make configure first}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  domain-api:
+    <<: *runtime
+    environment:
+      <<: *domain-environment
+      SERVICE: domain
+      OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: http://jaeger:4318/v1/traces
+      AUTH_TOKEN_HASHES: ${AUTH_TOKEN_HASHES:-}
+      CONFIRMATION_SECRET: ${CONFIRMATION_SECRET:-}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: [CMD, python, -m, nimbusdesk.manage, health]
+      interval: 5s
+      timeout: 15s
+      retries: 12
+    restart: unless-stopped
+
+  agent-api:
+    <<: *runtime
+    environment:
+      <<: *agent-environment
+      SERVICE: agent
+      LANGSMITH_TRACING: "false"
+      LANGCHAIN_TRACING_V2: "false"
+      DOMAIN_URL: http://domain-api:8080
+      JAEGER_URL: http://jaeger:16686
+      JAEGER_HEALTH_URL: http://jaeger:13133
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: http://jaeger:4318/v1/traces
+      CONFIRMATION_SECRET: ${CONFIRMATION_SECRET:-}
+    ports:
+      - 127.0.0.1:${AGENT_PORT:-18080}:8080
+    depends_on:
+      domain-api:
+        condition: service_healthy
+      jaeger:
+        condition: service_started
+    healthcheck:
+      test: [CMD, python, -m, nimbusdesk.manage, health]
+      interval: 5s
+      timeout: 15s
+      retries: 12
+    restart: unless-stopped
+
+  seed-domain:
+    <<: *runtime
+    profiles: [tools]
+    command: [python, -m, nimbusdesk.manage, seed-domain, --input, /seed/service_state.json]
+    environment: *domain-environment
+    volumes:
+      - ${SERVICE_STATE_FILE:-./data/service_state.json}:/seed/service_state.json:ro
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  seed-documents:
+    <<: *runtime
+    profiles: [tools]
+    command: [python, -m, nimbusdesk.manage, seed-documents, --input, /seed/knowledge.jsonl]
+    environment:
+      PGHOST: postgres
+      PGDATABASE: ${POSTGRES_DB:-nimbusdesk}
+      PGUSER: ${POSTGRES_USER:-nimbus_admin}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run make configure first}
+    volumes:
+      - ${KNOWLEDGE_FILE:-./data/knowledge.jsonl}:/seed/knowledge.jsonl:ro
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  tests:
+    <<: *runtime
+    image: ${COMPOSE_PROJECT_NAME:-nimbusdesk-hw3}-tests:agent-v1
+    build:
+      context: .
+      target: tests
+    profiles: [tools]
+    environment:
+      RUFF_CACHE_DIR: /tmp/ruff
+      MYPY_CACHE_DIR: /tmp/mypy
+    tmpfs:
+      - /tmp:size=128m
+
+  index:
+    <<: *runtime
+    profiles: [tools]
+    command: [python, -m, nimbusdesk.manage, index, --input, /seed/knowledge.jsonl]
+    environment:
+      PGHOST: postgres
+      PGDATABASE: ${POSTGRES_DB:-nimbusdesk}
+      PGUSER: ${POSTGRES_USER:-nimbus_admin}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run make configure first}
+      CONFIG_FILE: /app/configs/${CONFIG:-baseline}.json
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+    volumes:
+      - ${KNOWLEDGE_FILE:-./data/knowledge.jsonl}:/seed/knowledge.jsonl:ro
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  reindex-memory:
+    <<: *runtime
+    profiles: [tools]
+    command: [python, -m, nimbusdesk.manage, reindex-memory]
+    environment:
+      PGHOST: postgres
+      PGDATABASE: ${POSTGRES_DB:-nimbusdesk}
+      PGUSER: ${POSTGRES_USER:-nimbus_admin}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run make configure first}
+      CONFIG_FILE: /app/configs/${CONFIG:-baseline}.json
+      NIMBUS_NAMESPACE: ${NIMBUS_NAMESPACE:-local}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  jaeger:
+    image: jaegertracing/jaeger:2.23.0@sha256:3823829974ccfc2485d2e48b165579091f32295022ae80ca49704e2f4834116e
+    command: [--config, /etc/jaeger/config.yaml]
+    volumes:
+      - ./configs/jaeger.yaml:/etc/jaeger/config.yaml:ro
+      - jaeger-data:/tmp
+    ports:
+      - 127.0.0.1:${JAEGER_PORT:-16686}:16686
+    read_only: true
+    restart: unless-stopped
+
+volumes:
+  postgres-data:
+  jaeger-data:
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${DOCKER_SUBNET:-10.250.3.0/28}

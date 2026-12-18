@@ -1,0 +1,26 @@
+{
+  "changed_runtime_files": [
+    "src/nimbusdesk/agent/dialog_lock.py",
+    "src/nimbusdesk/agent/router.py",
+    "src/nimbusdesk/agent/store.py",
+    "src/nimbusdesk/domain/proposals.py"
+  ],
+  "changed_archived_files": [
+    "configs/baseline.json",
+    "configs/candidate.json",
+    "configs/evaluation/protocol.json",
+    "evaluation/attempt.py",
+    "evaluation/environment.py",
+    "evaluation/review.py",
+    "evaluation/runner.py",
+    "evaluation/summary.py",
+    "src/nimbusdesk/agent/dialog_lock.py",
+    "src/nimbusdesk/agent/router.py",
+    "src/nimbusdesk/agent/store.py",
+    "src/nimbusdesk/domain/proposals.py",
+    "tools/evaluate.py"
+  ],
+  "unchanged_agent_and_judge_prompts": true,
+  "thresholds_unchanged": true,
+  "prior_raw_sha256_manifest": "322d487be0bbc1489373aca4b51f08930f343c87b3a3bf239f4e79ca95b81096"
+}

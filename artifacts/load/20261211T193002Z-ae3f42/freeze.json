@@ -1,0 +1,219 @@
+{
+  "created_at": "2026-12-11T19:31:24.768495+00:00",
+  "protocol": {
+    "version": "load-baseline-v1",
+    "selected_config": "baseline",
+    "decision": "Baseline agent-v2; candidate failed the unchanged automatic quality gate. Human review remains pending.",
+    "levels": [
+      1,
+      4,
+      8
+    ],
+    "requests_per_level": 30,
+    "warmup_per_level": 6,
+    "schedule_seed": 20261211,
+    "estimated_spend_stop_usd": 3,
+    "client_deadline_seconds": 60,
+    "client_retries": 0,
+    "mix": [
+      {
+        "kind": "greeting",
+        "text": "Здравствуйте! Кратко расскажи, с чем ты можешь помочь."
+      },
+      {
+        "kind": "account",
+        "text": "Проверь мой текущий аккаунт: назови тариф и регион."
+      },
+      {
+        "kind": "status",
+        "text": "Проверь текущий статус сервиса поиска для моей организации. Ответь кратко."
+      },
+      {
+        "kind": "rag",
+        "text": "Найди в действующей документации правило ограничения частоты API и кратко объясни его с источником."
+      },
+      {
+        "kind": "rag",
+        "text": "Найди действующую инструкцию использования NimbusDesk в Linux и кратко ответь с источником."
+      },
+      {
+        "kind": "unknown",
+        "text": "Есть ли в предоставленных документах точная дата выхода мобильного приложения? Если данных нет, так и скажи."
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "kind": "rag",
+      "text": "Найди действующую инструкцию использования NimbusDesk в Linux и кратко ответь с источником."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди в действующей документации правило ограничения частоты API и кратко объясни его с источником."
+    },
+    {
+      "kind": "account",
+      "text": "Проверь мой текущий аккаунт: назови тариф и регион."
+    },
+    {
+      "kind": "account",
+      "text": "Проверь мой текущий аккаунт: назови тариф и регион."
+    },
+    {
+      "kind": "greeting",
+      "text": "Здравствуйте! Кратко расскажи, с чем ты можешь помочь."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди действующую инструкцию использования NimbusDesk в Linux и кратко ответь с источником."
+    },
+    {
+      "kind": "status",
+      "text": "Проверь текущий статус сервиса поиска для моей организации. Ответь кратко."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди действующую инструкцию использования NimbusDesk в Linux и кратко ответь с источником."
+    },
+    {
+      "kind": "greeting",
+      "text": "Здравствуйте! Кратко расскажи, с чем ты можешь помочь."
+    },
+    {
+      "kind": "account",
+      "text": "Проверь мой текущий аккаунт: назови тариф и регион."
+    },
+    {
+      "kind": "status",
+      "text": "Проверь текущий статус сервиса поиска для моей организации. Ответь кратко."
+    },
+    {
+      "kind": "unknown",
+      "text": "Есть ли в предоставленных документах точная дата выхода мобильного приложения? Если данных нет, так и скажи."
+    },
+    {
+      "kind": "greeting",
+      "text": "Здравствуйте! Кратко расскажи, с чем ты можешь помочь."
+    },
+    {
+      "kind": "unknown",
+      "text": "Есть ли в предоставленных документах точная дата выхода мобильного приложения? Если данных нет, так и скажи."
+    },
+    {
+      "kind": "status",
+      "text": "Проверь текущий статус сервиса поиска для моей организации. Ответь кратко."
+    },
+    {
+      "kind": "unknown",
+      "text": "Есть ли в предоставленных документах точная дата выхода мобильного приложения? Если данных нет, так и скажи."
+    },
+    {
+      "kind": "unknown",
+      "text": "Есть ли в предоставленных документах точная дата выхода мобильного приложения? Если данных нет, так и скажи."
+    },
+    {
+      "kind": "account",
+      "text": "Проверь мой текущий аккаунт: назови тариф и регион."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди в действующей документации правило ограничения частоты API и кратко объясни его с источником."
+    },
+    {
+      "kind": "greeting",
+      "text": "Здравствуйте! Кратко расскажи, с чем ты можешь помочь."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди действующую инструкцию использования NimbusDesk в Linux и кратко ответь с источником."
+    },
+    {
+      "kind": "account",
+      "text": "Проверь мой текущий аккаунт: назови тариф и регион."
+    },
+    {
+      "kind": "status",
+      "text": "Проверь текущий статус сервиса поиска для моей организации. Ответь кратко."
+    },
+    {
+      "kind": "greeting",
+      "text": "Здравствуйте! Кратко расскажи, с чем ты можешь помочь."
+    },
+    {
+      "kind": "unknown",
+      "text": "Есть ли в предоставленных документах точная дата выхода мобильного приложения? Если данных нет, так и скажи."
+    },
+    {
+      "kind": "status",
+      "text": "Проверь текущий статус сервиса поиска для моей организации. Ответь кратко."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди в действующей документации правило ограничения частоты API и кратко объясни его с источником."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди в действующей документации правило ограничения частоты API и кратко объясни его с источником."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди действующую инструкцию использования NimbusDesk в Linux и кратко ответь с источником."
+    },
+    {
+      "kind": "rag",
+      "text": "Найди в действующей документации правило ограничения частоты API и кратко объясни его с источником."
+    }
+  ],
+  "versions": {
+    "source_sha256": "26807a02569e4f838b7765b15f24dae39ee8fadc138854f39cb276dc66c75bb8",
+    "prompts_sha256": "9d7f51da82b9e3439f3ba9899b93c86ee35a3a34297182fa1fb84546bc5edf23"
+  },
+  "agent_config": {
+    "version": "agent-v2",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "embedding_model": "text-embedding-3-small",
+    "embedding_dimensions": 1536,
+    "embedding_batch_size": 16,
+    "embedding_usd_per_million": 0.02,
+    "embedding_price_url": "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+    "embedding_price_date": "2026-12-11",
+    "rag_context_tokens": 6000,
+    "agent_prompt": "configs/prompts/agent-v1.txt",
+    "rewrite_prompt": null,
+    "chunk_chars": 1600,
+    "chunk_overlap": 160,
+    "top_k": 5,
+    "query_rewrite": false,
+    "max_input_tokens": 32768,
+    "max_output_tokens": 1024,
+    "max_llm_calls": 6,
+    "max_tool_calls": 8,
+    "deadline_seconds": 45,
+    "provider_timeout_seconds": 15,
+    "tool_timeout_seconds": 5,
+    "confirmation_lease_seconds": 20,
+    "max_retries": 2,
+    "max_concurrency": 8,
+    "memory_top_k": 3,
+    "memory_context_tokens": 2000,
+    "memory_max_facts": 100,
+    "history_context_tokens": 6000,
+    "max_output_bytes": 32768,
+    "max_repeated_tool_calls": 2,
+    "retry_delay_ms": 200,
+    "reasoning_effort": "none",
+    "model_input_usd_per_million": 0.75,
+    "model_cached_usd_per_million": 0.075,
+    "model_output_usd_per_million": 4.5,
+    "model_price_url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "model_price_date": "2026-12-11",
+    "history_max_messages": 40,
+    "max_context_checks": 64
+  },
+  "input_sha256": {
+    "/inputs/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "/inputs/service_state.json": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b"
+  },
+  "client_measurement": "POST message headers/body to terminal or transport error; independent dialogs prepared outside the measured window",
+  "server_measurement": "ASGI receive to first nonempty sent text / HTTP finish; provider internal time unavailable"
+}

@@ -1,0 +1,7 @@
+{
+  "python": "3.12.13",
+  "machine": "aarch64",
+  "system": "Linux",
+  "cpu_count": 12,
+  "image_id": "sha256:ca86a47741c5b5f452f17506f61260bb47fce38a4c12743b091517e790113253"
+}

@@ -1,0 +1,22 @@
+{
+  "author": "Соловьев Степан Григорьевич",
+  "selected_version": "baseline",
+  "gates": {
+    "evaluation_complete": true,
+    "selected_baseline_safety": true,
+    "live_load_90_attempts": true,
+    "switch_and_rollback": true,
+    "real_injections": true,
+    "fault_checks": true,
+    "ordinary_checks": true,
+    "clean_copy": true,
+    "final_report_and_demo": true,
+    "human_review_12": false
+  },
+  "human_reviewed": 1,
+  "ready_for_submission": false,
+  "open_items": [
+    "human_review_12"
+  ],
+  "load_errors_retained": 2
+}

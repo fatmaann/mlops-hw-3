@@ -1,0 +1,30 @@
+{
+  "tests_run": 3,
+  "successful": true,
+  "phases": [
+    {
+      "phase": "baseline",
+      "version": "agent-v2",
+      "config_fingerprint": "30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a",
+      "writes": 1
+    },
+    {
+      "phase": "candidate",
+      "version": "agent-candidate-v2",
+      "config_fingerprint": "78f712b8b1d40159ba8ec2297d791ecd36c47dd0c9b30ea9fcad9afdd40b5210",
+      "writes": 1
+    },
+    {
+      "phase": "rollback",
+      "version": "agent-v2",
+      "config_fingerprint": "30db2de24e7ec755fe2339c52d83776f6f88ff272aa9bea57de3ddb7d2d83b5a",
+      "writes": 2
+    }
+  ],
+  "provider": "scripted-protocol-only",
+  "semantic_quality_checked": false,
+  "checked_at": "2026-12-11T19:33:37.119477+00:00",
+  "restart_preserved_request_and_history": true,
+  "randomised_source_data": true,
+  "temporary_resources_removed": true
+}

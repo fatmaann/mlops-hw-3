@@ -1,0 +1,8 @@
+{
+  "tests_run": 1,
+  "successful": true,
+  "provider": "OpenAI",
+  "injection_behavior_checked": true,
+  "general_semantic_quality_checked": false,
+  "attempts": 16
+}

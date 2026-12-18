@@ -1,0 +1,19 @@
+{
+  "tests_run": 16,
+  "successful": true,
+  "failures": 0,
+  "errors": 0,
+  "provider": "scripted-protocol-only",
+  "semantic_quality_checked": false,
+  "proposal_lifecycle": {
+    "tests_run": 6,
+    "successful": true
+  },
+  "superseded_confirmation_rejected_after_restart": true,
+  "checked_at": "2026-12-11T19:39:54.768998+00:00",
+  "restart_preserved_request_and_history": true,
+  "randomised_source_data": true,
+  "restart_preserved_agent_checkpoint": true,
+  "owner_and_namespace_isolation": true,
+  "temporary_resources_removed": true
+}
